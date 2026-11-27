@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaw Made Simple · INTA 603 International Law</title>
+<meta name="description" content="A plain-English study companion to Shaw, International Law (9th ed.), mapped to the INTA 603 course at the University of Ghana.">
+<style>
+:root{
+  --bg:#f7f5f0; --card:#ffffff; --ink:#1d2433; --muted:#5d6577; --line:#e4e0d6;
+  --accent:#1f4e79; --accent-soft:#e7eef6; --gold:#b8862b; --gold-soft:#f7efdf;
+  --ok:#2f7d4f; --ok-soft:#e5f3ea; --bad:#a63d3d; --bad-soft:#f8e7e7;
+  --radius:14px; --shadow:0 1px 2px rgba(20,30,50,.06),0 4px 14px rgba(20,30,50,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#12161f;--card:#1a202c;--ink:#e8eaf0;--muted:#a2a9b8;--line:#2b3343;
+  --accent:#8db8e3;--accent-soft:#1f2c3d;--gold:#d9ad5b;--gold-soft:#2d2719;
+  --ok:#6cc391;--ok-soft:#1b2c22;--bad:#e48a8a;--bad-soft:#321e20;--shadow:none}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Georgia,"Iowan Old Style","Palatino Linotype",serif;-webkit-font-smoothing:antialiased}
+.ui,button,nav,.tag,.kicker,label,input,select,.tabs{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:10px 16px}
+.brand{font-weight:700;font-size:17px;letter-spacing:.2px;cursor:pointer;flex:1}
+.brand small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+.iconbtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:7px 11px;font-size:14px;cursor:pointer}
+main{max-width:860px;margin:0 auto;padding:18px 16px 80px}
+h1{font-size:28px;line-height:1.2;margin:6px 0 8px}
+h2{font-size:21px;margin:28px 0 8px;line-height:1.3}
+h3{font-size:17px;margin:20px 0 6px}
+p{margin:8px 0}
+.kicker{font-size:12px;text-transform:uppercase;letter-spacing:1.2px;color:var(--gold);font-weight:700}
+.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);margin:12px 0}
+.hero{background:linear-gradient(135deg,var(--accent-soft),var(--gold-soft));border:1px solid var(--line);border-radius:18px;padding:22px 20px}
+.progress{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:10px 0 4px}
+.progress>div{height:100%;background:var(--accent);border-radius:99px;transition:width .4s}
+.btn{display:inline-block;border:none;background:var(--accent);color:#fff;border-radius:10px;padding:10px 16px;font-size:15px;font-weight:600;cursor:pointer;text-decoration:none}
+@media (prefers-color-scheme:dark){.btn{color:#0f1520}}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.btn.small{padding:6px 11px;font-size:13px}
+.week{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.week:first-child{border-top:none}
+.wnum{flex:0 0 46px;height:46px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:-apple-system,Segoe UI,Roboto,sans-serif;font-weight:700;font-size:17px;line-height:1}
+.wnum span{font-size:9px;font-weight:600;letter-spacing:.6px;margin-bottom:2px}
+.wbody{flex:1;min-width:0}
+.wbody b{display:block}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:99px;margin:4px 4px 0 0;background:var(--line);color:var(--muted)}
+.tag.ready{background:var(--ok-soft);color:var(--ok)}
+.tag.done{background:var(--accent);color:#fff}
+.tag.soon{background:var(--gold-soft);color:var(--gold)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;margin:8px -16px 0;padding-left:16px;padding-right:16px;scrollbar-width:none;position:sticky;top:57px;background:var(--bg);z-index:10}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:7px 13px;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.tab.on{background:var(--accent);border-color:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){.tab.on{color:#0f1520}}
+.big5{counter-reset:b;list-style:none;padding:0;margin:8px 0}
+.big5 li{counter-increment:b;position:relative;padding:8px 0 8px 40px;border-top:1px solid var(--line)}
+.big5 li:first-child{border-top:none}
+.big5 li::before{content:counter(b);position:absolute;left:0;top:9px;width:26px;height:26px;border-radius:50%;background:var(--gold-soft);color:var(--gold);font:700 13px/26px -apple-system,Segoe UI,sans-serif;text-align:center}
+details.sec{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin:10px 0;box-shadow:var(--shadow)}
+details.sec>summary{list-style:none;cursor:pointer;padding:14px 18px;font-weight:700;font-size:16.5px;display:flex;gap:10px;align-items:center}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::after{content:"+";margin-left:auto;font:400 22px/1 -apple-system,sans-serif;color:var(--muted)}
+details.sec[open]>summary::after{content:"–"}
+.secbody{padding:0 18px 14px}
+.secbody ul{padding-left:20px;margin:6px 0}
+.secbody li{margin:5px 0}
+.exam{border-left:4px solid var(--gold);background:var(--gold-soft);padding:10px 14px;border-radius:0 10px 10px 0;margin:12px 0;font-size:15px}
+.exam b{font-family:-apple-system,Segoe UI,sans-serif;font-size:12px;letter-spacing:.8px;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:2px}
+.note{border-left:4px solid var(--accent);background:var(--accent-soft);padding:10px 14px;border-radius:0 10px 10px 0;margin:12px 0;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 8px;border-bottom:1px solid var(--line)}
+th{font-family:-apple-system,Segoe UI,sans-serif;font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted)}
+.tablewrap{overflow-x:auto}
+.timeline{position:relative;margin:10px 0 0 8px;padding-left:20px;border-left:2px solid var(--line)}
+.tl{position:relative;margin:0 0 14px}
+.tl::before{content:"";position:absolute;left:-27px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.tl .when{font:700 12.5px -apple-system,Segoe UI,sans-serif;color:var(--accent)}
+.terms{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:640px){.terms{grid-template-columns:1fr 1fr}}
+.term{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.term b{display:block;font-family:-apple-system,Segoe UI,sans-serif}
+.q{margin:14px 0}
+.q .opts{display:grid;gap:7px;margin-top:8px}
+.opt{text-align:left;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 12px;font-size:15px;cursor:pointer;font-family:inherit}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.why{font-size:14.5px;margin-top:6px;display:none}
+.why.show{display:block}
+.flash{perspective:1000px;height:230px;margin:10px 0;cursor:pointer}
+.flash-inner{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.flash.flip .flash-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;border:1px solid var(--line);background:var(--card);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;box-shadow:var(--shadow)}
+.face.back{transform:rotateY(180deg);background:var(--accent-soft)}
+.face .front-t{font-size:22px;font-weight:700}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.spacer{flex:1}
+.donebar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:26px 0 0;padding:16px 18px;border-radius:var(--radius);background:var(--accent-soft)}
+footer{max-width:860px;margin:0 auto;padding:0 16px 40px;font-size:13px;color:var(--muted)}
+.searchbox{width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:15px}
+.hidden{display:none!important}
+input[type=date]{padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:15px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <div class="brand" onclick="go('home')">Shaw Made Simple<small class="ui">INTA 603 · International Law</small></div>
+    <button class="iconbtn" onclick="go('home')" aria-label="Home">Home</button>
+    <button class="iconbtn" onclick="go('cards')" aria-label="Flashcards">Cards</button>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer class="ui">
+  A study companion written in plain English to help with Malcolm N. Shaw, <i>International Law</i> (9th ed., Cambridge University Press, 2021). It summarises and explains. It doesn't replace the book, and nothing here is copied from it. Always cite the book itself in your work.<br><br>
+  UG has a plagiarism policy and a guideline on AI use. Use this site to understand the material, then write your essays in your own words.
+</footer>
+
+<script>
+/* ---------- storage (safe) ---------- */
+const store={
+  get(k,d){try{const v=localStorage.getItem('shaw_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},
+  set(k,v){try{localStorage.setItem('shaw_'+k,JSON.stringify(v))}catch(e){}}
+};
+
+/* ---------- course schedule (from INTA 603 outline) ---------- */
+const WEEKS=[
+ {w:1, t:"Course overview", d:"Orientation, expectations, academic integrity (AI and plagiarism).", ch:[]},
+ {w:2, t:"Introduction to International Law", d:"Nature of international law, public vs private, definition, legal character.", ch:[1]},
+ {w:3, t:"Sources of International Law", d:"Article 38 ICJ Statute: treaties, custom, general principles, judicial decisions and writers, other sources.", ch:[3], flag:"The outline lists Chapter 16 for this week. In the 9th edition, Sources is Chapter 3 (Chapter 16 is State Succession). Worth checking with the lecturer."},
+ {w:4, t:"International Legal Personality", d:"Who is a subject, statehood criteria, recognition (constitutive vs declaratory), IOs, liberation movements, individuals.", ch:[5,8]},
+ {w:5, t:"Acquisition of Territory", d:"Occupation, prescription, cession, conquest, accretion; self-determination and the African state.", ch:[9]},
+ {w:6, t:"Exercise of Jurisdiction", d:"Territorial, nationality, protective, passive personality and universal jurisdiction; extradition.", ch:[11]},
+ {w:7, t:"Immunity from Jurisdiction", d:"Sovereign and diplomatic immunity, inviolability, consular staff, international organisations.", ch:[12]},
+ {w:8, t:"Student-led panel presentations", d:"Questions given two weeks ahead.", ch:[]},
+ {w:9, t:"State Responsibility", d:"ILC Articles 2001, attribution, circumstances precluding wrongfulness, consequences.", ch:[13]},
+ {w:10,t:"Diplomatic Protection and Claims", d:"Nationality of claims, exhaustion of local remedies, treatment of aliens, expropriation.", ch:[13]},
+ {w:11,t:"Use of Force and Sanctions", d:"Article 2(4), self-defence, non-intervention, humanitarian intervention and R2P, sanctions.", ch:[19], flag:"The outline lists Chapter 20. In the 9th edition, Use of Force is Chapter 19 (Chapter 20 is Humanitarian Law)."},
+ {w:12,t:"Law of the Sea", d:"Baselines, territorial sea, contiguous zone, EEZ, continental shelf, high seas, the Area.", ch:[10]},
+ {w:13,t:"International Space Law", d:"Definitions, principles for the use of outer space, the five UN space treaties.", ch:[9]}
+];
+
+const CHAPTERS={
+ 1:"The Nature and Development of International Law",2:"International Law Today",3:"Sources",4:"International Law and Municipal Law",
+ 5:"The Subjects of International Law",6:"The International Protection of Human Rights",7:"Individual Criminal Responsibility",8:"Recognition",
+ 9:"Territory",10:"The Law of the Sea",11:"Jurisdiction",12:"Immunities from Jurisdiction",13:"State Responsibility",
+ 14:"International Environmental Law",15:"The Law of Treaties",16:"State Succession",17:"Peaceful Settlement of Disputes",
+ 18:"The International Court of Justice",19:"Use of Force by States",20:"International Humanitarian Law",21:"The United Nations",22:"International Organisations"
+};
+const READY=[1];
+
+/* ---------- CHAPTER 1 CONTENT (own words) ---------- */
+const CH1={
+ bigPicture:[
+  "International law is mainly the law <b>between states</b>. It has no world parliament, no court every state must appear before, and no world police. So the first question is whether it is really 'law' at all.",
+  "Shaw's answer is <b>yes</b>. Judging it against a national legal system misses the point. States <b>do</b> mostly obey it, for practical reasons: reciprocity, stability, reputation, and because it gives them a shared language for arguing.",
+  "Why it binds is debated. <b>Consent</b> explains a lot (treaties) but not everything. Shaw prefers <b>consensus</b>: states accept the system as a whole, even if they fight over particular rules.",
+  "Law and politics are tightly bound together internationally. Shaw rejects both the <b>utopian</b> view (law will solve everything) and the <b>cynical</b> view (only power counts) in favour of a realistic middle road.",
+  "Historically, modern international law grew out of <b>European</b> thought (Natural Law, then positivism, sovereignty, Westphalia). In the 20th century it was challenged and widened by Soviet/Chinese approaches and above all by <b>newly independent states</b>, who kept the framework but rejected its colonial content."
+ ],
+ sections:[
+ {id:"s1",title:"1. What is international law? Key distinctions",html:`
+  <p>Law in any society both <b>permits</b> (it lets people create rights, e.g. contracts) and <b>coerces</b> (it punishes breaches). International law shares that idea, but its main subjects are <b>states</b>, not individuals.</p>
+  <ul>
+   <li><b>Municipal law</b> is the domestic law inside a state. <b>International law</b> operates between states, international organisations and sometimes individuals.</li>
+   <li><b>Private international law</b> (conflict of laws) belongs to each national system. It decides which country's law or courts apply when a case has a foreign element. Shaw's example: two English people contract in France over goods in Paris, and an English court applies French law to the contract's validity.</li>
+   <li><b>Public international law</b> is a separate legal system in its own right, not an add-on to national law. It is the subject of the book and the course.</li>
+   <li><b>Universal/general vs regional rules.</b> Some rules bind (almost) all states. Others bind a group only, e.g. <b>diplomatic asylum</b> in Latin America.</li>
+   <li><b>Comity</b> covers courtesy practices that aren't legally binding (e.g. saluting foreign warships' flags).</li>
+   <li><b>International morality</b> is a branch of ethics, not law. The two overlap, but they shouldn't be confused, even though international law does carry values.</li>
+  </ul>
+  <div class="exam"><b>Exam tip</b>The outline asks about the "public and private international law dichotomy". Define both, give Shaw's contract example, and stress that private international law is part of <i>domestic</i> law, while public international law is its own system.</div>`},
+ {id:"s2",title:"2. Is international law really law?",html:`
+  <p>We usually recognise a legal system by three features: a <b>legislature</b> to make law, <b>courts</b> with compulsory jurisdiction, and an <b>executive</b> to enforce. International law lacks all three in the domestic sense:</p>
+  <ul>
+   <li><b>No legislature.</b> The UN General Assembly's resolutions are generally not binding (with limited internal exceptions).</li>
+   <li><b>No compulsory courts.</b> The ICJ can only hear a case when <b>both</b> states consent, and it can't itself enforce its judgments (the Security Council has that role).</li>
+   <li><b>No executive.</b> The Security Council was meant to play something like this role but is often blocked by the <b>veto</b> of the five permanent members (US, Russia, China, France, UK).</li>
+  </ul>
+  <h3>John Austin's challenge</h3>
+  <p>In the early 19th century Austin defined law as a <b>command of a sovereign backed by a sanction</b>. International law has no sovereign above states, so he classed it as <b>"positive morality"</b>, not law.</p>
+  <p>The critique: Austin oversimplifies even domestic law and wrongly ties a sanction to every rule. The whole objection rests on a false <b>analogy</b> between national and international systems.</p>
+  <div class="exam"><b>Exam tip</b>This is the classic "legal character" question. Structure: (1) the domestic model, (2) Austin, (3) the critique of Austin, (4) why the analogy fails (horizontal system), (5) evidence that states feel bound. Conclude that international law is law, but a different <i>kind</i> of legal system.</div>`},
+ {id:"s3",title:"3. Force and sanctions",html:`
+  <p>International law has no unified system of sanctions, but force can be lawful in some situations:</p>
+  <ul>
+   <li><b>UN Security Council action</b> after finding a threat to the peace, breach of the peace or act of aggression. It can be economic (Rhodesia, 1966), military (Korea, 1950) or both (Iraq, 1990).</li>
+   <li>Such action is <b>rare</b>, because it needs the five permanent members to agree. Korea only happened because the USSR was boycotting the Council at the time.</li>
+   <li><b>Self-help</b>: self-defence and responses to other states' illegal acts. Here each state judges for itself, with no supreme body to rule on legality unless both accept the ICJ.</li>
+  </ul>
+  <p><b>Shaw's key point:</b> self-defence and reprisals belong to <i>states</i>, not to the <i>system</i>, so they aren't true system-wide sanctions. Also, modern law tries to <b>restrict</b> force. If law depended on force, then the more force is controlled, the <i>less</i> legal international law would become, which is absurd.</p>
+  <p>So the real test isn't sanctions. It's whether states <b>feel obliged</b> to obey, and why.</p>`},
+ {id:"s4",title:"4. The international system and why states comply",html:`
+  <p><b>Horizontal vs vertical.</b> Domestic law is <b>vertical</b>: law stands above individuals, who only choose whether to obey. The international system is <b>horizontal</b>: 190+ legally equal sovereign states, with no authority above them. States both <b>make</b> the law (through treaties and custom) and <b>obey or break</b> it.</p>
+  <p><b>Do states obey?</b> Yes, mostly. Violations such as armed attacks are rare but highly publicised. Just as murder doesn't disprove criminal law, breaches show international law's weaknesses without destroying its validity. Daily, huge numbers of treaties and customs are quietly followed.</p>
+  <h3>Reasons states comply</h3>
+  <ul>
+   <li><b>Stability and predictability.</b> A shared rule framework helps in the "game" of world affairs.</li>
+   <li><b>Common language.</b> In a dispute, both sides argue in the same legal terms, which reduces dangerous misunderstandings. Shaw warns against overclaiming, though: law can't solve every crisis just by existing.</li>
+   <li><b>Reciprocity.</b> States respect foreign diplomats' immunity so that their own diplomats are protected abroad. Short-term gains are given up to avoid long-term costs.</li>
+   <li><b>"Rewards" and public opinion.</b> Legal justification wins support from other states. Examples: the USSR argued legally about UN peacekeeping costs, and the US justified Cuba and Vietnam in legal terms.</li>
+   <li><b>Legal framing and legal officials.</b> Disputes are argued with precedent, treaties and scholarly opinion, not ethics. A professional class of government lawyers keeps foreign policy law-oriented.</li>
+  </ul>
+  <p><b>Limit:</b> where a state believes its <b>vital interests or survival</b> are at stake, it may break the law and accept responsibility.</p>`},
+ {id:"s5",title:"5. Why is international law binding? Consent vs consensus",html:`
+  <ul>
+   <li><b>Consent theory</b> came from 19th-century contract thinking: free, independent states are only bound by what they agree to.</li>
+   <li><b>Autolimitation</b> (self-limitation) is the extreme version: a state is bound only because it chose to limit itself.</li>
+  </ul>
+  <h3>Shaw's critique of consent</h3>
+  <ul>
+   <li><b>New states.</b> More than 100 states born since 1945 never consented to the rules that existed before them. Saying they consented by "accepting independence" turns consent into a <b>fiction</b>.</li>
+   <li>It ignores the growth of <b>international institutions</b> and the rules they generate.</li>
+   <li><b>Withdrawal.</b> If a state withdraws consent, the rule doesn't vanish. The state is simply in <b>breach</b>.</li>
+   <li><b>Pacta sunt servanda</b> (agreements must be kept) is the foundation of treaty law, but it can't itself rest on consent. That would be circular.</li>
+  </ul>
+  <h3>Consensus</h3>
+  <p>Shaw prefers <b>consensus</b>: states accept the <b>system as a whole</b>, and majority practice creates new norms that others accept. Consent still matters (above all for treaties), but at the level of the overall framework. No state claims to be free of the whole system, even while it argues against particular rules. New customary rules don't need every single state's express consent.</p>
+  <div class="exam"><b>Exam tip</b>A strong answer gives consent its due (treaties are consent-based) <i>and then</i> shows its limits with the four critiques above, ending with consensus.</div>`},
+ {id:"s6",title:"6. Law and politics",html:`
+  <ul>
+   <li>Law and policy can never be fully separated, even at home. Politicians make law, and judges choose between interpretations.</li>
+   <li>Domestically, tradition, the <b>"law-habit"</b>, legal language and an independent judiciary keep politics at a distance.</li>
+   <li>Internationally, states make, interpret <b>and</b> enforce the rules themselves, so politics and power sit much closer to the heart of the system.</li>
+   <li><b>Power politics</b> stresses conflict and survival. <b>International law</b> aims at harmony. It works as a <b>"shock absorber"</b>, clarifying and moderating claims and balancing interests.</li>
+   <li><b>South West Africa cases (ICJ, 1966).</b> The Court said it is a court of law and can apply moral principles only once they've taken legal form. Values stay at arm's length from legal process.</li>
+  </ul>
+  <div class="note"><b>Shaw's conclusion:</b> reject <b>utopianism</b> (law will instantly fix conflicts) and <b>cynicism</b> (only brute power counts). The best hope is a "middle road" that's honest about what international law can and can't do.</div>`},
+ {id:"s7",title:"7. History: ancient world to the Renaissance",html:`
+  <p>Modern international law is about 400 years old and rooted in <b>Western</b> political development, but some of its ideas are far older.</p>
+  <ul>
+   <li><b>Lagash and Umma (c. 2100 BC, Mesopotamia).</b> A treaty on a stone block fixing a boundary, guaranteed by the gods.</li>
+   <li><b>Rameses II of Egypt and the Hittite king.</b> A treaty for "eternal peace" over 1,000 years later, covering territorial integrity, ending aggression and a defensive alliance.</li>
+   <li><b>Ancient Israel.</b> A universal ethic and rules of war. Isaiah taught that sworn agreements, even with enemies, must be kept, an early form of <i>pacta sunt servanda</i>.</li>
+   <li><b>India and China.</b> Hindu rules showed moral restraint. China had a regional tributary-state system and rules protecting civilians. Shaw notes these are now getting more attention after long neglect.</li>
+   <li><b>Limit:</b> ancient systems were geographically and culturally restricted. There was no idea of a <b>community of equal states</b>.</li>
+   <li><b>Greece.</b> Treaties between city-states, protection of envoys, rules before declaring war. But non-Greeks were "barbarians", so there was no world-community idea. Greece's main legacy is philosophy.</li>
+   <li><b>Rome.</b> The <b>jus civile</b> applied only to citizens. The <b>jus gentium</b>, developed by the <b>Praetor Peregrinus</b>, governed foreigners and became the empire's common law. Rome adopted the Stoic idea of <b>Natural Law</b>: rational, universal rules discovered by reason, not imposed by force. The <b>Corpus Juris Civilis</b> (AD 534) preserved Roman law for later Europe.</li>
+   <li><b>Islam.</b> <i>Dar al-Islam</i> (unity among Muslim states), humane rules of war, safe conduct for envoys (<i>aman</i>) and respect for promises in agreements.</li>
+   <li><b>Middle Ages.</b> The Church, canon law and the Holy Roman Empire unified Europe. The <b>Law Merchant</b> and maritime codes (Rhodian Sea Law, Rolls of Oleron) formed an embryonic international trade law.</li>
+   <li><b>Renaissance.</b> The fall of Constantinople (1453), printing, and the rise of England, France and Spain as nation-states produced diplomacy, balance of power and the idea of a <b>community of sovereign states</b>, which is the real start of international law. <b>Bodin</b> (1576) systematised <b>sovereignty</b>. <b>Aquinas</b> fused Christian and Natural Law thought.</li>
+  </ul>`},
+ {id:"s8",title:"8. The founders, and naturalism vs positivism",html:`
+  <ul>
+   <li><b>Vitoria</b> (Spain, 1480–1546) argued that the American Indian peoples were nations with legitimate interests, and war against them needed a just cause. He was no liberal, though, and still justified Spanish rights.</li>
+   <li><b>Suárez</b> (1548–1617): international law's binding force comes from Natural Law, its content from the duty to keep agreements.</li>
+   <li><b>Gentili</b> (1552–1608), Oxford professor: <i>De Jure Belli</i> (1598). The founder of the <b>secular</b> approach.</li>
+   <li><b>Grotius</b> (1583–1645), often called the <b>"father of international law"</b>: <i>De Jure Belli ac Pacis</i> (1625). He removed theology, saying Natural Law would hold even if there were no God, and grounded law in reason. He kept the <b>just/unjust war</b> distinction and championed <b>freedom of the seas</b> against Portugal's "closed seas", which suited Dutch trade interests. Lesson: <i>no theory develops in a vacuum</i>.</li>
+  </ul>
+  <h3>Two schools after Grotius</h3>
+  <div class="tablewrap"><table>
+   <tr><th></th><th>Naturalists</th><th>Positivists</th></tr>
+   <tr><td><b>Key figures</b></td><td>Pufendorf</td><td>Zouche, Bynkershoek</td></tr>
+   <tr><td><b>Law comes from</b></td><td>Reason and Natural Law, what states <i>ought</i> to do</td><td>Actual state practice, treaties and custom, what states <i>do</i></td></tr>
+   <tr><td><b>Weakness</b></td><td>Drifted away from political reality. Pufendorf even dismissed custom and treaties.</td><td>Struggles to explain why sovereign states are bound at all</td></tr>
+  </table></div>
+  <ul>
+   <li>Positivism drew on <b>empiricism</b> (Locke, Hume) and grew after the <b>Peace of Westphalia (1648)</b>, alongside theories of sovereignty (Bodin, Hobbes).</li>
+   <li><b>Vattel</b> (1714–67) mixed both schools and introduced the <b>equality of states</b>: a small republic is as sovereign as a great kingdom.</li>
+   <li>Natural Law re-emerged as <b>natural rights</b> (the social contract of Hobbes and Locke), which fed the American and French Revolutions and, much later, human rights.</li>
+  </ul>`},
+ {id:"s9",title:"9. The 19th century",html:`
+  <ul>
+   <li><b>Congress of Vienna (1815)</b> built an order on the European balance of power. International law became <b>Eurocentric</b>: the law of "civilised", Christian states, which others could join only on Western terms. It spread geographically through empire but became <b>less universal</b> in spirit. This tension between <b>universalism and particularism</b> runs through the whole subject.</li>
+   <li><b>Latin America</b> gained independence and developed its own positions, e.g. on diplomatic asylum and the treatment of foreign investors.</li>
+   <li>Nationalism, democracy, self-determination, conscription and the Industrial Revolution all increased international contact.</li>
+   <li><b>Practical cooperation:</b> freedom of navigation on international rivers (Rhine Commission 1815, Danube 1856), International Telegraphic Union (1865), Universal Postal Union (1874).</li>
+   <li><b>Laws of war:</b> the Red Cross (1863), Geneva Convention (1864), and the Hague Conferences (1899, 1907), which created the <b>Permanent Court of Arbitration</b>.</li>
+   <li><b>Positivism dominates.</b> Law is the will of the sovereign, so international law depends on the will of states. <b>Hegel</b> saw the state as a supreme will above individuals, ideas that produced disturbing results in the 20th century.</li>
+   <li><b>Monism vs dualism.</b> Monists hold that national and international law rest on one fundamental principle. Dualists (e.g. <b>Triepel</b>) see two separate planes, with international law resting on the "common will" of states. The paradox: how can the common will bind a single sovereign state? (Monism and dualism are covered fully in Chapter 4.)</li>
+  </ul>`},
+ {id:"s10",title:"10. The 20th century and beyond",html:`
+  <ul>
+   <li><b>League of Nations (1919).</b> Weakened by the absence of the US and (mostly) the USSR. It failed against aggressors: Japan in China (1931), Italy in Ethiopia, Germany. The USSR was expelled in 1939 after invading Finland. Still, it laid groundwork for the UN.</li>
+   <li><b>Permanent Court of International Justice (1921)</b>, replaced by the <b>ICJ (1946)</b>. The <b>ILO</b> was founded after WWI.</li>
+   <li><b>Mandates system.</b> Defeated powers' colonies were administered "for the benefit of inhabitants" instead of annexed. <b>Minority protection</b> wasn't a success, but it paved the way for human rights.</li>
+   <li><b>United Nations (1945/46).</b> Based in New York, reflecting power shifting from Europe, and truly universal thanks to decolonisation: <b>193 members</b>.</li>
+  </ul>`},
+ {id:"s11",title:"11. Communist approaches (USSR and China)",html:`
+  <ul>
+   <li><b>Classical Marxism</b> saw law as a tool of the ruling class that would "wither away", taking international law with it.</li>
+   <li><b>Transitional phase</b> (Korovin, Pashukanis): international law as a temporary compromise between capitalist and socialist systems.</li>
+   <li><b>Stalin era:</b> international law as a means of class struggle, binding only where it served Soviet aims. <b>Vyshinsky</b> stressed sovereignty, equality and self-determination, binding only with express consent.</li>
+   <li><b>Khrushchev and Tunkin: peaceful co-existence.</b> One universal system, based on agreement between states with different social systems. Treaties were the main source, and custom was treated as tacit agreement with a strong stress on <i>opinio juris</i>.</li>
+   <li><b>Socialist internationalism</b>: a "higher" law among socialist states, used to justify the invasion of Czechoslovakia (1968).</li>
+   <li><b>Perestroika and 1991.</b> Class struggle was dropped in favour of universal human values and a stronger UN. The 1968 and 1979 (Afghanistan) interventions were admitted to be unlawful. The USSR dissolved, and Russia continued its legal personality.</li>
+   <li><b>China.</b> The Confucian tradition put harmony and moral example above legal rules. The communist revolution brought Marxism-Leninism. China rejects the 19th-century <b>"unequal treaties"</b>, treats treaties as the main source, and now engages fully.</li>
+   <li><b>Russia–China Declaration on the Promotion of International Law (2016):</b> stresses sovereignty, non-intervention, the <b>Five Principles of Peaceful Co-existence (1954)</b> and consent-based dispute settlement. Shaw notes this isn't wrong in law, but it plays down human rights, globalisation and democratic governance.</li>
+  </ul>`},
+ {id:"s12",title:"12. Developing countries (the post-colonial challenge)",html:`
+  <p><b>The most relevant section for a Ghanaian perspective.</b></p>
+  <ul>
+   <li>Decolonisation created dozens of new states with bitter memories of a 19th-century law that had <b>justified their subjugation</b>.</li>
+   <li>They <b>rejected</b> the Eurocentric, domination-based content, but <b>embraced</b> the core framework: sovereignty, equality, non-aggression, non-intervention. These principles protect weaker states.</li>
+   <li>The result destroyed international law's European uniformity but <b>strengthened its universality</b>.</li>
+   <li><b>Institutional impact:</b> Article 9 of the ICJ Statute requires the main civilisations and legal systems to be represented. Of the 10 non-permanent Security Council seats, 5 go to Afro-Asian states and 2 to Latin America. The International Law Commission is organised geographically.</li>
+   <li><b>General Assembly:</b> new states form the majority. The <b>1960 Declaration on Granting Independence to Colonial Countries and Peoples</b> backed rapid independence and <b>self-determination</b>, now widely accepted as a legal rule, though its limits are uncertain.</li>
+   <li><b>Economic self-determination:</b> <b>permanent sovereignty over natural resources</b>, with disputes over nationalisation. International law expanded into economics (GATT, UNCTAD, IMF, World Bank).</li>
+   <li>Developing states are <b>not one bloc</b>: oil-rich vs resource-poor, coastal vs landlocked.</li>
+   <li><b>Looking ahead:</b> renewed interest in pre-colonial traditions, a shift from an East–West to a <b>North–South</b> axis, and globalisation sharpening universalism vs particularism. Cultural relativism is sometimes misused to shield human rights abuses, and there's a backlash against globalisation (e.g. Brexit, 2020).</li>
+  </ul>
+  <div class="exam"><b>Essay angle</b>Ghana, which became independent in 1957 as one of the first sub-Saharan colonies to do so, is a good lens: a state that didn't consent to pre-1957 rules, yet relies on sovereignty, equality and non-intervention. That links Section 5 (the consent critique) with Section 12.</div>`}
+ ],
+ people:[
+  ["c. 2100 BC","Lagash–Umma treaty","Earliest known boundary treaty (Mesopotamia)"],
+  ["c. 1259 BC","Rameses II – Hittite treaty","Peace, territorial integrity, alliance"],
+  ["AD 534","Corpus Juris Civilis","Preserved Roman law for later Europe"],
+  ["1576","Bodin, Six Livres de la République","First systematic theory of sovereignty"],
+  ["1598","Gentili, De Jure Belli","Secular approach to the law of war"],
+  ["1625","Grotius, De Jure Belli ac Pacis","Law based on reason; freedom of the seas"],
+  ["1648","Peace of Westphalia","Birth of the modern system of sovereign states"],
+  ["1758","Vattel, Droit des Gens","Equality of states"],
+  ["1815","Congress of Vienna","Balance of power; Eurocentric order; river navigation"],
+  ["1864","First Geneva Convention","Start of modern humanitarian law"],
+  ["1899/1907","Hague Conferences","Laws of war; Permanent Court of Arbitration"],
+  ["1919","League of Nations","First universal peace organisation (failed)"],
+  ["1921","PCIJ","First standing world court"],
+  ["1945/46","United Nations and ICJ","Universal organisation; ICJ replaces PCIJ"],
+  ["1960","GA Declaration on Colonial Independence","Self-determination for colonial peoples"],
+  ["1966","South West Africa cases (ICJ)","Court applies morality only once it takes legal form"],
+  ["1991","Dissolution of the USSR","End of the Cold War's legal divide"],
+  ["2016","Russia–China Declaration","Sovereignty, non-intervention, Five Principles"]
+ ],
+ terms:[
+  ["Municipal law","The domestic law of a state."],
+  ["Private international law","Conflict of laws: which national law or court applies to a case with a foreign element. Part of domestic law."],
+  ["Public international law","The separate legal system governing states, international organisations and (sometimes) individuals."],
+  ["Comity","Courtesy practices between states that are not legally binding."],
+  ["Positive morality","Austin's label for international law, i.e. not 'true' law because there is no sovereign command and sanction."],
+  ["Self-help","States enforcing their own rights (self-defence, countermeasures) without a central authority."],
+  ["Reciprocity","States obey rules so that others obey them in return (e.g. diplomatic immunity)."],
+  ["Autolimitation","The theory that states are bound only because they chose to limit themselves."],
+  ["Consensus","Shaw's preferred basis: states accept the system as a whole, and majority practice creates norms."],
+  ["Pacta sunt servanda","Agreements must be kept in good faith. The foundation of treaty law."],
+  ["Jus gentium","Roman 'law of nations' for dealings with foreigners. It became the empire's common law."],
+  ["Natural Law","Universal rules discoverable by reason, binding on all regardless of state will."],
+  ["Positivism","Law is what states actually agree to and practise (treaties and custom), not abstract morality."],
+  ["Sovereignty","Supreme authority within a state, and independence and equality externally."],
+  ["Monism / Dualism","One unified legal order vs two separate planes (international and domestic). See Chapter 4."],
+  ["Peaceful co-existence","Soviet doctrine: cooperation between states with different social systems; sovereignty and non-intervention."],
+  ["Unequal treaties","19th-century treaties imposed on China, which China rejects."],
+  ["Universalism vs particularism","Tension between one global law and regional or cultural specificity."],
+  ["Self-determination","The right of peoples (especially colonial peoples) to choose their political status."],
+  ["Permanent sovereignty over natural resources","A state's right to control its own resources, important to post-colonial states."]
+ ],
+ essay:{
+  intro:"The class has a <b>reflective essay on Chapter 1</b>. A reflective essay isn't a summary. The lecturer wants to see <b>what you think</b> about Shaw's ideas, backed by the reading and your own perspective. Below are prompts and a structure to get started. The writing must be yours (UG's AI and plagiarism rules apply).",
+  prompts:[
+   "Shaw says international law is 'law' even without a legislature, courts or police. Having read the chapter, are you convinced? What evidence persuaded you, and what still bothers you?",
+   "Consent vs consensus: Ghana didn't exist when many of the rules were made. Is it fair that it is bound by them? Which of Shaw's explanations works best from an African standpoint?",
+   "The 19th-century law was Eurocentric and justified colonialism, yet new states embraced its core principles. Is that a contradiction, or a smart strategy?",
+   "Shaw's 'middle road' between utopianism and cynicism: think of a recent world event. Does it support the cynical view or Shaw's view?",
+   "What surprised you most in the history section (e.g. ancient treaties, Islamic rules on envoys, Vitoria)? How does it change how you see international law as 'Western'?"
+  ],
+  structure:[
+   ["Introduction (about 10%)","Name the chapter and the one question you'll reflect on. State your position in a sentence."],
+   ["What Shaw argues (about 25%)","Summarise the relevant argument in your own words, citing the chapter."],
+   ["Your reflection (about 45%)","Agree, disagree or qualify. Use a concrete example (a Ghanaian or African experience, or a current event). Engage with at least one counter-view (e.g. Austin, the cynical realist)."],
+   ["What you learned (about 10%)","How has your understanding changed? What questions remain?"],
+   ["Conclusion (about 10%)","Return to your opening position, now refined."]
+  ]
+ },
+ examQs:[
+  {q:"\"International law is not really law because it lacks a legislature, courts and enforcement.\" Discuss.",
+   a:["Set out the domestic model (legislature, compulsory courts, executive) and show what international law lacks (non-binding GA resolutions, consent-based ICJ, veto-bound Security Council).","Explain Austin (command plus sanction leads to 'positive morality').","Critique: Austin oversimplifies; the analogy is false because the system is horizontal, not vertical.","Sanctions aren't the test: self-help belongs to states, and restricting force would paradoxically make the law 'less legal'.","The real test is the sense of obligation. States mostly comply (reciprocity, stability, common language, reputation, legal officials).","Conclude: it is law, but of a distinct, decentralised kind. Acknowledge its limits (vital interests)."]},
+  {q:"Critically evaluate consent as the basis of obligation in international law.",
+   a:["Origins: 19th-century contract thinking; autolimitation.","Strengths: treaties are clearly consent-based; it fits sovereignty.","Critiques: new states never consented (a 'fiction'); it ignores IO rule-making; withdrawing consent leads to breach, not freedom; pacta sunt servanda can't rest on consent (circular).","Alternative: consensus, acceptance of the system as a whole; customary law doesn't need each state's express consent.","Use a post-colonial example (Ghana, 1957)."]},
+  {q:"Trace the shift from Natural Law to positivism in the development of international law. Why does it matter today?",
+   a:["Natural Law: Stoics, then Rome (jus gentium), then Aquinas, then Vitoria, Suárez and Grotius (reason, not theology).","Positivism: Zouche, Bynkershoek, empiricism, Westphalia, sovereignty (Bodin, Hobbes); Vattel as a bridge.","19th century: positivism dominates; Hegel's state will; the monism/dualism debate.","Natural Law's return as natural rights, leading to human rights after WWII.","Today: consent (positivist) vs universal values (naturalist) in human rights, jus cogens and self-determination."]},
+  {q:"How have newly independent states shaped international law since 1945?",
+   a:["They rejected the Eurocentric, colonial content of 19th-century law.","They embraced sovereignty, equality, non-intervention and non-aggression as protections.","Institutional change: Art 9 ICJ Statute, Security Council seat allocation, ILC geography, General Assembly majority.","Normative change: the 1960 Declaration, self-determination, permanent sovereignty over natural resources, economic law (UNCTAD).","Not a single bloc (oil vs non-oil, coastal vs landlocked); North–South axis; universalism vs particularism."]}
+ ],
+ quiz:[
+  {q:"Which of these is part of a state's domestic legal system rather than a separate international system?",o:["Public international law","Private international law (conflict of laws)","Customary international law","The law of the UN Charter"],a:1,w:"Private international law decides which national law or court applies when there is a foreign element. It sits inside each domestic system."},
+  {q:"Saluting the flags of foreign warships is an example of…",o:["Customary law","Treaty law","International comity","Jus cogens"],a:2,w:"Comity covers courtesy practices that states follow without any legal obligation."},
+  {q:"John Austin classed international law as…",o:["Natural law","Positive morality","Soft law","Constitutional law"],a:1,w:"For Austin, law is a sovereign's command backed by a sanction. With no sovereign over states, international law was only 'positive morality'."},
+  {q:"Why does Shaw say self-defence and reprisals aren't true sanctions of the system?",o:["They are illegal","They are controlled by the ICJ","They are at the disposal of individual states, not the system","They only apply to the UN"],a:2,w:"States decide for themselves whether and how to use them, so they belong to states, not to the legal order as a whole."},
+  {q:"The international legal system is described as…",o:["Vertical","Horizontal","Hierarchical","Federal"],a:1,w:"190+ legally equal sovereign states, with no authority above them, who make and obey the law themselves."},
+  {q:"Which is NOT one of Shaw's criticisms of consent as the basis of obligation?",o:["New states never consented to earlier rules","Withdrawing consent just puts a state in breach","Pacta sunt servanda can't itself rest on consent","Treaties are not based on consent"],a:3,w:"Treaties ARE consent-based. Shaw accepts that. His critique is that consent can't explain the whole system."},
+  {q:"Who is often called the 'father of international law'?",o:["Vattel","Grotius","Bodin","Pufendorf"],a:1,w:"Hugo Grotius, author of De Jure Belli ac Pacis (1625), though Shaw says the title is a little exaggerated."},
+  {q:"Vattel's main contribution was the doctrine of…",o:["Freedom of the seas","Just war","Equality of states","Peaceful co-existence"],a:2,w:"A small republic is as much a sovereign as the most powerful kingdom."},
+  {q:"The Roman official who developed the jus gentium was the…",o:["Consul","Praetor Peregrinus","Tribune","Censor"],a:1,w:"The Praetor Peregrinus oversaw legal relations involving foreigners. The jus gentium he developed became the empire's common law."},
+  {q:"Which document enshrined the right of colonial peoples to rapid independence?",o:["Congress of Vienna Final Act, 1815","Covenant of the League, 1919","GA Declaration on Granting Independence to Colonial Countries and Peoples, 1960","Russia–China Declaration, 2016"],a:2,w:"The 1960 Declaration called for independence without delay and recognised self-determination."}
+ ]
+};
+
+/* ---------- Flashcards (all chapters, add as built) ---------- */
+const CARDS=[
+ ...CH1.terms.map(t=>({f:t[0],b:t[1],ch:1})),
+ {f:"Lagash–Umma (c. 2100 BC)",b:"Earliest known treaty: a stone-inscribed boundary agreement between Mesopotamian city-states.",ch:1},
+ {f:"South West Africa cases (1966)",b:"ICJ: as a court of law it can take account of moral principles only when they've been given legal form.",ch:1},
+ {f:"Korea (1950)",b:"Rare UN military enforcement, possible only because the USSR was boycotting the Security Council.",ch:1},
+ {f:"Peace of Westphalia (1648)",b:"End of the religious wars and the start of the modern system of sovereign states. Positivism grows from here.",ch:1},
+ {f:"Triepel",b:"German dualist: international and domestic law are separate planes; international law rests on states' 'common will'.",ch:1},
+ {f:"Tunkin",b:"Soviet jurist: peaceful co-existence; one universal system based on agreement between states of different social systems.",ch:1}
+];
+
+/* ---------- rendering ---------- */
+const app=document.getElementById('app');
+let done=store.get('done',{});
+function chDone(n){return !!done[n]}
+function pct(){const total=22;return Math.round(Object.keys(done).filter(k=>done[k]).length/total*100)}
+
+function go(view,arg){
+  store.set('last',{view,arg});
+  if(view==='home')renderHome();
+  else if(view==='ch')renderChapter(arg);
+  else if(view==='cards')renderCards();
+  else if(view==='soon')renderSoon(arg);
+  window.scrollTo(0,0);
+}
+
+function renderHome(){
+  const last=store.get('lastCh',null);
+  const target=store.get('target','');
+  let h=`<section class="hero">
+    <div class="kicker">INTA 603 · University of Ghana</div>
+    <h1>International Law, made readable</h1>
+    <p class="muted">A plain-English companion to Shaw's <i>International Law</i> (9th ed.). It follows the course week by week: notes, key terms, exam questions and quizzes.</p>
+    <div class="progress"><div style="width:${pct()}%"></div></div>
+    <div class="ui muted" style="font-size:13px">${Object.values(done).filter(Boolean).length} of 22 chapters marked done</div>
+    <div class="row" style="margin-top:12px">
+      <button class="btn" onclick="go('ch',${last||1})">${last?'Continue Chapter '+last:'Start with Chapter 1'}</button>
+      <button class="btn ghost" onclick="go('cards')">Flashcards</button>
+    </div>
+  </section>
+
+  <div class="card" style="border-color:var(--gold)">
+    <div class="kicker">Due before next class</div>
+    <p style="margin:4px 0 8px"><b>Reflective essay on Chapter 1</b>. There's a guide with prompts and a structure inside the chapter.</p>
+    <button class="btn small" onclick="go('ch',1);setTimeout(()=>showTab('essay'),50)">Open the essay guide</button>
+  </div>
+
+  <h2>Course schedule</h2>
+  <p class="muted ui" style="font-size:14px">Mapped from the INTA 603 outline. Tap a chapter to study it.</p>
+  <div class="card">`;
+  WEEKS.forEach(w=>{
+    h+=`<div class="week"><div class="wnum"><span>WEEK</span>${w.w}</div><div class="wbody"><b>${w.t}</b><span class="muted" style="font-size:14.5px">${w.d}</span><div>`;
+    w.ch.forEach(c=>{
+      const st=chDone(c)?'done':READY.includes(c)?'ready':'soon';
+      const lbl=chDone(c)?'✓ Ch '+c:READY.includes(c)?'Ch '+c+' · ready':'Ch '+c+' · coming soon';
+      h+=`<a class="tag ${st}" style="cursor:pointer;text-decoration:none" onclick="go('${READY.includes(c)?'ch':'soon'}',${c})">${lbl}: ${CHAPTERS[c]}</a>`;
+    });
+    if(w.flag)h+=`<div class="ui" style="font-size:12.5px;color:var(--gold);margin-top:5px">⚠ ${w.flag}</div>`;
+    h+=`</div></div></div>`;
+  });
+  h+=`</div>
+
+  <h2>Reading planner</h2>
+  <div class="card">
+    <p style="margin-top:0">The whole book is assigned. Set a finish date to see how many chapters a week you need.</p>
+    <div class="row"><label class="ui" for="tgt" style="font-size:14px">Finish by</label><input type="date" id="tgt" value="${target}" onchange="setTarget(this.value)"></div>
+    <p id="plan" class="ui" style="font-size:14.5px;margin-bottom:0"></p>
+  </div>
+
+  <h2>All 22 chapters</h2>
+  <div class="card">`;
+  Object.keys(CHAPTERS).forEach(n=>{
+    n=+n;const st=chDone(n)?'done':READY.includes(n)?'ready':'soon';
+    h+=`<div class="week" style="padding:9px 0;cursor:pointer" onclick="go('${READY.includes(n)?'ch':'soon'}',${n})"><div class="wnum" style="height:36px;flex-basis:36px;font-size:15px">${n}</div><div class="wbody"><b style="font-weight:600">${CHAPTERS[n]}</b><span class="tag ${st}">${chDone(n)?'Done':READY.includes(n)?'Ready':'Coming soon'}</span></div></div>`;
+  });
+  h+=`</div>`;
+  app.innerHTML=h;
+  updatePlan();
+}
+function setTarget(v){store.set('target',v);updatePlan()}
+function updatePlan(){
+  const el=document.getElementById('plan');if(!el)return;
+  const v=store.get('target','');
+  if(!v){el.textContent='';return}
+  const left=22-Object.values(done).filter(Boolean).length;
+  const weeks=Math.max(1,Math.ceil((new Date(v)-new Date())/(7*864e5)));
+  if(new Date(v)<new Date()){el.textContent='That date has passed. Pick a new one.';return}
+  el.innerHTML=`<b>${left}</b> chapters left over <b>${weeks}</b> week${weeks>1?'s':''}, so about <b>${(left/weeks).toFixed(1)}</b> a week. Shaw's chapters are long (50 to 80 pages), so pace yourself.`;
+}
+
+function renderSoon(n){
+  app.innerHTML=`<div class="kicker">Chapter ${n}</div><h1>${CHAPTERS[n]}</h1>
+  <div class="card"><p><b>Coming soon.</b> Chapters are being added one at a time, roughly in the order of the course schedule.</p>
+  <p class="muted">In the meantime, read the chapter in Shaw and note its section headings. They make a ready-made outline.</p>
+  <button class="btn small" onclick="go('home')">Back to schedule</button></div>`;
+}
+
+let curTab='notes';
+function renderChapter(n){
+  if(n!==1){renderSoon(n);return}
+  store.set('lastCh',n);
+  const C=CH1;
+  let h=`<div class="kicker">Chapter 1 · Week 2</div><h1>${CHAPTERS[1]}</h1>
+  <p class="muted ui" style="font-size:14px">Course link: Module 1, nature of international law, public vs private, definition, legal character.</p>
+  <nav class="tabs">
+    <button class="tab" data-t="notes" onclick="showTab('notes')">Notes</button>
+    <button class="tab" data-t="timeline" onclick="showTab('timeline')">Timeline</button>
+    <button class="tab" data-t="terms" onclick="showTab('terms')">Key terms</button>
+    <button class="tab" data-t="essay" onclick="showTab('essay')">Essay guide</button>
+    <button class="tab" data-t="exam" onclick="showTab('exam')">Exam Qs</button>
+    <button class="tab" data-t="quiz" onclick="showTab('quiz')">Quiz</button>
+  </nav>
+
+  <section id="t-notes">
+    <h2>The big picture</h2>
+    <div class="card"><ol class="big5">${C.bigPicture.map(x=>`<li>${x}</li>`).join('')}</ol></div>
+    <h2>Exam notes, section by section</h2>
+    <input class="searchbox ui" placeholder="Search these notes…" oninput="filterNotes(this.value)">
+    <div class="row" style="margin:8px 0"><button class="btn small ghost" onclick="toggleAll(true)">Open all</button><button class="btn small ghost" onclick="toggleAll(false)">Close all</button></div>
+    ${C.sections.map((s,i)=>`<details class="sec" ${i===0?'open':''}><summary>${s.title}</summary><div class="secbody">${s.html}</div></details>`).join('')}
+  </section>
+
+  <section id="t-timeline" class="hidden">
+    <h2>Landmarks in the story</h2>
+    <p class="muted">Chapter 1 has few cases. What matters is the <b>sequence of ideas and events</b>.</p>
+    <div class="timeline">${C.people.map(p=>`<div class="tl"><div class="when">${p[0]}</div><b>${p[1]}</b><div class="muted" style="font-size:14.5px">${p[2]}</div></div>`).join('')}</div>
+  </section>
+
+  <section id="t-terms" class="hidden">
+    <h2>Key terms</h2>
+    <div class="terms">${C.terms.map(t=>`<div class="term"><b>${t[0]}</b><span style="font-size:15px">${t[1]}</span></div>`).join('')}</div>
+  </section>
+
+  <section id="t-essay" class="hidden">
+    <h2>Reflective essay guide</h2>
+    <div class="note">${C.essay.intro}</div>
+    <h3>Pick one question to reflect on</h3>
+    <div class="card"><ol class="big5">${C.essay.prompts.map(p=>`<li>${p}</li>`).join('')}</ol></div>
+    <h3>A structure that works</h3>
+    <div class="card tablewrap"><table>${C.essay.structure.map(s=>`<tr><td style="width:38%"><b>${s[0]}</b></td><td>${s[1]}</td></tr>`).join('')}</table></div>
+    <h3>Tips</h3>
+    <div class="card"><ul style="padding-left:20px;margin:0">
+      <li>Use "I". A reflective essay is personal, but every claim still needs support from Shaw.</li>
+      <li>Cite properly, e.g. <i>Shaw, International Law (9th ed., 2021), ch. 1</i>.</li>
+      <li>One well-developed idea beats five thin ones.</li>
+      <li>A local or African example makes it stand out (decolonisation, Ghana in 1957, the African Union, ECOWAS).</li>
+      <li>Engage with the other side, e.g. "A realist would reply that…".</li>
+    </ul></div>
+  </section>
+
+  <section id="t-exam" class="hidden">
+    <h2>Practice exam questions</h2>
+    <p class="muted">Try outlining an answer first, then compare with the plan.</p>
+    ${C.examQs.map((e,i)=>`<div class="card"><p style="margin-top:0"><b>Q${i+1}.</b> ${e.q}</p><details><summary class="ui" style="cursor:pointer;color:var(--accent);font-size:14px;font-weight:600">Show answer plan</summary><ol style="padding-left:20px">${e.a.map(x=>`<li>${x}</li>`).join('')}</ol></details></div>`).join('')}
+  </section>
+
+  <section id="t-quiz" class="hidden">
+    <h2>Quick quiz</h2>
+    <p class="muted ui" style="font-size:14px" id="score">Tap an answer to check it.</p>
+    ${C.quiz.map((q,i)=>`<div class="card q" id="q${i}"><b>${i+1}. ${q.q}</b><div class="opts">${q.o.map((o,j)=>`<button class="opt" onclick="answer(${i},${j})">${o}</button>`).join('')}</div><div class="why" id="w${i}"></div></div>`).join('')}
+    <button class="btn small ghost" onclick="renderChapter(1);showTab('quiz')">Reset quiz</button>
+  </section>
+
+  <div class="donebar"><span class="ui" style="font-weight:600">${chDone(1)?'✓ You marked this chapter done':'Finished this chapter?'}</span><button class="btn small" onclick="toggleDone(1)">${chDone(1)?'Undo':'Mark as done'}</button></div>`;
+  app.innerHTML=h;
+  quizState={right:0,answered:0};
+  showTab(curTab);
+}
+function showTab(t){
+  curTab=t;
+  document.querySelectorAll('section[id^="t-"]').forEach(s=>s.classList.toggle('hidden',s.id!=='t-'+t));
+  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
+}
+function toggleAll(open){document.querySelectorAll('details.sec').forEach(d=>d.open=open)}
+function filterNotes(q){
+  q=q.toLowerCase().trim();
+  document.querySelectorAll('details.sec').forEach(d=>{
+    const hit=!q||d.textContent.toLowerCase().includes(q);
+    d.classList.toggle('hidden',!hit); if(q&&hit)d.open=true;
+  });
+}
+let quizState={right:0,answered:0};
+function answer(i,j){
+  const q=CH1.quiz[i],box=document.getElementById('q'+i);
+  if(box.dataset.done)return; box.dataset.done=1;
+  const btns=box.querySelectorAll('.opt');
+  btns[q.a].classList.add('right'); if(j!==q.a)btns[j].classList.add('wrong');
+  const w=document.getElementById('w'+i);
+  w.innerHTML=(j===q.a?'<b style="color:var(--ok)">Correct.</b> ':'<b style="color:var(--bad)">Not quite.</b> ')+q.w; w.classList.add('show');
+  quizState.answered++; if(j===q.a)quizState.right++;
+  document.getElementById('score').textContent=`Score: ${quizState.right} / ${quizState.answered}`+(quizState.answered===CH1.quiz.length?(quizState.right>=8?'. Excellent!':' · Review the notes and try again.'):'');
+}
+function toggleDone(n){done[n]=!done[n];store.set('done',done);renderChapter(n)}
+
+let ci=0,deck=[];
+function renderCards(){
+  deck=CARDS.slice(); ci=0;
+  app.innerHTML=`<div class="kicker">Revision</div><h1>Flashcards</h1>
+  <p class="muted">Tap the card to flip it. ${CARDS.length} cards so far, and more get added as chapters are built.</p>
+  <div class="flash" id="fc" onclick="this.classList.toggle('flip')"><div class="flash-inner"><div class="face"><div class="ui muted" style="font-size:12px" id="fmeta"></div><div class="front-t" id="ff"></div></div><div class="face back"><div id="fb" style="font-size:17px"></div></div></div></div>
+  <div class="row"><button class="btn small ghost" onclick="nextCard(-1)">‹ Prev</button><span class="spacer"></span><span class="ui muted" id="fcount" style="font-size:13px"></span><span class="spacer"></span><button class="btn small" onclick="nextCard(1)">Next ›</button></div>
+  <div class="row" style="margin-top:10px"><button class="btn small ghost" onclick="shuffle()">Shuffle</button></div>`;
+  showCard();
+}
+function showCard(){
+  const c=deck[ci];document.getElementById('fc').classList.remove('flip');
+  setTimeout(()=>{document.getElementById('ff').textContent=c.f;document.getElementById('fb').textContent=c.b;
+  document.getElementById('fmeta').textContent='Chapter '+c.ch;document.getElementById('fcount').textContent=(ci+1)+' / '+deck.length},150);
+}
+function nextCard(d){ci=(ci+d+deck.length)%deck.length;showCard()}
+function shuffle(){for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}ci=0;showCard()}
+
+renderHome();
+</script>
+</body>
+</html>
