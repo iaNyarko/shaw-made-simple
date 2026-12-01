@@ -132,7 +132,7 @@ const store={
 /* ---------- course schedule (from INTA 603 outline) ---------- */
 const WEEKS=[
  {w:1, t:"Course overview", d:"Orientation, expectations, academic integrity (AI and plagiarism).", ch:[]},
- {w:2, t:"Introduction to International Law", d:"Nature of international law, public vs private, definition, legal character.", ch:[1]},
+ {w:2, t:"Introduction to International Law", d:"Nature of international law, public vs private, definition, legal character. Chapter 2 gives the theory background.", ch:[1,2]},
  {w:3, t:"Sources of International Law", d:"Article 38 ICJ Statute: treaties, custom, general principles, judicial decisions and writers, other sources.", ch:[3], flag:"The outline lists Chapter 16 for this week. In the 9th edition, Sources is Chapter 3 (Chapter 16 is State Succession). Worth checking with the lecturer."},
  {w:4, t:"International Legal Personality", d:"Who is a subject, statehood criteria, recognition (constitutive vs declaratory), IOs, liberation movements, individuals.", ch:[5,8]},
  {w:5, t:"Acquisition of Territory", d:"Occupation, prescription, cession, conquest, accretion; self-determination and the African state.", ch:[9]},
@@ -153,10 +153,12 @@ const CHAPTERS={
  14:"International Environmental Law",15:"The Law of Treaties",16:"State Succession",17:"Peaceful Settlement of Disputes",
  18:"The International Court of Justice",19:"Use of Force by States",20:"International Humanitarian Law",21:"The United Nations",22:"International Organisations"
 };
-const READY=[1];
+const READY=[1,2];
 
 /* ---------- CHAPTER 1 CONTENT (own words) ---------- */
 const CH1={
+ kicker:"Chapter 1 · Week 2",
+ course:"Course link: Module 1, nature of international law, public vs private, definition, legal character.",
  bigPicture:[
   "International law is mainly the law <b>between states</b>. It has no world parliament, no court every state must appear before, and no world police. So the first question is whether it is really 'law' at all.",
   "Shaw's answer is <b>yes</b>. Judging it against a national legal system misses the point. States <b>do</b> mostly obey it, for practical reasons: reciprocity, stability, reputation, and because it gives them a shared language for arguing.",
@@ -390,6 +392,217 @@ const CH1={
  ]
 };
 
+/* ---------- CHAPTER 2 ---------- */
+const CH2={
+ kicker:"Chapter 2 · Background for Weeks 2–3",
+ course:"Course link: Module 1 (legal character of international law) and a bridge into Module 2 (Sources). It explains the main <b>theories</b> lecturers expect you to name in essays.",
+ bigPicture:[
+  "Since 1945 international law has <b>expanded</b> in two directions: across more <b>states</b> (decolonisation) and into more <b>actors and topics</b>: individuals, international organisations, regional bodies, human rights, trade, environment, space, cyber, pandemics.",
+  "States are still the <b>primary</b> subjects, but no longer the only ones. Nuremberg, human rights treaties and the ICJ's <b>Reparation</b> opinion (1949) mark the shift.",
+  "The chapter then surveys the <b>theories</b> of what international law is: positivism (<b>Kelsen</b>, <b>Hart</b>), the revival of Natural Law, sociological and realist schools, McDougal's <b>policy-oriented</b> approach, Franck's <b>legitimacy</b>, and <b>critical legal studies</b> (Koskenniemi).",
+  "A modern worry is <b>fragmentation</b>: will specialist regimes (trade, human rights, environment) drift apart? Shaw's answer is no, not seriously. There are tools like <i>lex specialis</i> and a hierarchy with the ICJ at the top.",
+  "Shaw's conclusion is that international law is <b>more than a set of rules</b>. It's a <b>culture</b> of communicating claims and expectations, and law and politics are in a <b>symbiotic</b> relationship."
+ ],
+ sections:[
+ {title:"1. The expanding scope of international law",html:`
+  <p>Law reflects its society, so international law must keep pace with world change without being thrown into chaos. That tension between <b>stability and change</b> is a central problem.</p>
+  <ul>
+   <li><b>New challenges Shaw lists:</b> nuclear weapons (balance of terror, proliferation), deep-sea mining, international terrorism, non-state actors, <b>cyber warfare</b>, and the <b>COVID-19 pandemic</b>.</li>
+   <li><b>Scope today:</b> from space and the ocean floor to human rights, the financial system and cyber activity. It has gone far beyond its original concern with peace and war.</li>
+   <li><b>Why the system exists at all:</b> states that are supreme at home still need other states in an interdependent world. Accepting others' rights leads unavoidably to some legal order, however rough.</li>
+   <li><b>Power has shifted:</b> from Europe to the US and USSR, then decolonisation, the Soviet collapse, the rise of <b>China and India</b>, and globalisation (and the backlash against it). The old Eurocentric character has been "gravely weakened".</li>
+   <li><b>State-centred values</b> the system protects: non-intervention, territorial integrity, non-use of force, equal votes in the UN General Assembly.</li>
+   <li>Law has to be <b>certain enough</b> for states to plan around, and <b>flexible enough</b> to change when pressures build.</li>
+  </ul>`},
+ {title:"2. New actors: individuals",html:`
+  <p>19th-century positivism said only sovereign states were <b>subjects</b>; individuals and dependent territories were mere <b>objects</b>. That has broken down.</p>
+  <ul>
+   <li><b>Nuremberg and Tokyo Tribunals</b> (after WWII): individuals were held directly responsible for crimes against humanity and against peace, without the state standing in between.</li>
+   <li>This was reinforced by the <b>Yugoslavia and Rwanda tribunals</b> (mid-1990s), the <b>International Criminal Court</b> (Rome Statute 1998) and the <b>Genocide Convention</b> (1948).</li>
+   <li><b>Human rights:</b> the <b>Universal Declaration (1948)</b> is a guideline, not binding as such. The <b>European Convention (1950)</b> and the two <b>International Covenants (1966)</b> are binding on parties.</li>
+   <li>Individuals and companies can go directly to some tribunals (e.g. EU courts).</li>
+   <li>It remained controversial. Soviet writers (before perestroika) denied that individuals had rights, as distinct from duties, under international law.</li>
+  </ul>
+  <div class="exam"><b>Exam tip</b>This is the bridge to Week 4 (Legal Personality). Use it to show the shift from "states only" to a <b>plurality of subjects</b>.</div>`},
+ {title:"3. New actors: international and regional organisations",html:`
+  <ul>
+   <li>The rise of international organisations is perhaps <b>the key feature</b> of modern international law, and the <b>UN</b> (193 members) is by far the most important.</li>
+   <li>The <b>Security Council</b> can adopt resolutions <b>binding on all member states</b>, something unique in history.</li>
+   <li><b>Reparation for Injuries (ICJ Advisory Opinion, 1949):</b> after UN mediator <b>Count Bernadotte</b> was assassinated, the Court held that the <b>UN is a subject of international law</b> with its own legal personality and can bring international claims. The reasoning extends to bodies like the ILO and FAO.</li>
+   <li><b>Regional organisations:</b> security alliances (NATO, the former Warsaw Pact), regional identity bodies (<b>OAU, now the African Union</b>; the OAS), and the uniquely integrated <b>European Union</b>.</li>
+   <li>They create <b>regional–international law subsystems</b>: rules binding only their members, inside the universal framework.</li>
+  </ul>`},
+ {title:"4. New subject areas and globalisation",html:`
+  <ul>
+   <li>New fields: human rights, <b>international economic law</b> (finance, development), environment, space, ocean and seabed resources, international administrative law, labour standards, health regulation, communications.</li>
+   <li><b>Globalisation</b> means deepening economic, communications and cultural interdependence that operates largely outside national control.</li>
+   <li>It sparks near-ideological disputes, e.g. <b>free trade vs environmental protection</b>.</li>
+   <li><b>Democracy and human rights</b> act as counterweights to the classical emphasis on territorial sovereignty.</li>
+  </ul>`},
+ {title:"5. Positivism: Kelsen and Hart",html:`
+  <p><b>Positivism</b> studies law <i>as it is</i>, stripped of ethics. Morality belongs elsewhere.</p>
+  <h3>Hans Kelsen: the "Pure Theory of Law"</h3>
+  <ul>
+   <li>Law is defined purely in its own terms. Justice, politics, sociology and history are excluded.</li>
+   <li>Law is a <b>hierarchy of norms</b>: each rule is valid because a higher rule authorises it, all the way up to the <b>basic norm</b> (<i>Grundnorm</i>). Example: an official can enforce a fine because a court ordered it, the court has that power under an Act of Parliament, and so on up.</li>
+   <li><b>Weakness:</b> the basic norm itself rests on something non-legal (political). In the UK it would be parliamentary supremacy.</li>
+   <li><b>Applied to international law:</b> it's a <b>primitive</b> legal order (no strong legislature, courts or enforcement; reliance on self-help), resembling a pre-state society.</li>
+   <li>International law's basic norm: <b>states ought to behave as they have customarily behaved</b>. Then come three stages: (1) custom, including <i>pacta sunt servanda</i>; (2) treaties; (3) rules made by treaty-created bodies (e.g. ICJ decisions).</li>
+   <li><b>Critique:</b> it's <b>tautological</b> (states that obey rules ought to obey them), leaves no room for new practice to change the law, and never explains <b>why custom binds</b>. But it is logically elegant.</li>
+   <li><b>Extreme monism:</b> international and national law form one system, and international law is supreme.</li>
+  </ul>
+  <h3>H.L.A. Hart: <i>The Concept of Law</i> (1961)</h3>
+  <ul>
+   <li>Law is the union of <b>primary rules</b> (rules of conduct) and <b>secondary rules</b> (rules about rules: how to identify, change and adjudicate them).</li>
+   <li>Primitive societies have only primary rules, which brings uncertainty, rigidity and inefficiency.</li>
+   <li>International law has <b>primary rules only</b>: no central legislature, compulsory courts or enforcement. So there's no <b>rule of recognition</b> to test validity.</li>
+   <li>Hart's conclusion: international law is a <b>"set of rules"</b>, not yet a <b>"system"</b>. Perhaps <i>pacta sunt servanda</i> could one day become the validating rule.</li>
+   <li><b>Critique:</b> it over-focuses on rules (ignoring principles and policies) and underestimates how sophisticated and alive international law is.</li>
+  </ul>
+  <div class="exam"><b>Exam tip</b>Kelsen and Hart are the two names to drop in any "legal character" answer. Both are positivists who see international law as <i>primitive</i> or <i>incomplete</i>. Contrast that with Chapter 1, where Shaw shows it works in practice.</div>`},
+ {title:"6. Sociological and realist schools",html:`
+  <ul>
+   <li>As 20th-century certainties collapsed, attention moved to <b>how law actually works</b> in society.</li>
+   <li><b>Roscoe Pound:</b> law as <b>social engineering</b>, balancing competing interests efficiently.</li>
+   <li><b>Sociological school:</b> functional, not conceptual. What claims are made and how are they satisfied? It moved "from the ivory tower into the courtroom", drawing on psychology, anthropology and sociology.</li>
+   <li><b>Realism:</b> law is an institution with jobs to do. To understand it, study the behaviour of <b>courts and officials</b>, not a closed system of norms. Rules are no longer the heart of law.</li>
+  </ul>`},
+ {title:"7. The revival of Natural Law",html:`
+  <ul>
+   <li><b>Neo-Thomist:</b> a revival of Aquinas through the Catholic Church. Human dignity and the supremacy of reason; unjust laws are immoral (though not necessarily invalid).</li>
+   <li><b>Stammler:</b> "Natural Law with a changing content". A universal formal <i>concept</i> of law, with an <i>idea</i> of law (its purposes) that varies by society.</li>
+   <li><b>Gény and Duguit:</b> a sociological Natural Law, rooted in universal physical, psychological, social and historical facts.</li>
+   <li><b>Radbruch</b> (after the Nazi era): grossly unjust laws must be resisted in the name of a higher law.</li>
+   <li><b>Impact on international law:</b> the revival coincided with new international institutions and a concern for justice. Principles like <b>non-aggression</b> and <b>human rights</b> are rooted in Natural Law ideas.</li>
+  </ul>`},
+ {title:"8. New approaches: power, behaviouralism and systems",html:`
+  <ul>
+   <li><b>Traditional study</b> was historical and chronological (diplomatic history, institutions).</li>
+   <li><b>Power politics (after WWII):</b> international relations understood as the capacity to influence and dominate. A pessimistic view.</li>
+   <li><b>Behaviouralism:</b> uses social-science methods (psychology, sociology, field studies, <b>quantitative data</b>). It's more a <i>method</i> than a theory. It reflects the growth of the welfare state: law as a tool for social change, with judges as policy-makers.</li>
+   <li><b>Two strands:</b> (1) foreign-policy decision-making; (2) <b>international systems analysis</b>, where each system creates its own rules.</li>
+   <li><b>Balance of power (1848–1914):</b> at least five major players, shifting alliances, no wish to destroy rivals. It relied on <b>sovereignty</b> and freedom to switch sides.</li>
+   <li><b>Bipolar system (after 1945):</b> capitalism vs communism, rigid blocs (NATO/EC vs Warsaw Pact/COMECON), a non-aligned Third World, "frontier" conflicts (Korea, Berlin, Vietnam), and superpowers disciplining their own spheres (USSR in Hungary and Czechoslovakia; the US in Latin America).</li>
+   <li><b>Game theory:</b> rational decision-making in conflicts. A "game" is contrasted with a "fight" (defeating the opponent) and a "debate" (persuading).</li>
+   <li><b>The shift in perspective:</b> traditionally, international law was a list of <b>limits on sovereignty</b>. Newer theories see an <b>international order expanding its reach</b>.</li>
+  </ul>`},
+ {title:"9. McDougal: the policy-oriented (New Haven) approach",html:`
+  <ul>
+   <li>Law is a <b>comprehensive process of authoritative decision-making</b>, not a fixed set of rules. Rules are constantly made and remade.</li>
+   <li>The social process is people making claims to maximise <b>values</b>. McDougal lists eight: <b>power, wealth, enlightenment, skill, well-being, affection, respect, rectitude</b>.</li>
+   <li><b>Authority</b> means expectations about who may decide and how. <b>Control</b> means whether a decision is actually effective.</li>
+   <li>The focus is on the <b>"authoritative decision-maker"</b>: anyone (e.g. a foreign ministry official) whose choices have international significance, weighing community values, national interests and world-order values.</li>
+   <li>The overarching goal is <b>human dignity</b> (rooted, Reisman notes, in Natural Law).</li>
+  </ul>
+  <h3>Criticisms</h3>
+  <ul>
+   <li>It <b>downplays legal content</b>. States usually just accept and obey the rules rather than running a vast value analysis.</li>
+   <li>That could <b>weaken</b> international law.</li>
+   <li>"Human dignity" is <b>subjective</b> and reflects Western democratic values.</li>
+   <li><b>Koskenniemi:</b> it tends to <b>support the dominant power</b>.</li>
+   <li><b>Falk</b> accepts the broad approach but stresses human welfare <i>and</i> the importance of rules and structure.</li>
+  </ul>`},
+ {title:"10. Franck: legitimacy and fairness",html:`
+  <p><b>Thomas Franck</b> asks why states obey international law despite its weak structures. His answer is <b>legitimacy</b>: a quality of a rule or rule-making body that <b>pulls states towards compliance</b>, because they believe it came about and operates through <b>right process</b>.</p>
+  <p>Compliance shows not only in obedience but in violators <b>still deferring</b> to the rule (making excuses, denying the facts).</p>
+  <h3>Four properties of legitimacy</h3>
+  <ol>
+   <li><b>Determinacy:</b> clear, transparent content</li>
+   <li><b>Symbolic validation:</b> signals of authority and approval</li>
+   <li><b>Coherence:</b> consistent, general application</li>
+   <li><b>Adherence:</b> fits within an organised hierarchy of rules</li>
+  </ol>
+  <p>Legitimacy plus justice adds up to <b>fairness</b>, which Franck sees as the most important question for international law. He also notes an <b>"emerging right to individuality"</b> amid a global identity crisis.</p>
+  <h3>Legality vs legitimacy (Shaw's matrix)</h3>
+  <div class="tablewrap"><table>
+   <tr><th></th><th>Legitimate</th><th>Not legitimate</th></tr>
+   <tr><td><b>Legal</b></td><td>Doubly approved, strong</td><td>Can't survive long term</td></tr>
+   <tr><td><b>Illegal</b></td><td>Likely seed of a <b>new rule</b></td><td>Doubly condemned</td></tr>
+  </table></div>
+  <div class="exam"><b>Exam tip</b>The matrix is gold for use-of-force questions later (Week 11). Kosovo 1999 is often described as "illegal but legitimate".</div>`},
+ {title:"11. Critical legal studies (NAIL) and feminist approaches",html:`
+  <ul>
+   <li>Mainstream thought has largely <b>abandoned the search for one grand theory</b>, focusing instead on specific areas and dispute settlement.</li>
+   <li><b>Critical legal studies</b> (also called <b>New Approaches to International Law, NAIL</b>) highlights the system's <b>inconsistencies</b>.</li>
+   <li>International law transplanted <b>liberal</b> domestic ideas. Liberalism tries to balance individual freedom against social order but always ends up favouring one. Justice is either <b>subjective</b> or <b>imposed</b>, so liberalism is compromised either way.</li>
+   <li>Legal concepts aren't neutral. They <b>reflect power relationships</b>. Koskenniemi calls this "the problem of power in concepts".</li>
+   <li><b>Koskenniemi</b> also stresses the tensions between <b>universalism vs particularism</b> and <b>formalism (rules) vs dynamism (policy)</b>, and warns that policy approaches can serve the powerful.</li>
+   <li><b>Bottom line:</b> law is <b>indeterminate</b>, there's no coherent system, and attention should go to context-specific concepts reflecting power.</li>
+   <li><b>Feminist approaches:</b> the absence of women from international institutions and processes, and substantive law that long ignored women's needs.</li>
+  </ul>`},
+ {title:"12. Fragmentation, and Shaw's conclusion",html:`
+  <ul>
+   <li><b>The fear:</b> specialist fields (trade, environment, human rights), each with its own institutions, may split international law into disconnected regimes with conflicting interpretations.</li>
+   <li>This is driven by <b>globalisation</b>, i.e. specialised, relatively autonomous spheres of activity.</li>
+  </ul>
+  <h3>Why Shaw isn't too worried</h3>
+  <ul>
+   <li>A strong <b>presumption against conflict</b> between norms.</li>
+   <li><b><i>Lex specialis derogat legi generali</i></b>: the specific rule prevails over the general one.</li>
+   <li>International law has always had to reconcile general treaties, specific treaties and custom.</li>
+   <li>Specialist fields increasingly <b>link up</b>.</li>
+   <li>A <b>hierarchy</b> of authority exists, with the <b>ICJ at the summit</b>.</li>
+   <li><b>ILC Report on Fragmentation (2006):</b> (1) special treaty regimes, which shouldn't be called "self-contained", haven't seriously undermined legal security, predictability or equality; (2) more attention is needed to rules for handling <b>collisions</b> between norms and regimes.</li>
+  </ul>
+  <div class="note"><b>Conclusion:</b> international law is <b>more than rules</b>. It is a <b>culture</b>: a way of communicating claims, counter-claims and expectations, and a framework for ranking them. It's not the only way to handle cross-border issues, but it carries special prestige because it consists of mutually accepted obligations. <b>Law and politics are distinct but symbiotic.</b></div>`}
+ ],
+ theories:[
+  ["Positivism – Kelsen","Pure hierarchy of norms up to a basic norm","Primitive legal order; basic norm = states should act as they customarily have","Tautological; doesn't explain why custom binds"],
+  ["Positivism – Hart","Primary + secondary rules","A 'set of rules', not yet a 'system' (no rule of recognition)","Ignores principles and policies; underrates the system"],
+  ["Sociological / Realist – Pound","Law as social engineering; watch courts and officials","Study what actually happens, not abstract rules","Downplays rules, history and ethics"],
+  ["Natural Law revival – Radbruch, Stammler, Gény, Duguit","Law answers to higher justice","Roots of non-aggression and human rights","Subjective; whose justice?"],
+  ["Behaviouralism / systems analysis","Social-science methods; each system makes its own rules","Balance of power and bipolar systems shape the law","A method more than a theory"],
+  ["Policy-oriented – McDougal","Law = authoritative decision-making to maximise values","Goal of human dignity; focus on the decision-maker","Minimises law; subjective; can serve the powerful"],
+  ["Legitimacy – Franck","Rules pull towards compliance through right process","Determinacy, symbolic validation, coherence, adherence; fairness","Hard to measure; legitimacy is not legality"],
+  ["Critical legal studies – Koskenniemi","Law reflects power; liberalism's contradictions","Indeterminate; no coherent system; context matters","Can seem nihilistic; offers few answers"],
+  ["Feminist approaches","Gender in structures and substance","Women absent from institutions; needs ignored","Still developing"]
+ ],
+ terms:[
+  ["Subjects vs objects","Old positivist split: states are subjects with rights and duties; individuals and dependent territories are mere objects."],
+  ["Reparation for Injuries (1949)","ICJ Advisory Opinion: the UN has international legal personality and can bring claims (after Count Bernadotte's assassination)."],
+  ["Regional–international subsystems","Rules binding only members of a regional body (e.g. AU, EU, OAS) inside the universal system."],
+  ["Globalisation","Growing economic, communications and cultural interdependence operating largely outside national control."],
+  ["Pure Theory of Law","Kelsen's theory: law studied purely in its own terms, as a hierarchy of norms."],
+  ["Basic norm (Grundnorm)","Kelsen: the ultimate norm validating a legal system. For international law: states ought to behave as they customarily have."],
+  ["Primary / secondary rules","Hart: rules of conduct vs rules about identifying, changing and applying rules."],
+  ["Rule of recognition","Hart: the secondary rule used to test which rules are valid law. International law lacks one."],
+  ["Social engineering","Pound: law as a means of balancing competing social interests."],
+  ["Legal realism","Law is what courts and officials actually do, not just written rules."],
+  ["Behaviouralism","Applying social-science methods and data to international relations and law."],
+  ["Policy-oriented (New Haven) school","McDougal: international law as a process of authoritative decision serving values, above all human dignity."],
+  ["Authority and control","McDougal: who is expected to decide (authority) vs whether the decision actually works (control)."],
+  ["Legitimacy","Franck: the quality of a rule that pulls states towards compliance because it was made through right process."],
+  ["Critical legal studies (NAIL)","The view that international law is indeterminate and reflects power; liberalism's internal contradictions."],
+  ["Fragmentation","The fear that specialist regimes will split international law into unconnected systems."],
+  ["Lex specialis","The specific rule prevails over the general rule (lex generalis)."],
+  ["Self-contained regime","A specialist regime claiming its own rules. The ILC says the label is misleading."]
+ ],
+ examQs:[
+  {q:"Compare Kelsen's and Hart's accounts of international law. Does either convincingly deny that it is a legal system?",
+   a:["Positivism: law as it is, not as it ought to be.","Kelsen: hierarchy of norms, basic norm; international law as primitive; custom, then treaties, then organs; extreme monism.","Critique: tautology; can't explain change or why custom binds.","Hart: primary and secondary rules; no rule of recognition, so a 'set of rules' not a 'system'.","Critique: over-focus on rules; underestimates the system's sophistication; secondary-rule-like features exist (VCLT, ICJ Statute Art 38).","Conclude with Shaw: international law is a distinct, decentralised legal system and 'more than rules'."]},
+  {q:"\"International law is simply a process of authoritative decision-making.\" Evaluate the policy-oriented approach.",
+   a:["McDougal: law as process; eight values; authority vs control; the decision-maker; human dignity.","Strengths: realistic about power; captures how officials actually decide; dynamic.","Weaknesses: minimises rules; subjective values; Western bias; Koskenniemi says it serves dominant powers.","Alternatives: Falk (welfare plus rules), Franck (legitimacy).","Balanced conclusion: rules and process both matter."]},
+  {q:"Why do states obey international law? Discuss with reference to Franck's theory of legitimacy.",
+   a:["Link to Chapter 1 reasons (reciprocity, stability, reputation).","Franck: legitimacy pulls towards compliance through right process.","Four properties: determinacy, symbolic validation, coherence, adherence; plus fairness.","Evidence: violators still defer to the rule (excuses, denials).","The legal/legitimate matrix; illegal but legitimate acts can seed new rules.","Limits: legitimacy is subjective and may diverge from legality."]},
+  {q:"Is international law fragmenting? Discuss.",
+   a:["Expansion into specialist fields driven by globalisation.","The risk: conflicting regimes and interpretations.","Counter-forces: presumption against conflict; lex specialis; long experience reconciling sources; cross-linking fields; ICJ at the summit.","ILC 2006 report: no serious damage, but collisions need attention.","Conclusion: diversification, not disintegration."]}
+ ],
+ quiz:[
+  {q:"In the Reparation for Injuries opinion (1949), the ICJ held that…",o:["Only states can bring international claims","The UN has international legal personality","Individuals are subjects of international law","Israel was not responsible for Bernadotte's death"],a:1,w:"The Court found the UN is a subject of international law able to bring claims to protect its agents."},
+  {q:"For Kelsen, the basic norm of international law is that…",o:["Treaties must be ratified","States ought to behave as they have customarily behaved","The UN Charter prevails","Might is right"],a:1,w:"Custom sits at the base. Pacta sunt servanda and treaty law build on it."},
+  {q:"Hart concluded that international law is…",o:["A complete legal system","Not law at all","A 'set of rules' lacking a rule of recognition","Superior to national law"],a:2,w:"It has primary rules but lacks the secondary rules (especially a rule of recognition) that make a 'system'."},
+  {q:"Kelsen's theory is criticised as tautological because…",o:["It ignores treaties","It says states that obey rules ought to obey them","It denies custom","It's monist"],a:1,w:"The basic norm just restates that customary behaviour ought to be followed, without explaining why."},
+  {q:"Which is NOT one of McDougal's eight values?",o:["Wealth","Rectitude","Sovereignty","Enlightenment"],a:2,w:"The eight are power, wealth, enlightenment, skill, well-being, affection, respect and rectitude."},
+  {q:"Franck's four properties of legitimacy are…",o:["Consent, custom, treaty, force","Determinacy, symbolic validation, coherence, adherence","Power, wealth, respect, rectitude","Universality, equality, sovereignty, reciprocity"],a:1,w:"These four, according to Franck, make a rule pull states towards compliance."},
+  {q:"On Shaw's matrix, a practice that is illegal but legitimate…",o:["Is doubly condemned","Can't last","Is likely to become the core of a new rule","Is automatically lawful"],a:2,w:"Widely accepted practice that breaks old rules can drive legal change."},
+  {q:"Which writer is most associated with critical legal studies in international law?",o:["McDougal","Koskenniemi","Franck","Pound"],a:1,w:"Koskenniemi highlights indeterminacy and 'power in concepts'."},
+  {q:"The principle that a specific rule prevails over a general one is…",o:["Pacta sunt servanda","Jus cogens","Lex specialis derogat legi generali","Rebus sic stantibus"],a:2,w:"It's a key tool against fragmentation."},
+  {q:"The Universal Declaration of Human Rights (1948) is described by Shaw as…",o:["A binding treaty","A guideline, not legally binding as such","Part of the UN Charter","A Security Council resolution"],a:1,w:"Binding obligations came later in the 1966 Covenants and regional treaties such as the European Convention of 1950."}
+ ]
+};
+
+const CHDATA={1:CH1,2:CH2};
+
 /* ---------- Flashcards (all chapters, add as built) ---------- */
 const CARDS=[
  ...CH1.terms.map(t=>({f:t[0],b:t[1],ch:1})),
@@ -398,7 +611,8 @@ const CARDS=[
  {f:"Korea (1950)",b:"Rare UN military enforcement, possible only because the USSR was boycotting the Security Council.",ch:1},
  {f:"Peace of Westphalia (1648)",b:"End of the religious wars and the start of the modern system of sovereign states. Positivism grows from here.",ch:1},
  {f:"Triepel",b:"German dualist: international and domestic law are separate planes; international law rests on states' 'common will'.",ch:1},
- {f:"Tunkin",b:"Soviet jurist: peaceful co-existence; one universal system based on agreement between states of different social systems.",ch:1}
+ {f:"Tunkin",b:"Soviet jurist: peaceful co-existence; one universal system based on agreement between states of different social systems.",ch:1},
+ ...CH2.terms.map(t=>({f:t[0],b:t[1],ch:2}))
 ];
 
 /* ---------- rendering ---------- */
@@ -487,22 +701,16 @@ function renderSoon(n){
   <button class="btn small" onclick="go('home')">Back to schedule</button></div>`;
 }
 
-let curTab='notes';
+let curTab='notes',curCh=1;
 function renderChapter(n){
-  if(n!==1){renderSoon(n);return}
+  const C=CHDATA[n]; if(!C){renderSoon(n);return}
+  if(curCh!==n){curTab='notes';curCh=n}
   store.set('lastCh',n);
-  const C=CH1;
-  let h=`<div class="kicker">Chapter 1 · Week 2</div><h1>${CHAPTERS[1]}</h1>
-  <p class="muted ui" style="font-size:14px">Course link: Module 1, nature of international law, public vs private, definition, legal character.</p>
-  <nav class="tabs">
-    <button class="tab" data-t="notes" onclick="showTab('notes')">Notes</button>
-    <button class="tab" data-t="timeline" onclick="showTab('timeline')">Timeline</button>
-    <button class="tab" data-t="terms" onclick="showTab('terms')">Key terms</button>
-    <button class="tab" data-t="essay" onclick="showTab('essay')">Essay guide</button>
-    <button class="tab" data-t="exam" onclick="showTab('exam')">Exam Qs</button>
-    <button class="tab" data-t="quiz" onclick="showTab('quiz')">Quiz</button>
-  </nav>
-
+  const tabs=[['notes','Notes'],C.people?['timeline','Timeline']:null,C.theories?['theories','Theory map']:null,['terms','Key terms'],C.essay?['essay','Essay guide']:null,['exam','Exam Qs'],['quiz','Quiz']].filter(Boolean);
+  if(!tabs.find(t=>t[0]===curTab))curTab='notes';
+  let h=`<div class="kicker">${C.kicker}</div><h1>${CHAPTERS[n]}</h1>
+  <p class="muted ui" style="font-size:14px">${C.course}</p>
+  <nav class="tabs">${tabs.map(t=>`<button class="tab" data-t="${t[0]}" onclick="showTab('${t[0]}')">${t[1]}</button>`).join('')}</nav>
   <section id="t-notes">
     <h2>The big picture</h2>
     <div class="card"><ol class="big5">${C.bigPicture.map(x=>`<li>${x}</li>`).join('')}</ol></div>
@@ -510,20 +718,16 @@ function renderChapter(n){
     <input class="searchbox ui" placeholder="Search these notes…" oninput="filterNotes(this.value)">
     <div class="row" style="margin:8px 0"><button class="btn small ghost" onclick="toggleAll(true)">Open all</button><button class="btn small ghost" onclick="toggleAll(false)">Close all</button></div>
     ${C.sections.map((s,i)=>`<details class="sec" ${i===0?'open':''}><summary>${s.title}</summary><div class="secbody">${s.html}</div></details>`).join('')}
-  </section>
-
-  <section id="t-timeline" class="hidden">
-    <h2>Landmarks in the story</h2>
+  </section>`;
+  if(C.people)h+=`<section id="t-timeline" class="hidden"><h2>Landmarks in the story</h2>
     <p class="muted">Chapter 1 has few cases. What matters is the <b>sequence of ideas and events</b>.</p>
-    <div class="timeline">${C.people.map(p=>`<div class="tl"><div class="when">${p[0]}</div><b>${p[1]}</b><div class="muted" style="font-size:14.5px">${p[2]}</div></div>`).join('')}</div>
-  </section>
-
-  <section id="t-terms" class="hidden">
-    <h2>Key terms</h2>
-    <div class="terms">${C.terms.map(t=>`<div class="term"><b>${t[0]}</b><span style="font-size:15px">${t[1]}</span></div>`).join('')}</div>
-  </section>
-
-  <section id="t-essay" class="hidden">
+    <div class="timeline">${C.people.map(p=>`<div class="tl"><div class="when">${p[0]}</div><b>${p[1]}</b><div class="muted" style="font-size:14.5px">${p[2]}</div></div>`).join('')}</div></section>`;
+  if(C.theories)h+=`<section id="t-theories" class="hidden"><h2>Theory map</h2>
+    <p class="muted">Every theory in the chapter at a glance. Learn one strength and one criticism for each.</p>
+    ${C.theories.map(t=>`<div class="card"><b>${t[0]}</b><p style="margin:6px 0 2px"><span class="kicker" style="font-size:10.5px">Core idea</span><br>${t[1]}</p><p style="margin:6px 0 2px"><span class="kicker" style="font-size:10.5px">On international law</span><br>${t[2]}</p><p style="margin:6px 0 0"><span class="kicker" style="font-size:10.5px;color:var(--bad)">Criticism</span><br>${t[3]}</p></div>`).join('')}</section>`;
+  h+=`<section id="t-terms" class="hidden"><h2>Key terms</h2>
+    <div class="terms">${C.terms.map(t=>`<div class="term"><b>${t[0]}</b><span style="font-size:15px">${t[1]}</span></div>`).join('')}</div></section>`;
+  if(C.essay)h+=`<section id="t-essay" class="hidden">
     <h2>Reflective essay guide</h2>
     <div class="note">${C.essay.intro}</div>
     <h3>Pick one question to reflect on</h3>
@@ -537,23 +741,18 @@ function renderChapter(n){
       <li>One well-developed idea beats five thin ones.</li>
       <li>A local or African example makes it stand out (decolonisation, Ghana in 1957, the African Union, ECOWAS).</li>
       <li>Engage with the other side, e.g. "A realist would reply that…".</li>
-    </ul></div>
-  </section>
-
-  <section id="t-exam" class="hidden">
-    <h2>Practice exam questions</h2>
+    </ul></div></section>`;
+  h+=`<section id="t-exam" class="hidden"><h2>Practice exam questions</h2>
     <p class="muted">Try outlining an answer first, then compare with the plan.</p>
     ${C.examQs.map((e,i)=>`<div class="card"><p style="margin-top:0"><b>Q${i+1}.</b> ${e.q}</p><details><summary class="ui" style="cursor:pointer;color:var(--accent);font-size:14px;font-weight:600">Show answer plan</summary><ol style="padding-left:20px">${e.a.map(x=>`<li>${x}</li>`).join('')}</ol></details></div>`).join('')}
   </section>
-
-  <section id="t-quiz" class="hidden">
-    <h2>Quick quiz</h2>
+  <section id="t-quiz" class="hidden"><h2>Quick quiz</h2>
     <p class="muted ui" style="font-size:14px" id="score">Tap an answer to check it.</p>
     ${C.quiz.map((q,i)=>`<div class="card q" id="q${i}"><b>${i+1}. ${q.q}</b><div class="opts">${q.o.map((o,j)=>`<button class="opt" onclick="answer(${i},${j})">${o}</button>`).join('')}</div><div class="why" id="w${i}"></div></div>`).join('')}
-    <button class="btn small ghost" onclick="renderChapter(1);showTab('quiz')">Reset quiz</button>
+    <button class="btn small ghost" onclick="renderChapter(${n});showTab('quiz')">Reset quiz</button>
   </section>
-
-  <div class="donebar"><span class="ui" style="font-weight:600">${chDone(1)?'✓ You marked this chapter done':'Finished this chapter?'}</span><button class="btn small" onclick="toggleDone(1)">${chDone(1)?'Undo':'Mark as done'}</button></div>`;
+  <div class="row" style="margin-top:22px">${CHDATA[n-1]?`<button class="btn small ghost" onclick="go('ch',${n-1})">‹ Chapter ${n-1}</button>`:''}<span class="spacer"></span>${CHAPTERS[n+1]?`<button class="btn small ghost" onclick="go('${CHDATA[n+1]?'ch':'soon'}',${n+1})">Chapter ${n+1} ›</button>`:''}</div>
+  <div class="donebar"><span class="ui" style="font-weight:600">${chDone(n)?'✓ You marked this chapter done':'Finished this chapter?'}</span><button class="btn small" onclick="toggleDone(${n})">${chDone(n)?'Undo':'Mark as done'}</button></div>`;
   app.innerHTML=h;
   quizState={right:0,answered:0};
   showTab(curTab);
@@ -573,14 +772,14 @@ function filterNotes(q){
 }
 let quizState={right:0,answered:0};
 function answer(i,j){
-  const q=CH1.quiz[i],box=document.getElementById('q'+i);
+  const q=CHDATA[curCh].quiz[i],box=document.getElementById('q'+i);
   if(box.dataset.done)return; box.dataset.done=1;
   const btns=box.querySelectorAll('.opt');
   btns[q.a].classList.add('right'); if(j!==q.a)btns[j].classList.add('wrong');
   const w=document.getElementById('w'+i);
   w.innerHTML=(j===q.a?'<b style="color:var(--ok)">Correct.</b> ':'<b style="color:var(--bad)">Not quite.</b> ')+q.w; w.classList.add('show');
   quizState.answered++; if(j===q.a)quizState.right++;
-  document.getElementById('score').textContent=`Score: ${quizState.right} / ${quizState.answered}`+(quizState.answered===CH1.quiz.length?(quizState.right>=8?'. Excellent!':' · Review the notes and try again.'):'');
+  document.getElementById('score').textContent=`Score: ${quizState.right} / ${quizState.answered}`+(quizState.answered===CHDATA[curCh].quiz.length?(quizState.right>=8?'. Excellent!':' · Review the notes and try again.'):'');
 }
 function toggleDone(n){done[n]=!done[n];store.set('done',done);renderChapter(n)}
 
@@ -596,7 +795,7 @@ function renderCards(){
 }
 function showCard(){
   const c=deck[ci];document.getElementById('fc').classList.remove('flip');
-  setTimeout(()=>{document.getElementById('ff').textContent=c.f;document.getElementById('fb').textContent=c.b;
+  setTimeout(()=>{if(!document.getElementById('ff'))return;document.getElementById('ff').textContent=c.f;document.getElementById('fb').textContent=c.b;
   document.getElementById('fmeta').textContent='Chapter '+c.ch;document.getElementById('fcount').textContent=(ci+1)+' / '+deck.length},150);
 }
 function nextCard(d){ci=(ci+d+deck.length)%deck.length;showCard()}
