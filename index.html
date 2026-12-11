@@ -133,7 +133,7 @@ const store={
 const WEEKS=[
  {w:1, t:"Course overview", d:"Orientation, expectations, academic integrity (AI and plagiarism).", ch:[]},
  {w:2, t:"Introduction to International Law", d:"Nature of international law, public vs private, definition, legal character. Chapter 2 gives the theory background.", ch:[1,2]},
- {w:3, t:"Sources of International Law", d:"Article 38 ICJ Statute: treaties, custom, general principles, judicial decisions and writers, other sources.", ch:[3], flag:"The outline lists Chapter 16 for this week. In the 9th edition, Sources is Chapter 3 (Chapter 16 is State Succession). Worth checking with the lecturer."},
+ {w:3, t:"Sources of International Law", d:"Article 38 ICJ Statute: treaties, custom, general principles, judicial decisions and writers, other sources.", ch:[3,4], flag:"The outline lists Chapter 16 for this week. In the 9th edition, Sources is Chapter 3 (Chapter 16 is State Succession). Worth checking with the lecturer."},
  {w:4, t:"International Legal Personality", d:"Who is a subject, statehood criteria, recognition (constitutive vs declaratory), IOs, liberation movements, individuals.", ch:[5,8]},
  {w:5, t:"Acquisition of Territory", d:"Occupation, prescription, cession, conquest, accretion; self-determination and the African state.", ch:[9]},
  {w:6, t:"Exercise of Jurisdiction", d:"Territorial, nationality, protective, passive personality and universal jurisdiction; extradition.", ch:[11]},
@@ -153,7 +153,7 @@ const CHAPTERS={
  14:"International Environmental Law",15:"The Law of Treaties",16:"State Succession",17:"Peaceful Settlement of Disputes",
  18:"The International Court of Justice",19:"Use of Force by States",20:"International Humanitarian Law",21:"The United Nations",22:"International Organisations"
 };
-const READY=[1,2];
+const READY=[1,2,3,4];
 
 /* ---------- CHAPTER 1 CONTENT (own words) ---------- */
 const CH1={
@@ -601,7 +601,540 @@ const CH2={
  ]
 };
 
-const CHDATA={1:CH1,2:CH2};
+/* ---------- CHAPTERS 3 & 4 ---------- */
+const CH3={
+ kicker:"Chapter 3 · Week 3",
+ course:"Course link: Module 2, Sources of International Law. Article 38 ICJ Statute: treaties, custom, general principles, judicial decisions and writers, other possible sources. <b>This is the most examined chapter in the course.</b>",
+ bigPicture:[
+  "International law has no parliament, so the big question is <b>where do you find the law?</b> The standard answer is <b>Article 38(1) of the ICJ Statute</b>: (a) treaties, (b) custom, (c) general principles of law, (d) judicial decisions and leading writers as <i>subsidiary</i> means.",
+  "<b>Custom</b> needs two elements: <b>state practice</b> (what states do) and <b>opinio juris</b> (the belief that they do it because the law requires it). The key cases are <i>Asylum</i>, <i>North Sea Continental Shelf</i>, <i>Lotus</i> and <i>Nicaragua</i>.",
+  "Custom binds all states, <b>except a persistent objector</b> that opposed the rule from the start (<i>Anglo-Norwegian Fisheries</i>). There can also be <b>regional or local</b> custom (<i>Right of Passage</i>), which needs stricter proof.",
+  "<b>Treaties</b> bind only the parties, but can <b>codify</b> custom or <b>generate</b> new custom. A treaty rule and an identical customary rule <b>exist side by side</b> (<i>Nicaragua</i>).",
+  "Beyond Article 38: <b>General Assembly resolutions</b> (not binding, but evidence of practice and opinio juris), <b>soft law</b>, the <b>ILC</b>, and <b>unilateral acts</b> (<i>Nuclear Tests</i>). At the top of the hierarchy sit <b>jus cogens</b> (no derogation) and <b>erga omnes</b> obligations (owed to everyone)."
+ ],
+ sections:[
+ {title:"1. The problem, and Article 38(1)",html:`
+  <p>In a national system you look up the statute and the cases. Internationally there is no legislature and no compulsory court, so identifying the law is itself the challenge. "Sources" here means the <b>technical processes</b> by which rules arise, not morality or libraries.</p>
+  <h3>Article 38(1) ICJ Statute: the Court shall apply</h3>
+  <ol type="a">
+   <li><b>International conventions</b> (treaties), general or particular, establishing rules expressly recognised by the parties to the dispute</li>
+   <li><b>International custom</b>, as evidence of a general practice accepted as law</li>
+   <li><b>General principles of law</b> recognised by civilised nations</li>
+   <li>Subject to <b>Article 59</b>, <b>judicial decisions</b> and the teachings of the most highly qualified <b>publicists</b>, as <b>subsidiary</b> means for determining the rules of law</li>
+  </ol>
+  <ul>
+   <li>Strictly, it only tells the ICJ what to apply. But all UN members are automatically parties to the Statute (Article 93 UN Charter), so it is accepted as the <b>universal statement</b> of sources.</li>
+   <li><b>Law-creating vs law-determining:</b> some writers say (a)–(c) <i>create</i> law while (d) only <i>identifies</i> it. In practice the line blurs. Treaties often restate custom, and ICJ judgments sometimes effectively create law.</li>
+   <li><b>Formal vs material sources:</b> formal sources give a rule its binding force, material sources supply its content. Shaw finds this distinction unhelpful in international law.</li>
+  </ul>
+  <div class="exam"><b>Exam tip</b>Open any sources answer by setting out Article 38(1), then note it isn't a strict hierarchy and omits newer developments (GA resolutions, soft law, jus cogens).</div>`},
+ {title:"2. Custom: why it matters, and its two elements",html:`
+  <ul>
+   <li>In domestic systems custom is minor. In international law it is a <b>dynamic</b> source, because there is no central legislature.</li>
+   <li><b>Debate:</b> some say custom is too slow and clumsy today; others say it matters more than treaties because it binds <b>everyone</b>.</li>
+   <li><b>Shaw's view:</b> custom mirrors the decentralised system. It is "democratic" (all states take part, though powerful states weigh more), it can change without a world conference, and it is flexible, if imprecise. Example: the <b>exclusive economic zone</b> emerged through custom.</li>
+  </ul>
+  <h3>The two elements</h3>
+  <ol>
+   <li><b>State practice</b> (the material fact): what states actually do</li>
+   <li><b>Opinio juris sive necessitatis</b> (the psychological element): the belief that the practice is <b>legally required or permitted</b></li>
+  </ol>
+  <p>Confirmed in <b>Libya/Malta</b>: custom is found mainly in "actual practice and opinio juris".</p>
+  <p><b>Why opinio juris is needed:</b> states do many things out of goodwill, courtesy or politics (admitting tourists, giving aid). Without the belief element, custom couldn't be separated from comity or morality. The concept was formulated by <b>François Gény</b>.</p>
+  <ul>
+   <li><b>Positivists</b> stress opinio juris (custom as tacit consent). Even a single act could suffice.</li>
+   <li><b>Kelsen</b> downplays it: courts decide whether usage has become custom.</li>
+  </ul>`},
+ {title:"3. State practice: duration, uniformity, generality",html:`
+  <ul>
+   <li><b>Duration:</b> no fixed time. Air and space law custom formed quickly. Duration is the <b>least important</b> factor.</li>
+   <li><b>Asylum case (ICJ 1950):</b> Colombia gave asylum to Haya de la Torre in its Lima embassy and claimed a Latin American custom allowing it to qualify the offence unilaterally. The Court required a <b>"constant and uniform usage"</b> and found the practice too uncertain and contradictory. (This was regional custom, so the bar may be higher.)</li>
+   <li><b>Anglo-Norwegian Fisheries (1951):</b> the UK's alleged "10-mile bay rule" failed because practice wasn't uniform enough.</li>
+   <li><b>North Sea Continental Shelf (1969):</b> practice must be <b>extensive and virtually uniform</b>, including that of <b>specially affected states</b>. A short time is fine if these conditions are met.</li>
+   <li><b>Nicaragua v US (1986):</b> perfect conformity isn't needed. Conduct must be <b>generally consistent</b>, and inconsistent conduct should be treated as a <b>breach</b> of the rule, not as recognition of a new one.</li>
+  </ul>
+  <h3>"Instant custom"</h3>
+  <p><b>Bin Cheng</b> argued repetition isn't needed if opinio juris is clear. Examples: airspace sovereignty (around WWI) and the freedom of satellite orbits after Sputnik. This is criticised, but in <b>new fields</b> with no competing rule, custom can form very fast.</p>
+  <h3>Power and specially affected states</h3>
+  <ul>
+   <li><b>De Visscher's road analogy:</b> custom forms like a path across empty land. Users gradually converge on one line until it becomes the road, and heavier states leave deeper footprints.</li>
+   <li>Custom needs the <b>concurrence of the major powers in that field</b>. A territorial-sea rule won't become law without the great maritime nations, however many landlocked states want it. (Examples: UK influence on 19th-century sea law; USSR and US on space law.)</li>
+   <li><b>Universality isn't required, but some correlation with power is.</b></li>
+  </ul>
+  <h3>Omissions</h3>
+  <ul>
+   <li>Not acting can be evidence, but a long "failure to launch satellites" before 1957 obviously wasn't a rule against it.</li>
+   <li><b>Lotus (PCIJ 1927):</b> abstention creates custom only if based on a <b>conscious duty to abstain</b>.</li>
+   <li>Acquiescence requires <b>full knowledge</b> of the rule.</li>
+  </ul>`},
+ {title:"4. What counts as state practice?",html:`
+  <ul>
+   <li>A state is thousands of officials, so look broadly: <b>legislation, administrative acts, domestic court decisions, treaties, diplomatic correspondence, official statements, legal advisers' opinions, manuals, memoirs</b>, and votes and statements at the UN.</li>
+   <li><b>International organisations' practice</b> counts too, e.g. the UN's own conduct informed the <i>Reparation</i> opinion.</li>
+   <li><b>The Scotia (US Supreme Court 1871):</b> near-identical national shipping laws (based on a British Act) formed an international custom on navigation lights.</li>
+   <li><b>Claims vs physical acts:</b> a minority view says only physical acts count. The majority (and Shaw) say <b>claims and statements count</b>, because claims and counter-claims are how states communicate their legal views. Weight varies by context.</li>
+   <li>A good working definition: <b>any act or statement by a state from which views about customary law can be inferred</b>.</li>
+  </ul>`},
+ {title:"5. Opinio juris, and how custom changes",html:`
+  <ul>
+   <li>Opinio juris <b>turns usage into custom</b>: practice undertaken "with a sense of legal right or obligation" (ILC Conclusions on Identification of Customary International Law, 2018).</li>
+   <li><b>Lotus (PCIJ 1927):</b> a French ship (<i>Lotus</i>) collided with a Turkish ship (<i>Boz-Kourt</i>) on the high seas and Turks died. Turkey prosecuted the French officer. France argued only the flag state could prosecute, pointing to the absence of past prosecutions. The Court held that abstention ≠ custom unless states were <b>conscious of a duty</b> to abstain.</li>
+   <li><b>North Sea Continental Shelf (1969):</b> Germany had signed but <b>not ratified</b> the 1958 Geneva Convention, so the question was whether the "equidistance" rule (Art 6) had become custom. <b>No.</b> The ILC had proposed it hesitantly, and later practice lacked a <b>general recognition</b> that a legal obligation was involved.</li>
+   <li><b>Nicaragua (1986)</b> reaffirmed both elements. <b>Germany v Italy (2012)</b>: states sometimes grant more immunity than required, and that generosity carries no opinio juris.</li>
+   <li><b>Diallo (2007):</b> the widespread use of investment treaties didn't show a change in customary diplomatic protection. It "could equally show the contrary".</li>
+  </ul>
+  <h3>The paradox of change</h3>
+  <p>If custom requires acting <i>in accordance with</i> law, how can a new rule ever arise? (Claiming a 12-mile sea when the rule was 3 miles is initially a breach.)</p>
+  <p><b>Answer:</b> treat it as a <b>process</b>. A state acts believing the behaviour <i>is becoming</i> law. If others follow, a new rule forms; if they reject it, it withers and the old rule is reinforced. In <i>Nicaragua</i> the Court noted that a novel claim shared by other states may modify custom. The change point is hard to pinpoint, because change is "spasmodic".</p>
+  <ul>
+   <li><b>Judge Tanaka</b> (dissent, North Sea) would infer opinio juris from practice plus necessity. Shaw thinks states still need to signal that they're acting <i>legally</i>, not politically.</li>
+   <li>Opinio juris is increasingly shown through <b>UN General Assembly resolutions</b>, codification conventions and ILC work.</li>
+  </ul>`},
+ {title:"6. Protest, acquiescence and the persistent objector",html:`
+  <ul>
+   <li>Custom forms through <b>claim + absence of protest by interested states + acquiescence</b>.</li>
+   <li><b>Gulf of Maine (1984):</b> acquiescence means <b>tacit recognition</b> through conduct that the other party may read as consent, based on good faith and equity.</li>
+   <li><b>ILC Conclusion 10(3):</b> failure to react over time can show opinio juris, <b>if</b> states could react and the circumstances called for a reaction.</li>
+   <li>States fail to protest for many reasons (diplomacy, not giving offence). It's unrealistic to expect a reaction to everything.</li>
+  </ul>
+  <h3>Persistent objector rule</h3>
+  <p><b>Anglo-Norwegian Fisheries (1951):</b> even if the 10-mile rule existed, it wouldn't bind <b>Norway, which had always opposed it</b>. So a state that objects <b>consistently from the rule's emergence</b> isn't bound.</p>
+  <ul>
+   <li>Objecting <b>after</b> a rule is established doesn't exempt a state (it's a breach), unless others acquiesce and a new rule or exception forms.</li>
+   <li>Old and new customs may <b>co-exist</b> for a while (e.g. the long dispute over territorial sea limits).</li>
+  </ul>
+  <h3>New states</h3>
+  <p>Logically, new states are bound by all custom existing at independence. Consent theory would let them choose. Shaw: by entering relations without reservation, new states accept international law <b>as a whole</b>. (Compare Chapter 1's critique of consent, which is a good link for Ghanaian examples.)</p>
+  <div class="exam"><b>Exam tip</b>Problem questions often ask, "State X says it isn't bound by rule Y." Check: Is Y really custom (practice + opinio juris)? Did X object persistently <i>from the start</i>? Is Y jus cogens? (If so, no persistent objection is possible.)</div>`},
+ {title:"7. Regional and local custom",html:`
+  <ul>
+   <li>Custom can bind a <b>group</b> (e.g. Latin America) or even <b>just two states</b>.</li>
+   <li><b>Asylum (1950):</b> the party relying on a regional custom must <b>prove it binds the other party</b>. Colombia failed.</li>
+   <li><b>Right of Passage over Indian Territory (1960):</b> Portugal proved a <b>bilateral</b> custom allowing passage between its enclaves in India (for civilians and goods). A clearly established practice between two states prevails over general rules.</li>
+   <li><b>Higher standard of proof:</b> general custom works by consensus (a majority can suffice), but local custom needs the <b>positive acceptance of every party</b>. It's a throwback to consent theory, and "exceptions need greater proof than the rule".</li>
+  </ul>`},
+ {title:"8. Treaties as a source",html:`
+  <ul>
+   <li>Treaties are a <b>more modern, deliberate</b> method than custom. They go by many names: convention, pact, charter, covenant, statute, declaration. (Detail in Chapter 15.)</li>
+   <li>Their binding force rests on the customary principle <b>pacta sunt servanda</b>.</li>
+   <li><b>Law-making treaties</b> are general and normative (Genocide Convention 1948, Antarctic Treaty 1959) or codifying (Vienna Convention on Diplomatic Relations 1961). <b>Treaty-contracts</b> are between a few states on a narrow issue. The line isn't sharp.</li>
+   <li>Many writers rank treaties <b>above</b> custom because they rest on <b>express consent</b>.</li>
+  </ul>
+  <h3>Treaties and non-parties</h3>
+  <ul>
+   <li>The general rule: <b>non-parties aren't bound</b> (Germany in <i>North Sea</i>).</li>
+   <li><b>But</b> non-parties are bound by the <b>customary rule</b> a treaty reflects, as custom, not as treaty.</li>
+   <li>A treaty provision can <b>generate new custom</b> if it is of a <b>"fundamentally norm-creating character"</b> and followed by widespread practice and opinio juris (<i>North Sea</i>). Shaw rejects the idea that treaties automatically create custom, because a few states shouldn't legislate for all.</li>
+   <li><b>Nicaragua (1986):</b> customary self-defence <b>wasn't absorbed</b> by Article 51 of the UN Charter. Custom and treaty <b>co-exist</b> even with identical content. Practically, this let the ICJ apply custom when a US reservation blocked the treaty claim.</li>
+   <li><b>Regime treaties</b> affect non-parties (e.g. UN Charter Art 2(6); GATT/WTO). <b>Constitutive treaties</b> create international organisations.</li>
+   <li>A series of similar <b>bilateral treaties</b> may evidence custom, but use caution.</li>
+  </ul>`},
+ {title:"9. General principles of law",html:`
+  <ul>
+   <li>Their purpose is to fill <b>gaps</b> and avoid a <b><i>non liquet</i></b> (a court declaring there's no applicable law). Every international situation can be determined as a matter of law.</li>
+   <li><b>Views:</b> Natural Law (higher principles); positivist or Soviet (nothing new beyond treaty and custom); the majority (a separate but <b>limited</b> source, drawn from principles common to national legal systems).</li>
+  </ul>
+  <h3>Examples from the case law</h3>
+  <ul>
+   <li><b>Chorzów Factory (PCIJ 1928):</b> every breach of an engagement involves an obligation to make <b>reparation</b>.</li>
+   <li><b>German Settlers in Poland (1923):</b> private rights <b>survive</b> a change of sovereignty.</li>
+   <li><b>Corfu Channel (1949):</b> <b>circumstantial evidence</b> is admissible in all legal systems.</li>
+   <li><b>Res judicata:</b> judgments are final and binding (UN Administrative Tribunal case, 1954; <i>Bosnia v Serbia</i>, 2007).</li>
+   <li><b>Right of Passage (preliminary objections):</b> once the Court is validly seised, a state can't withdraw jurisdiction unilaterally.</li>
+   <li><b>Estoppel:</b> a party that has acquiesced can't later challenge (applied in <i>Temple of Preah Vihear</i>; rejected in <i>Serbian Loans</i>). It requires <b>clear, consistent representation plus detrimental reliance</b> (<i>Cameroon v Nigeria</i>; <i>ELSI</i>).</li>
+   <li>Others: full compensation (<i>AMCO v Indonesia</i>), acquired rights, burden of proof, <b>proportionality</b>, <i>ex injuria jus non oritur</i> (no rights from wrongs).</li>
+   <li><b>Good faith</b> is perhaps the most important (Art 2(2) UN Charter; Friendly Relations Declaration 1970; <i>Nuclear Tests</i> 1974). But it is <b>not itself a source of obligation</b> where none otherwise exists. It governs how existing obligations are performed.</li>
+   <li><b>Barcelona Traction (1970):</b> the ICJ borrowed the municipal concept of the <b>limited liability company</b>, as generally recognised, not one state's version.</li>
+  </ul>`},
+ {title:"10. Equity",html:`
+  <ul>
+   <li><b>Diversion of Water from the Meuse (1937), Judge Hudson:</b> principles of equity have long been part of international law.</li>
+   <li>Applied in the <b>Rann of Kutch</b> arbitration (1968) and <b>North Sea</b> (delimitation "in accordance with equitable principles").</li>
+   <li>The key point is that courts apply equity <b>within the law</b>, not abstract justice. <i>Libya/Malta</i>: equity is justice according to the rule of law, consistent and predictable. <i>Tunisia/Libya</i>: balancing factors for an equitable result is <b>not</b> free discretion or distributive justice.</li>
+   <li><b>Treaty use:</b> UNCLOS 1982 Arts 59, 74 and 83 (EEZ and continental shelf delimitation for an "equitable solution"); the 1997 Watercourses Convention (equitable and reasonable use).</li>
+   <li><b>Burkina Faso/Mali (1986):</b> a frontier pool with no clear line was divided <b>equitably, i.e. equally</b>. But equity can't be used to modify an established frontier.</li>
+   <li>Shaw's verdict: as a <b>separate source</b> it is "highly controversial". "Elementary considerations of humanity" underpin rules (<i>Nuclear Weapons</i> 1996) but aren't binding norms by themselves.</li>
+  </ul>`},
+ {title:"11. Judicial decisions and writers",html:`
+  <h3>Judicial decisions</h3>
+  <ul>
+   <li>They are a <b>subsidiary</b> means. Under <b>Article 59</b>, ICJ decisions bind only the parties in that case, so there is <b>no formal precedent</b>.</li>
+   <li>In practice the ICJ <b>follows its own case law</b> and departs only for "very particular reasons" (<i>Cameroon v Nigeria</i>; <i>Croatia v Serbia</i>).</li>
+   <li>Judges sometimes <b>make</b> law: <i>Anglo-Norwegian Fisheries</i> (baselines, later in the 1958 Convention), <i>Reparation</i> (IO personality), <i>Reservations to the Genocide Convention</i>, <i>Nottebohm</i> (nationality), the maritime delimitation cases.</li>
+   <li>Not always accepted: part of <i>Lotus</i> was reversed by the 1958 Geneva Conventions.</li>
+   <li><b>Arbitral awards</b> count: the PCA, the Iran–US Claims Tribunal, the <b>Alabama Claims</b> (1872: Britain liable for a Confederate warship built in Liverpool) and <b>Island of Palmas</b> (1928, on territory). So do the ICTY and ICTR.</li>
+   <li><b>National court decisions</b> serve as evidence of state practice. So do federal courts settling disputes between their units (e.g. US interstate boundaries).</li>
+  </ul>
+  <h3>Writers ("the most highly qualified publicists")</h3>
+  <ul>
+   <li>Once supreme (Gentili, Grotius, Pufendorf, Bynkershoek, Vattel). They declined with positivism.</li>
+   <li>Still influential: Gidel (law of the sea), Oppenheim, Rousseau. They organise the law, critique it and suggest reform, and states and courts cite them.</li>
+   <li>The charge that writers reflect national bias is <b>exaggerated</b>, so read them in context.</li>
+  </ul>`},
+ {title:"12. Other possible sources: GA resolutions, soft law, the ILC, unilateral acts",html:`
+  <h3>UN General Assembly resolutions</h3>
+  <ul>
+   <li>Generally <b>recommendatory</b>, not binding (unlike Security Council decisions under Arts 24–25 of the Charter).</li>
+   <li><b>But</b> votes and explanations are <b>state practice</b>, and resolutions can show <b>opinio juris</b>.</li>
+   <li><b>Nicaragua (1986):</b> opinio juris on non-use of force was deduced partly from states' attitude to <b>Resolution 2625 (1970 Friendly Relations Declaration)</b>.</li>
+   <li><b>1960 Colonial Independence Declaration</b> (no votes against, 9 abstentions) helped turn <b>self-determination</b> into a legal right. The 1963 Outer Space Declaration did the same for space law.</li>
+   <li><b>Nuclear Weapons AO (1996):</b> resolutions <b>may</b> have normative value. Look at the <b>content</b>, the <b>conditions of adoption</b> (vote margins), and whether opinio juris exists. The nuclear resolutions failed (many negative votes and abstentions).</li>
+   <li>Caution: resolutions are often <b>political compromises</b>.</li>
+  </ul>
+  <h3>Soft law</h3>
+  <ul>
+   <li>Non-binding instruments: guidelines, codes, declarations. <b>Not law</b>, but influential. Example: the <b>Helsinki Final Act 1975</b> had a huge impact on human rights in Eastern Europe.</li>
+   <li>Common in economic and environmental law. Soft law may later harden into a treaty or custom.</li>
+   <li>Non-binding agreements (gentlemen's agreements, joint statements): what matters is the parties' <b>intention</b>, not the title.</li>
+  </ul>
+  <h3>International Law Commission (1947)</h3>
+  <ul>
+   <li>34 members, 5-year terms. Purpose: <b>progressive development and codification</b>.</li>
+   <li>Its drafts led to the conventions on the Law of the Sea (1958), Diplomatic Relations (1961), Consular Relations (1963) and the Law of Treaties (1969), plus the <b>Articles on State Responsibility (2001)</b>.</li>
+   <li>Its work feeds both treaty law and custom (as evidence of practice and opinio juris), and is heavily cited by the ICJ (<i>Gabčíkovo–Nagymaros</i>, 1997).</li>
+   <li>Other bodies: UNCITRAL, UNCTAD, the ILO, UNESCO, the International Law Association, the Institut de Droit International.</li>
+  </ul>
+  <h3>Unilateral acts</h3>
+  <ul>
+   <li>Not Article 38 sources, but they can create <b>obligations</b>, e.g. <b>Nuclear Tests (1974)</b>: France's public statements that it would stop atmospheric tests were binding.</li>
+   <li>Requirements: <b>intention to be bound</b> and <b>publicity</b>. Good faith is central, and statements limiting freedom are read <b>restrictively</b>.</li>
+  </ul>`},
+ {title:"13. Hierarchy of sources, jus cogens and erga omnes",html:`
+  <ul>
+   <li>There's no clear constitutional hierarchy, but there is a <b>presumption against conflict</b>.</li>
+   <li>Judicial decisions and writers are <b>subsidiary</b>. General principles come roughly <b>third</b>.</li>
+   <li><b>Treaty vs custom:</b> no fixed priority. <b>Lex posterior</b> (the later prevails) and <b>lex specialis</b> (the specific prevails) apply, except against jus cogens. Treaty and custom may <b>co-exist</b>.</li>
+  </ul>
+  <h3>Erga omnes obligations</h3>
+  <ul>
+   <li><b>Barcelona Traction (1970):</b> obligations owed to the <b>international community as a whole</b>, so all states have a legal interest in their protection.</li>
+   <li>Examples: outlawing aggression and genocide, protection from slavery and racial discrimination, the prohibition of torture, and <b>self-determination</b> (<i>East Timor</i>, 1995).</li>
+   <li>They are mainly about <b>standing</b>, i.e. who can complain (procedural).</li>
+  </ul>
+  <h3>Jus cogens (peremptory norms)</h3>
+  <ul>
+   <li><b>VCLT Art 53:</b> a treaty is <b>void</b> if it conflicts with a peremptory norm when concluded. Definition: a norm accepted and recognised by the international community of states <b>as a whole</b>, from which <b>no derogation</b> is permitted, modifiable only by a later norm of the same character.</li>
+   <li><b>VCLT Art 64:</b> if a <b>new</b> peremptory norm emerges, a conflicting treaty <b>terminates</b> from that point (it isn't void from the start). Under Art 71, earlier rights survive unless they themselves conflict with the norm.</li>
+   <li>These are <b>substantive</b> rules of higher status, like domestic public policy, and reflect Natural Law influence.</li>
+   <li><b>Examples:</b> unlawful use of force, genocide, slave trading, piracy, and <b>torture</b> (affirmed by the ICJ in <i>Belgium v Senegal</i>, 2012). Beyond these there's no clear agreement.</li>
+   <li><b>Formation is two-stage:</b> (1) a rule of general international law; (2) accepted as peremptory by the community as a whole. Shaw says this needs virtually universal acceptance across ideological divides, and only <b>custom or treaty</b> can ground jus cogens.</li>
+   <li><b>Consequences:</b> no local custom or reservation can override it. Under state responsibility, any state may invoke a breach; no circumstance precluding wrongfulness applies; and states must not recognise or assist situations created by serious breaches.</li>
+   <li><b>Judge Lauterpacht (Bosnia, 1993):</b> Article 103 of the Charter can't make a Security Council resolution prevail over jus cogens.</li>
+   <li>Jus cogens status <b>doesn't create ICJ jurisdiction</b>. Consent is still needed.</li>
+  </ul>
+  <div class="exam"><b>Exam tip</b>Erga omnes = <b>who</b> can complain (everyone). Jus cogens = <b>what</b> can't be overridden (no derogation). They overlap in content but differ in nature.</div>`}
+ ],
+ cases:[
+  ["Asylum","Colombia v Peru, ICJ 1950","Custom needs 'constant and uniform usage'; a party relying on regional custom must prove it binds the other side."],
+  ["Anglo-Norwegian Fisheries","UK v Norway, ICJ 1951","Insufficient uniformity for the 10-mile bay rule; persistent objector (Norway); straight baselines."],
+  ["North Sea Continental Shelf","Germany v Denmark & Netherlands, ICJ 1969","Practice must be extensive and virtually uniform, incl. specially affected states, plus opinio juris; treaty rules can generate custom only if 'norm-creating'; equitable principles."],
+  ["Lotus","France v Turkey, PCIJ 1927","Abstention creates custom only if based on a conscious duty to abstain."],
+  ["Nicaragua v United States","ICJ 1986","General consistency is enough; inconsistent conduct counts as breach; custom and treaty co-exist; opinio juris from GA Res 2625."],
+  ["Right of Passage over Indian Territory","Portugal v India, ICJ 1960","Local custom between two states is possible; it prevails over general rules; needs the acceptance of both."],
+  ["Libya/Malta Continental Shelf","ICJ 1985","Custom is found in actual practice and opinio juris; equity means justice according to law."],
+  ["Gulf of Maine","Canada/US, ICJ Chamber 1984","Acquiescence = tacit recognition through conduct, based on good faith and equity."],
+  ["Germany v Italy (Jurisdictional Immunities)","ICJ 2012","Generosity beyond legal requirements carries no opinio juris."],
+  ["The Scotia","US Supreme Court 1871","Uniform national legislation can form international custom."],
+  ["Chorzów Factory","Germany v Poland, PCIJ 1928","General principle: every breach requires reparation."],
+  ["Corfu Channel","UK v Albania, ICJ 1949","Circumstantial evidence is admissible in all legal systems."],
+  ["Temple of Preah Vihear","Cambodia v Thailand, ICJ 1962","Estoppel and acquiescence applied."],
+  ["Barcelona Traction","Belgium v Spain, ICJ 1970","Municipal concept of the limited company used; erga omnes obligations defined."],
+  ["Diversion of Water from the Meuse","Netherlands v Belgium, PCIJ 1937","Judge Hudson: equity is part of international law."],
+  ["Burkina Faso/Mali","ICJ Chamber 1986","A frontier pool divided equitably (equally); equity can't alter an established frontier."],
+  ["Nuclear Tests","Australia/NZ v France, ICJ 1974","Unilateral declarations can bind; good faith underlies obligations."],
+  ["Legality of Nuclear Weapons","Advisory Opinion 1996","GA resolutions may have normative value: check content, adoption and opinio juris."],
+  ["East Timor","Portugal v Australia, ICJ 1995","Self-determination has an erga omnes character."],
+  ["Alabama Claims","US v UK arbitration 1872","Early landmark arbitration; Britain liable for breach of neutrality."]
+ ],
+ terms:[
+  ["Article 38(1) ICJ Statute","The standard list of sources: treaties, custom, general principles; judicial decisions and writers as subsidiary means."],
+  ["State practice","What states actually do and say: legislation, court decisions, diplomatic acts, votes, statements."],
+  ["Opinio juris (sive necessitatis)","The belief that a practice is legally required or permitted. It turns usage into custom."],
+  ["Specially affected states","States whose interests are most involved; their practice weighs heavily (North Sea)."],
+  ["Instant custom","Bin Cheng's idea that clear opinio juris can create custom without long repetition."],
+  ["Acquiescence","Tacit acceptance through silence or conduct when a reaction would be expected."],
+  ["Persistent objector","A state that consistently objects to a custom from its emergence is not bound by it."],
+  ["Regional / local custom","Custom binding only a group or two states; needs proof of acceptance by each party."],
+  ["Law-making treaty","A treaty setting general rules for many states (e.g. Genocide Convention)."],
+  ["Treaty-contract","A treaty between a few states on a specific matter."],
+  ["Non liquet","A finding that no law applies. General principles exist to avoid it."],
+  ["Res judicata","A matter finally decided cannot be reopened between the same parties."],
+  ["Estoppel","A state that clearly represented a position, relied on by another to its detriment, can't later deny it."],
+  ["Good faith","Core principle for performing obligations; not itself a source of new obligations."],
+  ["Ex injuria jus non oritur","Rights cannot arise from a wrongful act."],
+  ["Equity","Fairness applied within the law (especially maritime delimitation), not abstract justice."],
+  ["Article 59 ICJ Statute","ICJ decisions bind only the parties to that case, so there is no formal precedent."],
+  ["Soft law","Non-binding instruments (guidelines, declarations) that still influence law-making."],
+  ["International Law Commission","UN body (1947) for codification and progressive development of international law."],
+  ["Unilateral act","A public declaration intended to bind, which can create obligations (Nuclear Tests)."],
+  ["Lex posterior / lex specialis","The later rule prevails / the specific rule prevails."],
+  ["Erga omnes","Obligations owed to the whole international community; all states have standing."],
+  ["Jus cogens","Peremptory norms from which no derogation is allowed (VCLT Arts 53, 64)."]
+ ],
+ examQs:[
+  {q:"\"Custom requires both state practice and opinio juris.\" Explain each element with reference to decided cases, and discuss whether this two-element test is workable.",
+   a:["Article 38(1)(b): 'general practice accepted as law'.","Practice: duration (flexible), uniformity (Asylum; Anglo-Norwegian Fisheries), extensive and virtually uniform incl. specially affected states (North Sea), general consistency with breaches as breaches (Nicaragua). What counts: acts, claims, legislation, votes.","Opinio juris: why it's needed (comity, goodwill); Lotus (conscious duty); North Sea (no general recognition of obligation); Germany v Italy.","Workability problems: proving belief; the paradox of change; instant custom; power imbalances (de Visscher).","Solutions: the process view; inference from GA resolutions and ILC work; the ILC 2018 Conclusions.","Conclusion: demanding but workable when applied flexibly in context."]},
+  {q:"Problem: State A has, since 2015, consistently rejected an emerging rule requiring states to notify neighbours before building dams on shared rivers. The rule crystallised in 2020. In 2025 State A builds a dam without notice. Advise State B.",
+   a:["Identify the rule: is it custom? Apply practice and opinio juris (North Sea; Nicaragua).","Persistent objector: A objected consistently from emergence, before crystallisation (Anglo-Norwegian Fisheries), so it's likely not bound by the customary rule.","Check the objection was clear, consistent and maintained.","Is the rule jus cogens? Probably not, so objection is effective.","Other routes for B: any treaty between A and B; general principles/equity (equitable and reasonable use, 1997 Watercourses Convention if ratified); good faith.","Conclusion and remedies (negotiation, ICJ only with consent)."]},
+  {q:"To what extent are UN General Assembly resolutions a source of international law?",
+   a:["Classic position: recommendatory only (contrast Security Council, Arts 24–25).","As state practice: votes and explanations.","As evidence of opinio juris: Nicaragua (Res 2625); Nuclear Weapons AO (content, adoption, opinio juris).","Examples: 1960 Colonial Independence Declaration and self-determination; 1963 Outer Space Declaration.","Limits: political compromises; negative votes and abstentions (nuclear resolutions).","Link to soft law and the developing countries' influence (Chapter 1)."]},
+  {q:"Distinguish jus cogens from obligations erga omnes. What are the legal consequences of each?",
+   a:["Erga omnes: Barcelona Traction; owed to all; standing for any state; examples incl. East Timor (self-determination).","Jus cogens: VCLT Arts 53 and 64; definition; two-stage formation; examples (force, genocide, slavery, torture).","Difference: procedural (who may claim) vs substantive (hierarchy, no derogation).","Consequences of jus cogens: void or terminating treaties; no contrary local custom or reservation; state responsibility (non-recognition, no defences); relation to Art 103 (Lauterpacht).","Limit: no automatic jurisdiction."]}
+ ],
+ quiz:[
+  {q:"Under Article 38(1)(d), judicial decisions and writers are…",o:["Primary sources","Subsidiary means for determining rules of law","Binding precedents","Irrelevant"],a:1,w:"They help identify the law. Under Article 59 ICJ decisions bind only the parties."},
+  {q:"In the Asylum case, the ICJ required custom to show…",o:["Universal acceptance","A constant and uniform usage","A treaty basis","At least 30 years of practice"],a:1,w:"Colombia's evidence was too uncertain and contradictory."},
+  {q:"North Sea Continental Shelf held that Germany was not bound by the equidistance rule because…",o:["It was jus cogens","Germany had ratified the Convention","It hadn't become custom: practice and opinio juris were lacking","Equity overrode it"],a:2,w:"Germany hadn't ratified, and the rule had not passed into custom."},
+  {q:"The Lotus case is best known (on custom) for holding that…",o:["Abstention creates custom only if based on a conscious duty to abstain","Flag states have exclusive jurisdiction","Custom requires 100 years","Treaties override custom"],a:0,w:"France's evidence of non-prosecution showed practice, not legal obligation."},
+  {q:"Which case established the persistent objector principle?",o:["Lotus","Anglo-Norwegian Fisheries","Nicaragua","Asylum"],a:1,w:"The 10-mile rule wouldn't apply to Norway, which had always opposed it."},
+  {q:"In Nicaragua v US, the ICJ said that when a treaty and a custom have the same content…",o:["The treaty absorbs the custom","Custom ceases to exist","They co-exist and apply separately","Only the later one applies"],a:2,w:"That let the Court apply customary self-defence despite a US reservation blocking the treaty claim."},
+  {q:"A local custom between two states (Right of Passage) requires…",o:["Majority support in the UN","The positive acceptance of both states","A written agreement","ICJ approval"],a:1,w:"Local custom is an exception and needs stricter proof of each party's acceptance."},
+  {q:"Which is a general principle of law recognised in Chorzów Factory?",o:["Persistent objection","Every breach involves an obligation to make reparation","Freedom of the seas","Self-determination"],a:1,w:"The classic statement of the duty to make reparation."},
+  {q:"In Nuclear Tests (1974), France was bound by…",o:["A treaty","Its public unilateral declarations","A Security Council resolution","Jus cogens"],a:1,w:"Public declarations made with an intention to be bound create obligations, based on good faith."},
+  {q:"Under VCLT Article 64, a treaty that conflicts with a newly emerged jus cogens norm…",o:["Is void from the start","Terminates from the norm's emergence","Remains valid","Must be renegotiated"],a:1,w:"Article 53 (void ab initio) covers existing norms; Article 64 covers new ones."}
+ ]
+};
+
+const CH4={
+ kicker:"Chapter 4 · Background for Weeks 2–3",
+ course:"Course link: the course description's focus on <b>the relationship between international and domestic law</b>. It also feeds Week 6 (Jurisdiction), Week 7 (Immunities) and Week 10 (local remedies).",
+ bigPicture:[
+  "How do international law and a country's own (municipal) law relate? Two classic theories: <b>dualism</b> (two separate systems, as with Triepel and Strupp) and <b>monism</b> (one system, with international law on top, as with Kelsen and Lauterpacht). A practical middle view (<b>Fitzmaurice, Rousseau</b>) says each is supreme in its own sphere, and clashes produce a <b>conflict of obligations</b>.",
+  "<b>Seen from international law:</b> a state <b>can never use its own law as an excuse</b> for breaking international law (VCLT Art 27; ILC Articles Art 3; <i>Alabama</i>; <i>LaGrand</i>; <i>Avena</i>). To an international court, national laws are simply <b>facts</b>.",
+  "<b>Seen from domestic courts (UK):</b> <b>custom</b> is generally <b>incorporated</b> automatically unless it conflicts with statute (<i>Trendtex</i>), now more cautiously, as a 'source' rather than 'part' of the common law (<i>R v Jones</i>, <i>Keyu</i>). <b>Treaties</b> need an <b>Act of Parliament</b> (<i>Parlement Belge</i>; <i>Tin Council</i>; <i>Miller</i>).",
+  "<b>The US</b> treats treaties as the 'supreme law of the land' but splits them into <b>self-executing</b> and <b>non-self-executing</b> (<i>Sei Fujii</i>; <i>Medellín</i>). Civil law states (Germany, the Netherlands, France) often give international law <b>higher</b> status, and South Africa's 1996 Constitution has detailed rules.",
+  "Domestic courts also hold back on some issues: <b>non-justiciability</b> and <b>act of state</b> (<i>Buttes Gas</i>; <i>Belhaj</i>; <i>Sabbatino</i>), with exceptions for flagrant breaches (<i>Kuwait Airways</i>), plus <b>executive certificates</b> on facts like recognition."
+ ],
+ sections:[
+ {title:"1. Why the relationship matters",html:`
+  <ul>
+   <li>States are legally sovereign, but interdependence means domestic and international law increasingly <b>overlap</b>, especially in human rights, the environment and investment.</li>
+   <li>Conflicts arise in practice, e.g. an international-law defence raised in a criminal trial (<i>R v Jones</i>), or a ship prosecuted in waters that national law calls territorial but international law treats as high seas.</li>
+   <li>The same dispute can go to both levels. US failures to give consular access under the <b>Vienna Convention on Consular Relations 1963</b> went to the ICJ, the Inter-American Court <i>and</i> US courts.</li>
+  </ul>`},
+ {title:"2. The theories: dualism, monism and the middle way",html:`
+  <div class="tablewrap"><table>
+   <tr><th></th><th>Dualism</th><th>Monism</th><th>Co-ordination (middle way)</th></tr>
+   <tr><td><b>Writers</b></td><td>Triepel, Strupp (positivists)</td><td>Kelsen (logic); Lauterpacht (ethics, human rights)</td><td>Fitzmaurice, Rousseau</td></tr>
+   <tr><td><b>Core idea</b></td><td>Two separate systems; neither can override the other</td><td>One unified legal order; international law is supreme</td><td>Each supreme in its own sphere (like French vs English law)</td></tr>
+   <tr><td><b>Why</b></td><td>Different subjects (states vs individuals) and structures; state sovereignty</td><td>Kelsen: states' equality and competences come from international law. Lauterpacht: law exists for individuals' welfare</td><td>No common field, so no hierarchy; a clash is a <b>conflict of obligations</b></td></tr>
+   <tr><td><b>Effect of a clash</b></td><td>Domestic law applies internally; international law only applies if the state allows it</td><td>International law prevails</td><td>Domestic position unchanged, but the state is <b>internationally responsible</b></td></tr>
+  </table></div>
+  <p><b>Reality:</b> most states take an <b>intermediate</b> position. International law is a distinct system but can be applied internally, and domestic courts increasingly interpret it.</p>
+  <h3>Principles of co-ordination</h3>
+  <ul>
+   <li><b>Margin of appreciation</b> (European Court of Human Rights)</li>
+   <li><b>Subsidiarity</b> and <b>proportionality</b> (Art 5 TEU)</li>
+   <li><b>Complementarity</b> (ICC Statute Art 17: the ICC acts only if national systems can't or won't prosecute)</li>
+   <li><b>Exhaustion of local remedies</b> (diplomatic protection, human rights treaties), which links to Week 10</li>
+   <li>Nationally: the <b>presumption</b> that legislation conforms to international law; custom forms part of the common law unless statute says otherwise</li>
+  </ul>
+  <div class="exam"><b>Exam tip</b>The course outline's "public and private international law dichotomy" is different. Don't confuse it with monism/dualism, which is about how <b>public</b> international law relates to <b>domestic</b> law.</div>`},
+ {title:"3. Municipal law seen from international law",html:`
+  <p><b>The fundamental rule:</b> a state <b>can't justify breaching international law by pointing to its own law</b>. Otherwise any state could escape international law by legislating.</p>
+  <ul>
+   <li><b>ILC Articles on State Responsibility, Art 3:</b> whether an act is internationally wrongful is decided by <b>international law</b>; lawfulness in domestic law is irrelevant.</li>
+   <li><b>VCLT Art 27:</b> a party can't invoke internal law to justify failing to perform a treaty.</li>
+   <li><b>VCLT Art 46:</b> a state can't claim its consent was invalid because it breached internal rules on treaty-making, <b>unless</b> the violation was <b>manifest</b> (objectively evident) and concerned a rule of <b>fundamental importance</b>.</li>
+   <li><b>Cameroon v Nigeria (2002):</b> Nigeria argued the 1975 <b>Maroua Declaration</b> wasn't ratified. It failed, because heads of state can bind without full powers (VCLT Art 7(2)) and states needn't track each other's constitutional processes. <i>(A West African case worth knowing.)</i></li>
+  </ul>
+  <h3>Cases</h3>
+  <ul>
+   <li><b>Alabama Claims (1872):</b> Britain's <b>lack of legislation</b> to stop a Confederate warship leaving Merseyside was no defence, so Britain paid damages.</li>
+   <li><b>Polish Nationals in Danzig (PCIJ 1932):</b> a state can't rely on its <b>constitution</b> to evade international obligations.</li>
+   <li><b>Applicability of the Obligation to Arbitrate (1988):</b> "international law prevails over domestic law". <b>Lockerbie</b> (Judge Shahabuddeen): domestic inability is no defence.</li>
+   <li><b>LaGrand (2001):</b> the US "procedural default" rule didn't excuse the breach of the consular access treaty.</li>
+   <li><b>Avena (2004):</b> treaty rights apply regardless of US constitutional due process, and the US must <b>review and reconsider</b> the convictions.</li>
+   <li><b>ELSI (1989):</b> the reverse point: unlawful in domestic law doesn't automatically mean unlawful internationally.</li>
+  </ul>
+  <h3>But domestic law still matters</h3>
+  <ul>
+   <li>It shows a state's <b>position</b> (territorial sea claims, jurisdiction, nationality rules).</li>
+   <li>Sometimes it is the whole issue (<i>Serbian Loans</i>, 1929).</li>
+   <li><b>Certain German Interests in Polish Upper Silesia (PCIJ 1926):</b> municipal laws are <b>merely facts</b> expressing a state's will. The Court won't interpret Polish law as such, but can judge whether applying it breaches Poland's obligations.</li>
+   <li>International law can't <b>invalidate</b> a domestic law. It makes the state <b>responsible</b>.</li>
+  </ul>`},
+ {title:"4. UK: customary international law",html:`
+  <p><b>Two doctrines:</b> <b>incorporation</b> (custom is automatically part of the law of the land) vs <b>transformation</b> (it applies only if adopted by statute or judicial decision). English courts take <b>judicial notice</b> of international law, so it isn't proved as fact like foreign law.</p>
+  <h3>The story in cases</h3>
+  <ul>
+   <li><b>Blackstone:</b> the law of nations is part of the law of the land.</li>
+   <li><b>Buvot v Barbuit (1737)</b> and <b>Triquet v Bath (1764)</b>: incorporation, in diplomatic immunity cases.</li>
+   <li><b>Limits:</b> custom gives way to <b>Acts of Parliament</b> and to <b>binding precedent</b>.</li>
+   <li><b>R v Keyn ("The Franconia", 1876):</b> a German ship sank a British one within 3 miles. With no statute giving jurisdiction over the territorial sea, the German captain was freed. Often read as <b>transformation</b>, though the judgment is ambiguous. Parliament responded with the Territorial Waters Jurisdiction Act 1878.</li>
+   <li><b>West Rand Gold Mining (1905):</b> a rule must be proved to have <b>British assent</b> or be one no civilised state would reject.</li>
+   <li><b>Mortensen v Peters (1906, Scotland):</b> a Danish captain was convicted under a fishing by-law beyond the 3-mile limit. <b>Statute prevails</b> over custom, but the UK is then internationally responsible.</li>
+   <li><b>Chung Chi Cheung v R (1939), Lord Atkin:</b> courts find the rule and treat it as incorporated <b>so far as consistent with statute and binding decisions</b>.</li>
+   <li><b>Trendtex v Central Bank of Nigeria (1977):</b> the <b>high-water mark</b>. Incorporation was confirmed, and because international law has no stare decisis, courts can apply <b>changes</b> in custom without waiting for the House of Lords (Lord Denning, Shaw LJ). <i>(The defendant was Nigerian.)</i></li>
+   <li><b>J.H. Rayner v DTI (Tin Council, 1989):</b> incorporation confirmed, but courts <b>can't invent</b> international rules from indeterminate material (Lord Oliver).</li>
+   <li><b>Pinochet (1999–2000):</b> customary international law is "part of the common law".</li>
+   <li><b>R v Jones (2006):</b> the <b>crime of aggression</b> was <b>not</b> automatically part of English criminal law. Only statute can create crimes, and it would mean judging states' conduct. Lord Bingham preferred calling international law a <b>source</b> of English law.</li>
+   <li><b>Keyu (2015):</b> custom <b>can and should shape</b> the common law where consistent with constitutional principles, statute and the common law.</li>
+  </ul>
+  <div class="note"><b>Today:</b> automatic incorporation has become <b>presumptive incorporation</b>. Courts check that it is really custom, that there's no constitutional bar, and that it can actually be applied domestically.</div>`},
+ {title:"5. UK: treaties",html:`
+  <ul>
+   <li>Treaty-making is an <b>executive</b> (Crown prerogative) act. If treaties applied automatically, the executive could <b>legislate without Parliament</b>, so incorporation is rejected for treaties. UK = <b>dualist for treaties</b>.</li>
+   <li><b>Parlement Belge (1879):</b> a treaty couldn't extend immunity to a Belgian royal packet boat without Parliament.</li>
+   <li><b>Tin Council (1989), Lord Oliver:</b> the prerogative covers making treaties but <b>not changing domestic law</b> or individual rights. Treaties aren't self-executing, and unincorporated treaties are <b>res inter alios acta</b> for individuals.</li>
+   <li><b>A v Home Secretary (2004):</b> an unincorporated treaty has no domestic force unless enacted or reflecting custom.</li>
+   <li><b>Miller (2017):</b> ministers <b>couldn't trigger Brexit</b> by prerogative alone, because withdrawal would change domestic law and rights. An Act of Parliament was required.</li>
+   <li><b>Exceptions</b> needing no Act: treaties on war, cession of territory and public charges; minor administrative agreements.</li>
+   <li><b>Parliament's role:</b> the "Ponsonby Rule" (21 sitting days), now Part 2 of the <b>Constitutional Reform and Governance Act 2010</b>.</li>
+   <li><b>Presumption of conformity:</b> ambiguous statutes are read to fit treaty obligations (Lord Diplock). But <b>clear statute prevails</b>.</li>
+   <li><b>Interpretation:</b> incorporated treaties are read using VCLT principles and a <b>purposive</b> approach (<i>Fothergill</i>; <i>Sidhu</i>).</li>
+   <li><b>UN sanctions</b> are implemented by Orders in Council under the UN Act 1946.</li>
+   <li><b>Human Rights Act 1998:</b> s.3 requires reading legislation compatibly with Convention rights "so far as possible"; s.4 allows a <b>declaration of incompatibility</b>.</li>
+   <li><b>EU law</b> (before Brexit): supremacy, direct applicability, and <b>Factortame</b> (a statute was disapplied by interim injunction). Shaw warns not to generalise this to international law.</li>
+  </ul>`},
+ {title:"6. United States",html:`
+  <h3>Custom</h3>
+  <ul>
+   <li><b>Paquete Habana (1900):</b> international law is part of US law.</li>
+   <li>Custom is <b>federal law</b>, binding on state courts, but it is subject to the <b>Constitution</b>, and statutes prevail (<i>Committee of US Citizens Living in Nicaragua v Reagan</i>).</li>
+   <li><b>Presumption</b> that Congress doesn't intend to breach international law (<i>Schroeder v Bissell</i>).</li>
+   <li><b>Alien Tort Statute (1789):</b> <b>Filartiga v Pena-Irala (1980)</b> allowed Paraguayans to sue over torture in Paraguay; <b>Kadić v Karadžić</b> extended this to genocide and war crimes. Narrowed by <b>Sosa (2004)</b> (only norms as definite as the 18th-century examples) and <b>Kiobel (2013)</b> (presumption against extraterritoriality).</li>
+  </ul>
+  <h3>Treaties</h3>
+  <ul>
+   <li>Constitution <b>Art VI</b>: treaties are the "supreme law of the land". <b>Art II</b>: the President makes treaties with the consent of <b>two-thirds of the Senate</b>. <b>Executive agreements</b> have equal status (Litvinov Agreement cases).</li>
+   <li><b>Self-executing</b> treaties apply directly; <b>non-self-executing</b> ones need legislation.</li>
+   <li><b>Sei Fujii v California (1952):</b> UN Charter human rights provisions were <b>not self-executing</b>.</li>
+   <li><b>Medellín v Texas (2008):</b> the UN Charter, ICJ Statute and VCCR Optional Protocol were not self-executing, so the <b>Avena</b> judgment wasn't directly enforceable. There's no presumption of self-execution; it's decided treaty by treaty.</li>
+   <li><b>Later in time</b> prevails between a statute and a self-executing treaty (<i>Breard v Greene</i>). <b>Diggs v Schultz:</b> the Byrd Amendment (importing Rhodesian chrome against a binding SC resolution) was valid domestically, but the US was liable internationally.</li>
+   <li><b>US v PLO (1988):</b> the Anti-Terrorism Act was read so as <b>not</b> to breach the UN Headquarters Agreement.</li>
+  </ul>`},
+ {title:"7. Other countries",html:`
+  <h3>Common law states</h3>
+  <ul>
+   <li>Most follow the British approach: custom is part of the law of the land; treaties need legislation (<b>Labour Conventions case</b>, Lord Atkin, 1937). Canada, Australia, New Zealand and Ireland are examples.</li>
+   <li><b>Teoh (Australia, 1995):</b> unincorporated treaties aren't law, <b>but</b> they guide interpretation and ratification may create a <b>legitimate expectation</b> (controversial).</li>
+   <li><b>Hosking (NZ):</b> the strict view of unincorporated treaties is now "too rigid".</li>
+  </ul>
+  <h3>Civil law and other constitutions</h3>
+  <ul>
+   <li><b>Germany (Basic Law Art 25):</b> general rules of international law are part of federal law and <b>rank above statutes</b>. Treaties (Art 59) have the status of federal law, and Parliament can enact a "treaty override" (Constitutional Court, 2015).</li>
+   <li><b>Netherlands (Arts 91–94):</b> binding treaty provisions <b>override conflicting statutes</b>.</li>
+   <li><b>Italy (Art 10):</b> conforms to recognised international law, but subject to fundamental constitutional rights (Judgment 238/2014 on immunity).</li>
+   <li><b>France (Arts 52–55):</b> ratified treaties override domestic laws (subject to reciprocity), but not the Constitution.</li>
+   <li><b>Russia (Art 15(4)):</b> treaties and custom are part of the legal system; treaties prevail over laws but not over the Constitution.</li>
+   <li><b>Japan (Art 98(2))</b> and <b>China</b> (no explicit constitutional rule; more than 70 laws refer to treaty obligations).</li>
+  </ul>
+  <h3>South Africa (1996 Constitution)</h3>
+  <ul>
+   <li><b>s.231:</b> the executive signs; Parliament approves; treaties become law when <b>enacted</b>, although self-executing provisions apply unless inconsistent with the Constitution or an Act.</li>
+   <li><b>s.232:</b> custom is law unless inconsistent with the Constitution or an Act.</li>
+   <li><b>s.233:</b> courts must prefer interpretations consistent with international law.</li>
+   <li><b>Democratic Alliance v Minister (2017):</b> withdrawing from the <b>ICC Rome Statute</b> without Parliament was unconstitutional.</li>
+  </ul>
+  <div class="note"><b>Ghana angle (not from Shaw, so check against Ghanaian sources):</b> Ghana follows the common law dualist tradition for treaties. <b>Article 75 of the 1992 Constitution</b> requires treaties executed by or under the authority of the President to be <b>ratified by an Act of Parliament or a resolution of Parliament</b>. South Africa's model is a useful African comparison in an essay.</div>
+  <h3>Shaw's conclusion</h3>
+  <ul>
+   <li>Neither strict monism nor dualism describes reality.</li>
+   <li>Most states apply custom unless it conflicts with domestic law, increasingly <b>subject to the constitution</b>.</li>
+   <li>Treaties vary widely (self-executing or not; above or below statutes).</li>
+   <li>How willing domestic courts are to apply international law largely determines its <b>effectiveness</b>.</li>
+   <li>Domestic supremacy <b>within</b> the state remains a general principle.</li>
+  </ul>`},
+ {title:"8. Non-justiciability, act of state and executive certificates",html:`
+  <p><b>Non-justiciability:</b> some issues are beyond the courts. Shaw identifies two roots:</p>
+  <ol>
+   <li><b>Constitutional:</b> separation of powers. Foreign policy, war and peace, treaty-making and defence belong to the executive (<i>R v Jones</i>, Lord Hoffmann; <i>Keyu</i>).</li>
+   <li><b>International:</b> the sovereignty and equality of states. Courts won't judge foreign states' sovereign acts.</li>
+  </ol>
+  <h3>Key UK cases</h3>
+  <ul>
+   <li><b>Buttes Gas v Hammer (1982), Lord Wilberforce:</b> courts won't adjudicate on transactions of foreign sovereign states. There are "no judicial or manageable standards".</li>
+   <li><b>Tin Council:</b> courts can't enforce rights arising between states on the international plane, but can look at a treaty as <b>fact</b>.</li>
+   <li><b>Exceptions:</b> treaties are justiciable where needed to decide <b>private rights</b> (refugee and extradition cases; <i>Ecuador v Occidental</i>; <i>AY Bank</i>).</li>
+   <li><b>Kuwait Airways v Iraqi Airways (2002):</b> Iraq's decree seizing Kuwaiti aircraft after the 1990 invasion was a <b>flagrant breach</b> of international law, so English courts refused to recognise it (public policy exception).</li>
+   <li><b>Abbasi (2002):</b> no duty to provide diplomatic protection, but a <b>legitimate expectation</b> that a request will be <b>considered</b>. Followed in <b>Kaunda v President of South Africa (2004)</b>.</li>
+   <li><b>Shergill v Khaira (2014):</b> two categories: (1) beyond the courts' constitutional competence (rare); (2) claims involving no private or public-law right.</li>
+   <li><b>Belhaj v Straw (2017):</b> decided case by case; distinguishes municipal act of state from wider judicial restraint about inter-state affairs; <b>public policy</b> exception for serious human rights violations.</li>
+   <li><b>Ukraine v Law Debenture (2018):</b> no state may benefit from its own breach of <b>jus cogens</b>.</li>
+  </ul>
+  <h3>United States</h3>
+  <ul>
+   <li><b>Political question doctrine:</b> <i>Baker v Carr</i> (six factors); narrowed in <i>Zivotofsky</i> (2012); <i>Kadić</i>: don't invoke it reflexively in human rights cases.</li>
+   <li><b>Act of state:</b> <b>Banco Nacional de Cuba v Sabbatino (1964)</b>: US courts won't examine the validity of a foreign state's taking of property in its own territory. It is judicial self-restraint, not international law. <b>Kirkpatrick (1990)</b>: it applies only where the case turns on the validity of a foreign sovereign act (a bribery case involving Nigerian officials).</li>
+  </ul>
+  <h3>Executive (Foreign Office) certificates</h3>
+  <ul>
+   <li>Courts ask the executive to confirm facts such as the status of a foreign state or government, a state of war, or diplomatic status, and treat the certificate as <b>conclusive</b> (<i>Duff Development v Kelantan</i>, 1924; <i>Trawnik</i>).</li>
+   <li>After the UK stopped formally recognising governments (1980), Foreign Office letters became evidence rather than conclusive proof of control (<i>Somalia v Woodhouse Drake</i>, 1993). The US State Department makes similar "suggestions".</li>
+  </ul>`}
+ ],
+ cases:[
+  ["Alabama Claims","US v UK arbitration 1872","No legislation to stop a warship leaving is no defence to an international breach."],
+  ["Polish Nationals in Danzig","PCIJ 1932","A state can't plead its constitution to evade international obligations."],
+  ["Certain German Interests in Polish Upper Silesia","PCIJ 1926","Municipal laws are merely facts before an international court."],
+  ["LaGrand / Avena","Germany v US 2001; Mexico v US 2004","Domestic procedural rules don't excuse breach of consular rights; review and reconsideration required."],
+  ["Cameroon v Nigeria","ICJ 2002","Maroua Declaration valid; heads of state bind; VCLT Art 46 manifest violation not shown."],
+  ["ELSI","US v Italy, ICJ 1989","Unlawful domestically ≠ unlawful internationally."],
+  ["R v Keyn (The Franconia)","UK 1876","No jurisdiction over the territorial sea without statute; read as transformation."],
+  ["Mortensen v Peters","Scotland 1906","Statute prevails over customary international law domestically."],
+  ["Chung Chi Cheung v R","Privy Council 1939","Custom incorporated so far as consistent with statute and binding decisions."],
+  ["Trendtex v Central Bank of Nigeria","UK CA 1977","Incorporation; courts can apply changes in custom without awaiting precedent."],
+  ["J.H. Rayner v DTI (Tin Council)","UK HL 1989","Treaties need legislation; courts can't invent custom; non-justiciability of inter-state transactions."],
+  ["R v Jones","UK HL 2006","The crime of aggression isn't automatically part of English criminal law."],
+  ["Keyu","UK SC 2015","Custom shapes the common law, subject to constitutional principles."],
+  ["Parlement Belge","UK 1879","A treaty can't change domestic law (extend immunity) without Parliament."],
+  ["Miller","UK SC 2017","Treaty withdrawal that changes domestic rights requires an Act of Parliament."],
+  ["Paquete Habana","US SC 1900","International law is part of US law."],
+  ["Filartiga v Pena-Irala","US CA 1980","Torture abroad actionable under the Alien Tort Statute (later narrowed by Sosa and Kiobel)."],
+  ["Sei Fujii / Medellín v Texas","Cal. 1952; US SC 2008","UN Charter (and ICJ judgments) not self-executing."],
+  ["Teoh","Australia HC 1995","Unincorporated treaties guide interpretation; legitimate expectation."],
+  ["Democratic Alliance v Minister","South Africa HC 2017","ICC withdrawal without Parliament unconstitutional."],
+  ["Buttes Gas v Hammer","UK HL 1982","Courts won't adjudicate on transactions of foreign sovereign states."],
+  ["Kuwait Airways v Iraqi Airways","UK HL 2002","Foreign laws in flagrant breach of international law won't be recognised."],
+  ["Belhaj v Straw","UK SC 2017","Non-justiciability decided case by case; public policy exception."],
+  ["Banco Nacional de Cuba v Sabbatino","US SC 1964","Act of state: no review of a foreign state's taking within its territory."],
+  ["Duff Development v Kelantan","UK HL 1924","Executive certificates on a state's status are conclusive."]
+ ],
+ terms:[
+  ["Municipal law","A state's domestic (national) law."],
+  ["Dualism","International and domestic law are separate systems; international law applies domestically only if adopted."],
+  ["Monism","One unified legal order; international law is supreme (Kelsen, Lauterpacht)."],
+  ["Conflict of obligations","Fitzmaurice: domestic law stands internally, but the state is internationally responsible for breach."],
+  ["Incorporation","Custom automatically forms part of domestic law (Blackstone; Trendtex)."],
+  ["Transformation","International law applies domestically only once adopted by statute or decision."],
+  ["Presumptive incorporation","Modern UK view: custom shapes the common law unless constitutional factors bar it (Keyu)."],
+  ["Judicial notice","Courts treat international law as law they know; it needn't be proved as fact."],
+  ["Self-executing treaty","US: applies directly without legislation, unlike a non-self-executing treaty."],
+  ["VCLT Article 27","A state can't invoke internal law to justify failing to perform a treaty."],
+  ["VCLT Article 46","Breach of internal treaty-making rules invalidates consent only if manifest and fundamental."],
+  ["Margin of appreciation","Latitude the European Court of Human Rights gives states in applying Convention rights."],
+  ["Complementarity","The ICC acts only when national courts can't or won't prosecute."],
+  ["Ponsonby Rule / CRAG Act 2010","UK practice of laying treaties before Parliament for 21 days before ratification."],
+  ["Declaration of incompatibility","UK court finding under Human Rights Act s.4 that a statute conflicts with Convention rights."],
+  ["Non-justiciability","Issues courts won't decide (foreign policy; foreign sovereign acts)."],
+  ["Act of state","Courts won't question a foreign state's sovereign acts within its own territory (Sabbatino)."],
+  ["Political question doctrine","US version of non-justiciability (Baker v Carr)."],
+  ["Executive certificate","A government statement on facts like recognition or diplomatic status, treated as conclusive."]
+ ],
+ examQs:[
+  {q:"\"Neither monism nor dualism accurately describes the relationship between international and municipal law.\" Discuss.",
+   a:["Define dualism (Triepel, Strupp) and monism (Kelsen, Lauterpacht), giving the reasoning of each.","The co-ordination theory (Fitzmaurice, Rousseau): conflict of obligations.","International plane: supremacy of international law (VCLT 27, ILC Art 3, Alabama, LaGrand); but domestic laws are facts, not void.","Domestic plane: the UK (custom incorporated, treaties dualist), the US (self-executing), Germany/Netherlands (international law above statute), South Africa (s.231–233).","Trend: presumptive incorporation; constitutional limits; mixed systems.","Conclusion: states are pragmatic hybrids; the theories describe tendencies."]},
+  {q:"Explain how customary international law and treaties take effect in English law, with reference to case law.",
+   a:["Custom: Blackstone; Buvot; Triquet; Keyn (ambiguity); West Rand; Mortensen (statute prevails); Chung Chi Cheung; Trendtex (incorporation, no stare decisis); Tin Council (no invention); Jones (aggression not a crime); Keyu (source, not part).","Treaties: Crown prerogative; Parlement Belge; Tin Council (Lord Oliver); Miller; exceptions; CRAG Act 2010.","Interpretive presumptions; the HRA 1998 model; EU law and Factortame.","Compare a dualist African model (e.g. Ghana Art 75 / South Africa s.231)."]},
+  {q:"Problem: Country Z's parliament passes a law allowing it to seize foreign-owned mines without compensation, contrary to a bilateral investment treaty with Country Y. Z argues before an international tribunal that its constitution and statute require the seizure. Advise Y.",
+   a:["International law decides wrongfulness (ILC Art 3); internal law no excuse (VCLT Art 27; Alabama; Polish Nationals in Danzig).","The domestic law is a fact showing Z's conduct (German Interests in Upper Silesia).","The statute isn't 'void', but Z is internationally responsible; reparation (Chorzów Factory, Ch 3).","Domestic courts in Y or elsewhere: act of state and non-justiciability issues (Sabbatino; Buttes; Kuwait Airways exception if flagrant).","Remedies: treaty arbitration, diplomatic protection (local remedies: Week 10)."]}
+ ],
+ quiz:[
+  {q:"Which writer is associated with dualism?",o:["Kelsen","Lauterpacht","Triepel","Blackstone"],a:2,w:"Triepel (with Strupp) saw international and domestic law as separate planes."},
+  {q:"VCLT Article 27 provides that…",o:["Treaties override constitutions","A party may not invoke internal law to justify failing to perform a treaty","Treaties must be ratified by parliament","Custom overrides treaties"],a:1,w:"It's the treaty version of the rule that domestic law is no excuse."},
+  {q:"In Certain German Interests in Polish Upper Silesia, the PCIJ described municipal laws as…",o:["Superior to international law","Void if inconsistent","Merely facts","Sources of international law"],a:2,w:"They show the state's will and conduct. The Court judges compliance, not the domestic law itself."},
+  {q:"Trendtex v Central Bank of Nigeria is known for…",o:["Rejecting incorporation","Confirming incorporation and allowing courts to follow changes in custom","Holding treaties self-executing","Abolishing state immunity"],a:1,w:"Lord Denning: international law has no stare decisis, so courts apply the current rule."},
+  {q:"Mortensen v Peters shows that in UK courts…",o:["Custom beats statute","A clear statute prevails over customary international law","Treaties are automatically law","Courts can ignore by-laws"],a:1,w:"The UK may then be responsible internationally."},
+  {q:"In R v Jones (2006), the House of Lords held that the customary crime of aggression…",o:["Was automatically part of English criminal law","Was not automatically part of English criminal law","Was jus cogens and enforceable","Didn't exist"],a:1,w:"Only Parliament can create new crimes, and it would involve judging state conduct."},
+  {q:"Why do UK treaties need an Act of Parliament to change domestic law?",o:["Because the UK is monist","Otherwise the executive could legislate without Parliament","Because of EU law","Because of VCLT Article 46"],a:1,w:"Treaty-making is a Crown prerogative (Parlement Belge; Tin Council; Miller)."},
+  {q:"Medellín v Texas held that the ICJ's Avena judgment…",o:["Was directly binding on US courts","Was not directly enforceable because the instruments were not self-executing","Was void","Overruled the Supreme Court"],a:1,w:"No presumption of self-execution; decided treaty by treaty."},
+  {q:"Which constitution makes general rules of international law rank above ordinary statutes?",o:["UK","Germany (Art 25 Basic Law)","US","China"],a:1,w:"Germany's Basic Law integrates general rules into federal law with precedence over statutes."},
+  {q:"Kuwait Airways v Iraqi Airways established that English courts…",o:["Must always apply foreign laws","Won't recognise foreign laws made in flagrant breach of international law","Can't look at international law","Apply act of state without exception"],a:1,w:"A public policy exception to the usual restraint about foreign sovereign acts."}
+ ]
+};
+
+const CHDATA={1:CH1,2:CH2,3:CH3,4:CH4};
 
 /* ---------- Flashcards (all chapters, add as built) ---------- */
 const CARDS=[
@@ -612,7 +1145,11 @@ const CARDS=[
  {f:"Peace of Westphalia (1648)",b:"End of the religious wars and the start of the modern system of sovereign states. Positivism grows from here.",ch:1},
  {f:"Triepel",b:"German dualist: international and domestic law are separate planes; international law rests on states' 'common will'.",ch:1},
  {f:"Tunkin",b:"Soviet jurist: peaceful co-existence; one universal system based on agreement between states of different social systems.",ch:1},
- ...CH2.terms.map(t=>({f:t[0],b:t[1],ch:2}))
+ ...CH2.terms.map(t=>({f:t[0],b:t[1],ch:2})),
+ ...CH3.terms.map(t=>({f:t[0],b:t[1],ch:3})),
+ ...CH3.cases.map(c=>({f:c[0],b:c[1]+": "+c[2],ch:3})),
+ ...CH4.terms.map(t=>({f:t[0],b:t[1],ch:4})),
+ ...CH4.cases.map(c=>({f:c[0],b:c[1]+": "+c[2],ch:4}))
 ];
 
 /* ---------- rendering ---------- */
@@ -706,7 +1243,7 @@ function renderChapter(n){
   const C=CHDATA[n]; if(!C){renderSoon(n);return}
   if(curCh!==n){curTab='notes';curCh=n}
   store.set('lastCh',n);
-  const tabs=[['notes','Notes'],C.people?['timeline','Timeline']:null,C.theories?['theories','Theory map']:null,['terms','Key terms'],C.essay?['essay','Essay guide']:null,['exam','Exam Qs'],['quiz','Quiz']].filter(Boolean);
+  const tabs=[['notes','Notes'],C.people?['timeline','Timeline']:null,C.theories?['theories','Theory map']:null,C.cases?['cases','Key cases']:null,['terms','Key terms'],C.essay?['essay','Essay guide']:null,['exam','Exam Qs'],['quiz','Quiz']].filter(Boolean);
   if(!tabs.find(t=>t[0]===curTab))curTab='notes';
   let h=`<div class="kicker">${C.kicker}</div><h1>${CHAPTERS[n]}</h1>
   <p class="muted ui" style="font-size:14px">${C.course}</p>
@@ -725,6 +1262,10 @@ function renderChapter(n){
   if(C.theories)h+=`<section id="t-theories" class="hidden"><h2>Theory map</h2>
     <p class="muted">Every theory in the chapter at a glance. Learn one strength and one criticism for each.</p>
     ${C.theories.map(t=>`<div class="card"><b>${t[0]}</b><p style="margin:6px 0 2px"><span class="kicker" style="font-size:10.5px">Core idea</span><br>${t[1]}</p><p style="margin:6px 0 2px"><span class="kicker" style="font-size:10.5px">On international law</span><br>${t[2]}</p><p style="margin:6px 0 0"><span class="kicker" style="font-size:10.5px;color:var(--bad)">Criticism</span><br>${t[3]}</p></div>`).join('')}</section>`;
+  if(C.cases)h+=`<section id="t-cases" class="hidden"><h2>Key cases</h2>
+    <p class="muted">The cases examiners expect you to cite. Learn the name, the court and year, and the one-line principle.</p>
+    <input class="searchbox ui" placeholder="Search cases…" oninput="filterCases(this.value)">
+    ${C.cases.map(c=>`<div class="card casecard" style="padding:12px 16px"><b>${c[0]}</b> <span class="muted ui" style="font-size:13px">· ${c[1]}</span><div style="font-size:15px;margin-top:4px">${c[2]}</div></div>`).join('')}</section>`;
   h+=`<section id="t-terms" class="hidden"><h2>Key terms</h2>
     <div class="terms">${C.terms.map(t=>`<div class="term"><b>${t[0]}</b><span style="font-size:15px">${t[1]}</span></div>`).join('')}</div></section>`;
   if(C.essay)h+=`<section id="t-essay" class="hidden">
@@ -762,6 +1303,7 @@ function showTab(t){
   document.querySelectorAll('section[id^="t-"]').forEach(s=>s.classList.toggle('hidden',s.id!=='t-'+t));
   document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
 }
+function filterCases(q){q=q.toLowerCase().trim();document.querySelectorAll('.casecard').forEach(d=>d.classList.toggle('hidden',!!q&&!d.textContent.toLowerCase().includes(q)))}
 function toggleAll(open){document.querySelectorAll('details.sec').forEach(d=>d.open=open)}
 function filterNotes(q){
   q=q.toLowerCase().trim();
