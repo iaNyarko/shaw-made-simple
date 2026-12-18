@@ -134,7 +134,7 @@ const WEEKS=[
  {w:1, t:"Course overview", d:"Orientation, expectations, academic integrity (AI and plagiarism).", ch:[]},
  {w:2, t:"Introduction to International Law", d:"Nature of international law, public vs private, definition, legal character. Chapter 2 gives the theory background.", ch:[1,2]},
  {w:3, t:"Sources of International Law", d:"Article 38 ICJ Statute: treaties, custom, general principles, judicial decisions and writers, other sources.", ch:[3,4], flag:"The outline lists Chapter 16 for this week. In the 9th edition, Sources is Chapter 3 (Chapter 16 is State Succession). Worth checking with the lecturer."},
- {w:4, t:"International Legal Personality", d:"Who is a subject, statehood criteria, recognition (constitutive vs declaratory), IOs, liberation movements, individuals.", ch:[5,8]},
+ {w:4, t:"International Legal Personality", d:"Who is a subject, statehood criteria, recognition (constitutive vs declaratory), IOs, liberation movements, individuals.", ch:[5,6,8]},
  {w:5, t:"Acquisition of Territory", d:"Occupation, prescription, cession, conquest, accretion; self-determination and the African state.", ch:[9]},
  {w:6, t:"Exercise of Jurisdiction", d:"Territorial, nationality, protective, passive personality and universal jurisdiction; extradition.", ch:[11]},
  {w:7, t:"Immunity from Jurisdiction", d:"Sovereign and diplomatic immunity, inviolability, consular staff, international organisations.", ch:[12]},
@@ -153,7 +153,7 @@ const CHAPTERS={
  14:"International Environmental Law",15:"The Law of Treaties",16:"State Succession",17:"Peaceful Settlement of Disputes",
  18:"The International Court of Justice",19:"Use of Force by States",20:"International Humanitarian Law",21:"The United Nations",22:"International Organisations"
 };
-const READY=[1,2,3,4];
+const READY=[1,2,3,4,5,6];
 
 /* ---------- CHAPTER 1 CONTENT (own words) ---------- */
 const CH1={
@@ -1134,7 +1134,502 @@ const CH4={
  ]
 };
 
-const CHDATA={1:CH1,2:CH2,3:CH3,4:CH4};
+/* ---------- CHAPTERS 5 & 6 ---------- */
+const CH5={
+ kicker:"Chapter 5 · Week 4",
+ course:"Course link: Module on <b>International Legal Personality</b>: who is a subject, statehood criteria, international organisations, liberation movements, individuals. (Recognition itself is Chapter 8, also Week 4.)",
+ bigPicture:[
+  "<b>Legal personality</b> means being able to hold rights and duties (and often to bring claims) in international law. Shaw sums it up as <b>participation plus some form of community acceptance</b>. It is <b>relative</b>: different entities have different packages of rights.",
+  "<b>States</b> are the main subjects. The classic test is <b>Article 1 of the Montevideo Convention 1933</b>: permanent population, defined territory, government, and capacity to enter into relations with other states (i.e. <b>independence</b>). The criteria are applied <b>flexibly</b>, and <b>self-determination</b> and <b>legality</b> also matter (Rhodesia, the Bantustans).",
+  "States have <b>fundamental rights</b>: <b>independence/sovereignty</b> (with the duty of <b>non-intervention</b>) and <b>sovereign equality</b>. Restrictions on independence <b>can't be presumed</b> (<i>Lotus</i>).",
+  "Many other entities have some personality: federal units, mandated and trust territories (<b>Namibia</b>), condominiums, internationally administered territories (Kosovo, East Timor), contested entities (<b>Taiwan, TRNC, SADR/Western Sahara, Kosovo, Palestine, Somaliland</b>), the Holy See, the Order of Malta, insurgents, companies, <b>individuals</b> and <b>international organisations</b>.",
+  "<b>Self-determination</b> became a legal right through the UN (Res 1514 of 1960, the 1966 Covenants, the 1970 Declaration, <i>Namibia</i>, <i>Western Sahara</i>, <i>East Timor</i>, <i>Chagos</i>). But it works <b>inside colonial borders</b> and gives <b>no general right to secede</b> (<i>Quebec</i>; <i>Kosovo</i>)."
+ ],
+ sections:[
+ {title:"1. What is legal personality?",html:`
+  <ul>
+   <li>In any legal system, a "legal person" is an entity the law treats as able to have <b>rights and duties</b> (an individual, a company, a public body). The law decides <b>who</b> gets personality and <b>how much</b>.</li>
+   <li>Key ideas: <b>status</b> (what the entity is), <b>capacity</b> (what it can do), and the particular <b>rights and duties</b> it holds.</li>
+   <li>Writers disagree on whether the <b>ability to enforce claims</b> is essential. Shaw treats it as important but <b>not essential</b>.</li>
+   <li>Modern international law has <b>many participants</b>: states, international and regional organisations, NGOs, companies, individuals, even terrorist groups. Not all are <b>legal persons</b>.</li>
+   <li><b>Shaw's formula:</b> personality = <b>participation + community acceptance</b>. Acceptance can be shown in many ways and inferred from practice. Human rights, armed conflict and economic law have driven the widening of personality.</li>
+   <li>"<b>Non-state actors</b>" is a broad label covering very different entities.</li>
+  </ul>
+  <div class="exam"><b>Exam tip</b>The course asks "Who is a subject of international law?" Start with this definition, then move from states (the primary subjects) to the others, showing personality is a <b>spectrum</b>, not on/off.</div>`},
+ {title:"2. Statehood: the Montevideo criteria",html:`
+  <p>New states now mostly come from the break-up of existing ones (the USSR, Yugoslavia, Czechoslovakia), since there is no <i>terra nullius</i> left. That makes the rules important.</p>
+  <p><b>Montevideo Convention 1933, Art 1:</b> a state should have (a) a permanent population; (b) a defined territory; (c) government; (d) capacity to enter into relations with other states.</p>
+  <p><b>Badinter (Yugoslavia) Arbitration Commission, Opinion No. 1:</b> a state is a community with territory and population under organised political authority, characterised by <b>sovereignty</b>. The framework revolves around <b>territorial effectiveness</b>.</p>
+  <h3>(a) Permanent population</h3>
+  <ul><li><b>No minimum size</b>: Nauru and Tuvalu are states.</li></ul>
+  <h3>(b) Defined territory</h3>
+  <ul>
+   <li>Borders <b>need not be settled</b>, as long as there's a consistent band of territory the government undeniably controls. Examples: <b>Albania</b> before WWI; <b>Israel</b> (borders unsettled but admitted to the UN); split territory (Pakistan before 1971; Azerbaijan).</li>
+   <li>The 1988 "State of Palestine" declared in Algiers controlled <b>no</b> territory, so it couldn't then be a state.</li>
+  </ul>
+  <h3>(c) Government</h3>
+  <ul>
+   <li>Some coherent political structure, not a sophisticated apparatus.</li>
+   <li><b>Aaland Islands (1920):</b> Finland only became a state once its authorities could assert themselves throughout the territory <b>without foreign troops</b> (the older, strict approach).</li>
+   <li>Modern practice is <b>looser</b>: Croatia and Bosnia-Herzegovina were recognised and admitted to the UN while rebels held large areas; Kosovo (2008) lacked control of Serb areas. Lack of control can be offset by <b>wide recognition</b>, though some effective control is still needed.</li>
+   <li><b>"Failed states":</b> a collapse of government does <b>not</b> end statehood. Shaw calls the term controversial and misleading.</li>
+  </ul>
+  <h3>(d) Capacity for relations, i.e. independence</h3>
+  <ul>
+   <li>The point is <b>legal</b> capacity, not freedom from political pressure. Independence means being subject to no other sovereignty.</li>
+   <li><b>South African Bantustans</b> (Transkei, Bophuthatswana): heavily dependent (around 90% of Transkei's budget came from South Africa; Bophuthatswana was fragmented). The OAU and UN declared them invalid and <b>no state except South Africa</b> recognised them. Shaw: the real reason is that acts done to pursue an <b>illegal policy (apartheid)</b> can't produce valid results.</li>
+   <li><b>Lithuania 1990:</b> declared independence but the USSR still had control, so it was premature. Recognised in 1991, including by the USSR.</li>
+   <li>A state can stay independent even when outside bodies hold some powers: <b>Bosnia</b> (the High Representative under Dayton, 1995) and <b>Kosovo</b> (the International Civilian Representative under the Ahtisaari Plan).</li>
+  </ul>`},
+ {title:"3. Self-determination, recognition and statehood",html:`
+  <h3>Self-determination lowers the bar for effectiveness</h3>
+  <ul>
+   <li><b>Congo (1960):</b> became independent amid tribal fighting, an army mutiny, Belgian intervention and Katanga's secession, yet it was widely recognised and admitted to the UN <b>without opposition</b>.</li>
+   <li><b>Guinea-Bissau (1973):</b> the PAIGC declared independence while Portugal still held parts of the territory. Ninety-three states voted for GA Res 3061 welcoming the new state. Western states objected.</li>
+   <li><b>UN admission</b> is likely to be decisive (Art 4 of the Charter limits membership to states, and the GA and SC must both vote).</li>
+  </ul>
+  <h3>Self-determination as an extra criterion</h3>
+  <ul>
+   <li><b>Rhodesia (UDI 1965):</b> arguably met the factual criteria, but the UN declared the UDI invalid and <b>no state recognised it</b>. It later became <b>Zimbabwe</b>.</li>
+   <li>Shaw: treat <b>respect for self-determination as an additional criterion</b> in self-determination situations. An entity denying it (e.g. systematic, institutionalised racial discrimination) may fail to become a state. This doesn't apply to ordinary secessions.</li>
+   <li><b>EC Guidelines on Recognition (1991):</b> required democracy, the rule of law, human rights and minority guarantees. Recognition conditions can work in practice as extra statehood criteria.</li>
+  </ul>
+  <h3>Recognition (detail in Chapter 8)</h3>
+  <ul>
+   <li><b>Constitutive theory:</b> a state exists only once recognised. <b>Declaratory theory:</b> a state exists once it meets the criteria; recognition is political. Shaw rejects the constitutive theory but accepts that recognition is <b>strong evidence</b>.</li>
+   <li><b>Sliding scale:</b> the more widely an entity is recognised, the less strictly the criteria are demanded, and the reverse.</li>
+  </ul>`},
+ {title:"4. Extinction of states",html:`
+  <ul>
+   <li>States can end by <b>merger, absorption, dismemberment</b> or (historically) annexation. Caution is needed before accepting that a state has gone.</li>
+   <li>A state does <b>not</b> end through <b>illegal force</b> (Iraq's invasion of <b>Kuwait</b>, 1990) or internal upheaval.</li>
+   <li><b>By consent:</b> North and South <b>Yemen</b> merged (1990); <b>Germany</b> reunified when the GDR's Länder acceded to the FRG (1990); <b>Czechoslovakia</b> split into the Czech Republic and Slovakia (1993).</li>
+   <li><b>USSR (1991):</b> the Alma Ata Declaration said the USSR ceased to exist, but <b>Russia continues</b> its personality (including its permanent Security Council seat).</li>
+   <li><b>Yugoslavia (SFRY):</b> Serbia and Montenegro claimed continuity, which others rejected. Badinter Opinion No. 8 (1992) found the SFRY had <b>ceased to exist</b>, as did SC Res 777. The FRY was admitted to the UN as a <b>new member</b> in 2000.</li>
+  </ul>`},
+ {title:"5. Fundamental rights of states: independence and equality",html:`
+  <h3>Independence (sovereignty)</h3>
+  <ul>
+   <li><b>ILC Draft Declaration on Rights and Duties of States (1949):</b> the capacity of a state to provide for its own well-being and development free from domination by other states.</li>
+   <li>It's a <b>legal</b> concept. Being bound by international law, or being economically dependent, doesn't reduce independence.</li>
+   <li><b>Austro-German Customs Union (PCIJ 1931):</b> the proposed customs union would compromise Austria's independence. Judge Anzilotti: restrictions on liberty don't affect independence unless they put the state under <b>another state's legal authority</b>.</li>
+   <li><b>Lotus (PCIJ 1927):</b> restrictions on independence <b>can't be presumed</b>. <b>Nicaragua (1986):</b> no rule limits a state's armaments except those it accepts. <b>Nuclear Weapons AO (1996):</b> illegality comes from <b>prohibitions</b>, not from a lack of authorisation.</li>
+   <li>So the starting point is <b>freedom to act unless a rule forbids it</b>, but that freedom exists <b>within</b> international law.</li>
+  </ul>
+  <h3>Non-intervention</h3>
+  <ul>
+   <li>States must not intervene in others' <b>internal affairs</b> (1970 Friendly Relations Declaration: no direct or indirect intervention, no aid to subversion).</li>
+   <li>"Internal affairs" <b>shrinks over time</b>: colonial matters and human rights are <b>no longer purely domestic</b>.</li>
+   <li><b>Corfu Channel (1949):</b> respect for territorial sovereignty is an essential foundation of international relations. A state can't enforce its laws on another's territory, and foreign troops need consent.</li>
+  </ul>
+  <h3>Sovereign equality</h3>
+  <ul>
+   <li>Equal legal rights and duties whatever the size or power, and <b>one state, one vote</b> in the GA.</li>
+   <li>The 1970 Declaration lists its elements: juridical equality; the rights inherent in sovereignty; respect for other states' personality; inviolable territorial integrity and political independence; free choice of political, social, economic and cultural systems; and good-faith compliance with obligations.</li>
+   <li>The idea has <b>Natural Law</b> origins. In reality powerful states have more <b>influence</b> on law-making, and the <b>P5 veto</b> qualifies equality.</li>
+  </ul>
+  <h3>Peaceful co-existence</h3>
+  <ul><li>The <b>Five Principles</b> (India and China, 1954), the Bandung Conference (1955) and the <b>OAU Charter</b> principles (sovereign equality, non-interference, territorial integrity). Revived in the Russia–China Declaration (2016).</li></ul>`},
+ {title:"6. Protectorates, federal states and associations",html:`
+  <h3>Protectorates and protected states</h3>
+  <ul>
+   <li><b>Protected state:</b> stays a state but hands major functions to another by treaty. Example: <b>Morocco</b> under the Treaty of Fez 1912 with France, which the ICJ held <b>remained sovereign</b>.</li>
+   <li><b>Colonial protectorates in sub-Saharan Africa:</b> "treaties" with tribal entities that weren't states. These were <b>internal colonial arrangements</b>, not international treaties.</li>
+   <li><b>Liechtenstein</b> was refused League membership because it had delegated key functions, but it was a party in <i>Nottebohm</i> and joined the UN in 1990.</li>
+  </ul>
+  <h3>Federal states</h3>
+  <ul>
+   <li>The federation has personality. Component units have it only as far as the <b>constitution and practice</b> allow, plus <b>recognition</b>. Examples: Ukraine and Byelorussia were original UN members (1945); Swiss cantons can make some treaties; US states make minor compacts.</li>
+   <li>The VCLT conference <b>rejected</b> a rule on federal units' treaty capacity.</li>
+   <li><b>No right to secede</b> from an independent state outside colonial situations, but no international ban either. Domestic law governs, and if secession succeeds, statehood and recognition rules apply.</li>
+   <li><b>Responsibility:</b> the state is responsible for <b>all</b> its organs, including component units (<i>LaGrand</i>: Arizona; <i>Special Rapporteur</i> case: Malaysia's courts). Internal inability is no excuse.</li>
+   <li><b>Implementation:</b> Australia's "external affairs" power lets the federal government legislate to implement treaties (<i>Koowarta</i>, 1982; <i>Tasmanian Dam</i>, 1983).</li>
+  </ul>
+  <h3>Associations of states</h3>
+  <ul>
+   <li><b>Confederations:</b> looser than federations, created by treaty.</li>
+   <li><b>Associated states</b> (Cook Islands–New Zealand) are an accepted way of exercising self-determination.</li>
+   <li><b>The Commonwealth:</b> a loose forum, probably without separate personality. <b>CIS:</b> developing personality. <b>EU:</b> personality expressly stated since the Lisbon Treaty.</li>
+  </ul>`},
+ {title:"7. Special territories: mandates, trusts, Namibia and more",html:`
+  <h3>Mandates and trusteeship</h3>
+  <ul>
+   <li>After WWI, the defeated powers' colonies were not annexed but held as a <b>"sacred trust of civilisation"</b> by mandatories for the League. After WWII they became <b>UN trust territories</b> (Charter Chapters XII and XIII).</li>
+  </ul>
+  <h3>South West Africa / Namibia: a key African story</h3>
+  <ul>
+   <li><b>Status of South West Africa AO (1950):</b> South Africa was still bound by the mandate and couldn't change the territory's status alone. The UN replaced the League as supervisor.</li>
+   <li><b>South West Africa cases (1962, 1966):</b> Ethiopia and Liberia sued. In 1962 the Court accepted jurisdiction; in <b>1966</b> it held they had <b>no legal interest</b> and never reached the merits. That caused outrage among developing countries.</li>
+   <li><b>GA (1966)</b> terminated the mandate. The Security Council backed it.</li>
+   <li><b>Namibia AO (1971):</b> South Africa's presence was <b>illegal</b> (material breach of the mandate). It had to withdraw, and all states had to <b>refuse recognition</b> to its acts there.</li>
+   <li>Namibia became independent on <b>23 April 1990</b>.</li>
+  </ul>
+  <h3>Others</h3>
+  <ul>
+   <li><b>Germany 1945:</b> the Allies took "supreme authority" without annexing it. The state continued, like an agency of necessity. Reunified in 1990 (the "2+4" Treaty).</li>
+   <li><b>Condominium</b> (joint sovereignty): the <b>New Hebrides</b> (Anglo–French, now Vanuatu, 1980); the <b>Gulf of Fonseca</b> (<i>El Salvador/Honduras</i>, ICJ 1992: historic waters under joint sovereignty).</li>
+   <li><b>International administration:</b> Trieste (1947), Cambodia (UNTAC, 1991), Bosnia (the High Representative), <b>Kosovo</b> (UNMIK under SC Res 1244, which separated <b>title</b> from <b>control</b>), and <b>East Timor</b> (UNTAET, then independence as Timor-Leste in 2002).</li>
+  </ul>`},
+ {title:"8. Contested entities",html:`
+  <div class="tablewrap"><table>
+   <tr><th>Entity</th><th>Situation</th><th>Shaw's view</th></tr>
+   <tr><td><b>Taiwan</b></td><td>Ceded to Japan in 1895, renounced by Japan in 1951; the nationalists moved there in 1949. Both sides claimed to be "China". The US recognised the PRC in 1979. Joined the WTO as "Chinese Taipei".</td><td>Never claimed separate statehood and isn't recognised as a state. Most probably <b>de jure part of China</b>, though it acts independently.</td></tr>
+   <tr><td><b>TRNC (Northern Cyprus)</b></td><td>Turkish invasion in 1974; independence declared in 1983. SC Res 541 called it illegal. ECtHR, <i>Cyprus v Turkey</i> (2001).</td><td><b>Not a state</b>: a de facto entity dependent on Turkey.</td></tr>
+   <tr><td><b>SADR (Western Sahara)</b></td><td>Polisario declared it in 1976. The <b>OAU seated SADR in 1984</b> (Morocco left the OAU). UN legal opinion (2002): still a non-self-governing territory. CJEU (2016): the EU–Morocco agreement didn't cover Western Sahara.</td><td>A credible but <b>controversial</b> claim, given Moroccan control.</td></tr>
+   <tr><td><b>Kosovo</b></td><td>Declared independence in 2008 after UN administration. Recognised by around 116 states; opposed by Serbia, Russia, Spain and others. <b>ICJ AO (2010):</b> the declaration did not breach international law (a narrow ruling).</td><td>Status <b>still open</b>; UN entry blocked by the veto.</td></tr>
+   <tr><td><b>Palestine</b></td><td>PLO observer status (1974); Oslo Accords (1993–95) created the Palestinian Authority. GA <b>non-member observer state</b> (2012). Joined the <b>ICC</b> (2015). Its 2011 UN membership bid failed.</td><td>The PA has limited personality; statehood <b>remains controversial</b>.</td></tr>
+   <tr><td><b>Somaliland</b></td><td>Declared independence from Somalia in 1991. The OAU/AU backs Somalia's unity.</td><td><b>Unrecognised</b> by any state.</td></tr>
+   <tr><td><b>Nagorno-Karabakh, Transnistria, South Ossetia, Abkhazia</b></td><td>Survive with Armenian or Russian support. ECtHR, <i>Chiragov v Armenia</i>: Armenia has effective control.</td><td><b>Not states</b>.</td></tr>
+   <tr><td><b>Catalonia</b></td><td>2017 referendum and declaration. The Spanish Constitutional Court held there's no unilateral right of secession.</td><td>Internationally <b>disregarded</b>; Spain's territorial integrity affirmed.</td></tr>
+  </table></div>`},
+ {title:"9. Non-state subjects: Holy See, insurgents, companies",html:`
+  <ul>
+   <li><b>Sovereign Order of Malta:</b> lost Malta in 1798 but keeps diplomatic relations with over 80 states and UN observer status. It has <b>functional</b> personality, mainly toward states that recognise it, and is not a state.</li>
+   <li><b>Holy See and Vatican City:</b> the Lateran Treaty (1929) recognised the Vatican City and the Holy See's sovereignty in international relations. The Vatican has no ordinary population but is accepted as a state through recognition and acquiescence. <b>Crawford:</b> the Holy See is both an international person in its own right and the government of the Vatican state.</li>
+   <li><b>Insurgents and belligerents:</b> can make valid agreements and are bound by the laws of war, depending on de facto control of territory.</li>
+   <li><b>International public companies</b> (e.g. INTELSAT, Eurofima, the Bank for International Settlements): possibly personality, depending on how far they're detached from national law.</li>
+   <li><b>Transnational corporations:</b> personality is an <b>open question</b>. The <b>UN Guiding Principles on Business and Human Rights (2011)</b> ("Protect, Respect and Remedy") are <b>soft law</b>: states must protect, businesses should respect, and victims need remedies.</li>
+  </ul>`},
+ {title:"10. Self-determination: from politics to legal right",html:`
+  <ul>
+   <li><b>After WWI:</b> President Wilson's idea, but left out of the League Covenant. <b>Aaland Islands (1920):</b> merely a political concept, not law.</li>
+   <li><b>UN Charter Arts 1(2) and 55:</b> mentioned as a principle. Probably not yet a binding right in 1945, but it opened the door. Chapters XI and XII (non-self-governing and trust territories) are also relevant.</li>
+   <li><b>GA Res 1514 (1960) Colonial Declaration:</b> 89–0 with 9 abstentions. "All peoples" have the right; lack of preparedness is <b>no excuse for delay</b>; disrupting a country's <b>territorial integrity</b> is incompatible with the Charter. The ICJ (Chagos) called it declaratory of a <b>customary</b> norm.</li>
+   <li><b>1966 Covenants, common Article 1:</b> binding on parties.</li>
+   <li><b>1970 Friendly Relations Declaration (Res 2625):</b> an authoritative interpretation of the Charter.</li>
+   <li><b>Namibia AO (1971):</b> self-determination applies to <b>all</b> non-self-governing territories.</li>
+   <li><b>Western Sahara AO (1975):</b> historic ties to Morocco and Mauritania didn't override the people's right to self-determination under Res 1514.</li>
+   <li><b>East Timor (1995):</b> self-determination is <b>erga omnes</b> and "one of the essential principles" of international law. But the Court couldn't rule because Indonesia was absent.</li>
+   <li>Reaffirmed in <b>Wall (2004)</b>, <b>Kosovo (2010)</b> and <b>Chagos (2019)</b>.</li>
+   <li><b>Re Secession of Quebec (Canada SC 1998):</b> a general principle of international law.</li>
+  </ul>
+  <h3>Who are "the people"? Limits</h3>
+  <ul>
+   <li>It isn't any ethnic or cultural group. The "self" is defined within the <b>colonial territorial unit</b>.</li>
+   <li>It is combined with <b>territorial integrity</b>. A colony has a status separate from the administering state until self-determination is exercised.</li>
+   <li><b>Outcomes:</b> independence, integration with a state, free association, or another freely chosen status.</li>
+   <li><b>Secession from independent states:</b> <b>no general right</b>. <i>Quebec:</i> self-determination is normally exercised <b>within</b> existing states; external self-determination arises only in the <b>most extreme</b> cases.</li>
+   <li><b>"Remedial secession"</b> argued from the 1970 Declaration's savings clause (only states with representative governments are protected): Shaw calls it "highly controversial and indeed very doubtful". <b>Kosovo AO</b> noted the radically different views and didn't decide.</li>
+  </ul>
+  <div class="exam"><b>Exam tip</b>Self-determination questions love African examples: Western Sahara, Namibia, Katanga (Congo), Somaliland, Biafra (not in Shaw's text, but well known). The <b>uti possidetis</b> principle (Chapter 6 and <i>Burkina Faso/Mali</i>) explains why Africa kept colonial borders.</div>`},
+ {title:"11. Individuals and international organisations",html:`
+  <h3>Individuals</h3>
+  <ul>
+   <li><b>"Object theory"</b> (positivist): only states are subjects; individuals are just objects of regulation. Shaw says this is of <b>limited value</b>, since international law has always ultimately been concerned with human beings (its Natural Law roots).</li>
+   <li><b>Nationality</b> is the classic link. An individual's claim against a foreign state is taken up by their own state. Nationality needs a <b>genuine connection</b> to be accepted by others (<i>Nottebohm</i>).</li>
+   <li>Treaties can give individuals <b>direct rights and access</b>: Versailles mixed arbitral tribunals; the Central American Court (1907); <b>Danzig Railway Officials (PCIJ 1928)</b> (a treaty can confer rights on individuals if the parties so intend); the Upper Silesia tribunal; and today the <b>ECHR</b>, the <b>ICCPR Optional Protocol</b>, CERD, the Inter-American Convention and <b>ICSID</b> (investment).</li>
+   <li>Individuals also carry <b>direct criminal responsibility</b> (Chapter 7).</li>
+  </ul>
+  <h3>International organisations</h3>
+  <ul>
+   <li>They can have <b>objective</b> personality, judged by their constitution, powers and practice (the "<b>indicia</b>": treaty-making, relations with states, status in national law). Detail in Chapter 22.</li>
+   <li><b>Reparation for Injuries (1949):</b> fifty states, the vast majority of the international community, could create an entity with <b>objective</b> personality, not just personality recognised by themselves.</li>
+  </ul>`},
+ {title:"12. Conclusions: objective vs qualified personality",html:`
+  <ul>
+   <li><b>Reparation:</b> subjects of law aren't necessarily identical in their nature or the extent of their rights.</li>
+   <li><b>Objective personality</b> is valid against everyone (erga omnes). States have it, as does the UN. It needs the action of the international community, or a large part of it.</li>
+   <li><b>Qualified personality</b> is valid only against those who accept it (in personam). It's easier to acquire.</li>
+   <li><b>States</b> get personality by meeting the factual criteria. All have <b>equal</b> personality.</li>
+   <li><b>Ways to acquire personality:</b> treaty plus recognition or acquiescence (e.g. the <b>ICRC</b> under the 1949 Geneva Conventions); an agreement with a private party subjected to international law; being subjected to <b>direct duties</b> (individuals for war crimes, piracy, genocide); and <b>community need</b> (entities controlling territory must at least obey the rules on force and the laws of war).</li>
+   <li>Recognition, acquiescence and estoppel are central throughout.</li>
+   <li><b>Shaw's image:</b> a <b>pyramid</b> with states at the top, other entities with fewer rights below, and at the base participants with no personality who still affect the law. The trend is towards a more <b>inclusive, flexible</b> view.</li>
+  </ul>`}
+ ],
+ cases:[
+  ["Montevideo Convention","1933, Art 1","Criteria of statehood: population, territory, government, capacity for relations."],
+  ["Badinter Commission Opinions 1 & 8","1991–92","State = territory + population + organised authority + sovereignty; the SFRY dissolved."],
+  ["Aaland Islands","League jurists 1920","Finland a state only once its authorities could govern without foreign troops; self-determination not then a legal rule."],
+  ["Austro-German Customs Union","PCIJ AO 1931","A customs union would compromise Austria's independence; restrictions don't destroy independence unless under another's authority."],
+  ["Lotus","PCIJ 1927","Restrictions on independence can't be presumed."],
+  ["Corfu Channel","UK v Albania, ICJ 1949","Respect for territorial sovereignty is essential to international relations."],
+  ["Nationals of the USA in Morocco","France v US, ICJ 1952","Morocco remained sovereign despite the 1912 French protectorate treaty."],
+  ["Status of South West Africa","ICJ AO 1950","South Africa still bound by the mandate; couldn't alter the territory's status alone."],
+  ["South West Africa cases","Ethiopia & Liberia v South Africa, ICJ 1966","No legal interest for the applicants; merits never reached."],
+  ["Namibia","ICJ AO 1971","South Africa's presence illegal; states must not recognise its acts; self-determination applies to all non-self-governing territories."],
+  ["Western Sahara","ICJ AO 1975","Historic ties didn't affect the people's right to self-determination."],
+  ["East Timor","Portugal v Australia, ICJ 1995","Self-determination is erga omnes; no ruling without Indonesia."],
+  ["El Salvador/Honduras","ICJ 1992","Gulf of Fonseca: historic waters under joint sovereignty (condominium)."],
+  ["Re Secession of Quebec","Canada SC 1998","Self-determination exercised within existing states; external secession only in extreme cases."],
+  ["Kosovo","ICJ AO 2010","The declaration of independence didn't violate international law; remedial secession left open."],
+  ["Chagos","ICJ AO 2019","Res 1514 declaratory of customary self-determination; decolonisation of Mauritius incomplete."],
+  ["Cyprus v Turkey","ECtHR 2001","The TRNC isn't recognised as a state; Cyprus is the sole legitimate government."],
+  ["Chiragov v Armenia","ECtHR 2015","Armenia has effective control over Nagorno-Karabakh, so Convention jurisdiction."],
+  ["Reparation for Injuries","ICJ AO 1949","The UN has objective international personality; subjects differ in nature and rights."],
+  ["Danzig Railway Officials","PCIJ AO 1928","Treaties can confer rights on individuals if the parties intend it."],
+  ["Koowarta / Tasmanian Dam","Australia HC 1982, 1983","The federal 'external affairs' power allows implementing treaties."]
+ ],
+ terms:[
+  ["Legal personality","The capacity to hold rights and duties (and often bring claims) in international law."],
+  ["Montevideo criteria","Permanent population, defined territory, government, capacity to enter into relations with other states."],
+  ["Terra nullius","Land belonging to no state. Effectively none remains."],
+  ["Failed state","A state whose government has collapsed. It remains a state; Shaw calls the term misleading."],
+  ["Independence / sovereignty","Legal freedom from any other state's authority, within international law."],
+  ["Non-intervention","The duty not to interfere in another state's internal or external affairs."],
+  ["Sovereign equality","Equal legal rights and duties for all states regardless of power."],
+  ["Five Principles of Peaceful Co-existence","India–China 1954: sovereignty, non-aggression, non-interference, equality, co-existence."],
+  ["Protected state","A state that delegates major functions to another by treaty but stays sovereign (Morocco 1912)."],
+  ["Mandate / trust territory","Ex-colonies held as a 'sacred trust' under League or UN supervision."],
+  ["Condominium","Joint sovereignty of two or more states over one territory (New Hebrides; Gulf of Fonseca)."],
+  ["Self-determination","The right of peoples (mainly colonial units) freely to determine their political status."],
+  ["Remedial secession","A claimed right to secede after grave oppression. Highly doubtful in law."],
+  ["Internal vs external self-determination","Participation within a state vs choosing independence or other international status."],
+  ["Object theory","The positivist view that individuals are only objects, not subjects, of international law."],
+  ["Objective personality","Personality valid against all (states; the UN)."],
+  ["Qualified personality","Personality valid only against those who accept it."],
+  ["Indicia of personality","Signs an organisation has personality: treaty-making, relations, status in national law."],
+  ["UN Guiding Principles on Business & Human Rights","2011 soft law: states protect, businesses respect, victims get remedies."]
+ ],
+ examQs:[
+  {q:"\"The Montevideo criteria are neither necessary nor sufficient for statehood.\" Discuss.",
+   a:["Set out Art 1 Montevideo and the Badinter Opinion No. 1.","Applied flexibly: no minimum population; unsettled borders (Albania, Israel); government loosened (Congo, Croatia, Bosnia, Kosovo); failed states remain states.","Not sufficient: Rhodesia and the Bantustans met facts but weren't states, because of self-determination and legality; EC Guidelines 1991.","Role of recognition and UN admission (Guinea-Bissau; sliding scale).","Contested entities as tests: Taiwan, TRNC, SADR, Kosovo, Palestine, Somaliland.","Conclusion: effectiveness is the core, modified by legality and self-determination; recognition is evidential."]},
+  {q:"Does international law recognise a right of secession? Refer to African and other practice.",
+   a:["Self-determination's development: Charter, Res 1514, the Covenants, Res 2625, Namibia, Western Sahara, East Timor, Chagos.","Scope: colonial units; territorial integrity; uti possidetis (Burkina Faso/Mali; OAU).","Secession: Quebec (internal first; external only in extreme cases); Kosovo AO left it open.","Remedial secession and the savings clause: doubtful (Shaw).","Practice: Katanga, Somaliland unrecognised; Eritrea and South Sudan (by agreement, a note from outside Shaw); Catalonia.","Conclusion: no general right; success depends on facts and recognition."]},
+  {q:"\"States are no longer the only subjects of international law.\" Discuss.",
+   a:["Positivist view and the object theory.","Personality as participation plus acceptance; objective vs qualified.","International organisations: Reparation (objective personality).","Individuals: human rights treaties with direct access; Danzig Railway Officials; criminal responsibility.","Others: Holy See, Order of Malta, ICRC, insurgents, liberation movements (PLO), companies (UN Guiding Principles as soft law).","Conclusion: Shaw's pyramid; states remain primary."]}
+ ],
+ quiz:[
+  {q:"Which is NOT a Montevideo criterion of statehood?",o:["Permanent population","Defined territory","Recognition by other states","Capacity to enter into relations with other states"],a:2,w:"Recognition isn't listed. Under the declaratory view it's evidence, not a requirement."},
+  {q:"Does a state need settled, undisputed borders?",o:["Yes, always","No: a consistent band of controlled territory is enough","Only if it's in Africa","Only for UN membership"],a:1,w:"Albania before WWI and Israel are examples."},
+  {q:"Why does Shaw say the Bantustans weren't states?",o:["Too small a population","No government at all","They were created to pursue the illegal policy of apartheid","No territory"],a:2,w:"Formal independence existed, but acts in pursuit of an illegal policy can't produce valid results."},
+  {q:"What happens to statehood when a government collapses (a 'failed state')?",o:["The state ceases to exist","The UN takes over its sovereignty","It remains a state","It becomes terra nullius"],a:2,w:"Collapse of governance doesn't end statehood."},
+  {q:"The Austro-German Customs Union case concerned…",o:["Equality of states","Austria's independence","Self-determination","State succession"],a:1,w:"The union was held incompatible with Austria's treaty pledge not to compromise its independence."},
+  {q:"In which case did the ICJ find South Africa's presence in Namibia illegal?",o:["South West Africa 1966","Namibia Advisory Opinion 1971","Western Sahara 1975","East Timor 1995"],a:1,w:"States were obliged not to recognise South Africa's acts concerning Namibia."},
+  {q:"What did the 1984 OAU decision on SADR (Western Sahara) involve?",o:["Expelling SADR","Seating a SADR delegation, after which Morocco left","Recognising Moroccan sovereignty","Creating a condominium"],a:1,w:"It's significant evidence of recognition, though SADR's statehood remains controversial."},
+  {q:"According to Re Secession of Quebec, self-determination is normally exercised…",o:["By unilateral secession","Within the framework of existing states","Only by colonies in Asia","Through the ICJ"],a:1,w:"External self-determination arises only in the most extreme cases."},
+  {q:"The ICJ described self-determination as having an erga omnes character in…",o:["Lotus","East Timor","Nicaragua","Asylum"],a:1,w:"East Timor (1995), reaffirmed in Wall, Kosovo and Chagos."},
+  {q:"'Qualified' international personality means…",o:["Personality valid against all states","Personality valid only against those that accept it","Personality only for states","Personality granted by the ICJ"],a:1,w:"Objective personality (states, the UN) operates against everyone."}
+ ]
+};
+
+const CH6={
+ kicker:"Chapter 6 · Background (links to Weeks 4 and 10)",
+ course:"Course link: <b>individuals as subjects</b> (Week 4), <b>exhaustion of local remedies</b> (Week 10) and <b>self-determination</b>. Includes the <b>African Charter</b>, important for a Ghana-based course.",
+ bigPicture:[
+  "Human rights moved from being a purely <b>domestic</b> matter (19th century, apart from slavery and piracy) to an international concern after <b>WWII</b>. Article 2(7) of the Charter (domestic jurisdiction) is <b>no longer a bar</b> to examining human rights.",
+  "Some basic principles: <b>exhaust local remedies</b> first; some rights are <b>non-derogable</b> even in emergencies (life, freedom from torture and slavery, no retroactive crimes); and some rights are now <b>customary</b> (no torture, genocide or slavery; non-discrimination).",
+  "<b>The UN system:</b> Charter provisions (Arts 1, 55, 56), the <b>Universal Declaration 1948</b> (not binding as such, but hugely influential), the <b>1966 Covenants</b> (ICCPR and ICESCR), the <b>Human Rights Council</b> (2006) with <b>Universal Periodic Review</b>, and ten treaty bodies (Human Rights Committee, CERD, CEDAW, CAT, CRC and others).",
+  "<b>Group rights:</b> non-discrimination, <b>self-determination</b> beyond colonialism (internal self-determination, limited by <b>uti possidetis</b>), <b>minorities</b> (ICCPR Art 27, <i>Lovelace</i>) and <b>indigenous peoples</b> (UNDRIP 2007, <i>Endorois</i>, <i>Awas Tingni</i>).",
+  "<b>Regional systems:</b> <b>Europe</b> (ECHR: a strong court, individual petition, <i>Soering</i>, <i>Al-Skeini</i>, margin of appreciation), the <b>Americas</b> (<i>Velásquez Rodríguez</i>) and <b>Africa</b> (the <b>Banjul Charter</b>: peoples' rights, individual duties, the African Commission and Court)."
+ ],
+ sections:[
+ {title:"1. The nature of human rights",html:`
+  <ul>
+   <li>The UDHR preamble ties inherent dignity and equal rights to freedom, justice and peace. But the <b>legal nature</b> of rights is debated. Some are immediately binding, others aspirational.</li>
+   <li>Some argue widespread violations undercut the rules. Shaw calls this "academically incorrect" and "profoundly negative".</li>
+   <li><b>Theories:</b> Natural Law and <b>natural rights</b> (Locke: life, liberty, property; a social contract restraining arbitrary power); <b>positivism</b> (rights only from the state's legal order); <b>Marxism</b> (no rights outside the legal order); the <b>policy-oriented</b> school (eight values, with <b>human dignity</b> as the key, linking to Chapter 2).</li>
+   <li><b>Universalism vs cultural relativism:</b> some argue rights must be read within cultural or religious traditions. The danger is states using "culture" to excuse violating rights they've accepted.</li>
+  </ul>`},
+ {title:"2. Historical development",html:`
+  <ul>
+   <li><b>19th century:</b> sovereignty and domestic jurisdiction ruled. Exceptions were <b>piracy</b>, the <b>slave trade</b> (abolition treaties), wounded soldiers (from 1864), minimum standards for <b>aliens</b>, and a vague right of humanitarian intervention.</li>
+   <li><b>League of Nations (1919):</b> the <b>mandates</b> system (Art 22: a "sacred trust", freedom of conscience, the Permanent Mandates Commission); <b>minority treaties</b> with Eastern European states (petition to the League); and the <b>ILO</b> (Versailles Part XIII).</li>
+   <li><b>WWII</b> was the turning point. NGOs also became very influential.</li>
+   <li><b>Recent issues:</b> domestic <b>amnesty laws</b> and impunity, <b>truth and reconciliation commissions</b>, Rwanda's <b>gacaca</b> courts, and non-state actors as both promoters and violators.</li>
+  </ul>`},
+ {title:"3. Basic principles",html:`
+  <h3>Domestic jurisdiction</h3>
+  <ul>
+   <li>Article 2(7) of the Charter protects internal affairs, but human rights are <b>no longer purely domestic</b>. A state that accepts individual petition can't call it interference.</li>
+  </ul>
+  <h3>Exhaustion of local (domestic) remedies</h3>
+  <ul>
+   <li>States get the chance to fix problems themselves first. The rule is well established in general international law and appears in <b>all</b> human rights instruments.</li>
+   <li><b>Exceptions:</b> remedies that don't exist, are <b>unduly prolonged</b> or are <b>unlikely to be effective</b>. A remedy must work <b>in practice</b>, not just on paper.</li>
+   <li><i>Links directly to Week 10 (diplomatic protection).</i></li>
+  </ul>
+  <h3>Non-derogable rights (even in emergencies)</h3>
+  <div class="tablewrap"><table>
+   <tr><th>ECHR (Art 15)</th><th>ICCPR (Art 4)</th><th>Inter-American Convention</th></tr>
+   <tr><td>Life (except lawful acts of war); no torture; no slavery; no retroactive crimes</td><td>Life; recognition as a person; thought, conscience and religion; no torture; no slavery; no retroactive crimes; no imprisonment for contractual debt</td><td>Juridical personality, life, humane treatment, no slavery, no ex post facto laws, conscience and religion, family, name, child, nationality, participation in government</td></tr>
+  </table></div>
+  <ul><li>Other rights often carry <b>limitation ("clawback") clauses</b>. Rights without them are especially valued.</li></ul>
+  <h3>COVID-19</h3>
+  <ul>
+   <li>Lockdowns, distancing and surveillance restricted rights. The <b>Human Rights Committee (April 2020)</b> said states may derogate under Art 4 if <b>officially proclaimed</b>, <b>notified</b>, <b>strictly necessary and proportionate</b>, consistent with other obligations, <b>non-discriminatory</b> and respecting non-derogable rights. Incitement against minorities or foreigners is not tolerated.</li>
+   <li><b>Right to health:</b> WHO Constitution preamble; UDHR Art 25; <b>ICESCR Art 12</b> (General Comment 14: availability, accessibility, acceptability, quality; includes water, sanitation, food and housing); <b>International Health Regulations 2005</b>. The WHO lacks executive powers without state cooperation.</li>
+  </ul>
+  <h3>Custom and human rights</h3>
+  <ul><li>Certainly customary: the prohibitions of <b>torture, genocide and slavery</b>, and <b>non-discrimination</b>. Treaty rights may be <b>erga omnes</b> between the parties.</li></ul>`},
+ {title:"4. The UN Charter and the Universal Declaration",html:`
+  <ul>
+   <li><b>Charter:</b> Art 1 (promote human rights without distinction of race, sex, language or religion); Art 13 (GA studies); Art 55 (promote universal respect); Art 56 (members <b>pledge</b> joint and separate action); Art 76 (trusteeship); Art 73 (non-self-governing territories: inhabitants' interests paramount).</li>
+   <li>These provisions are <b>vague</b>, with no enforcement. Does "pledge" create legal obligations? Disputed. But in <b>Namibia (1971)</b> the ICJ held that apartheid's race-based distinctions were a <b>flagrant violation of the Charter's purposes and principles</b>. Shaw prefers the broader reading.</li>
+   <li><b>Universal Declaration of Human Rights (10 Dec 1948):</b> no votes against (abstentions: the Soviet bloc, Yugoslavia, Saudi Arabia). A "common standard of achievement", <b>not binding as such</b>. Thirty articles covering civil and political rights (life and liberty, no torture, fair trial, privacy, movement, asylum, religion, expression, assembly) and economic and social rights (work, social security, education).</li>
+   <li>It may have become binding in part through <b>custom</b>, general principles or Charter interpretation. It has influenced many constitutions and later treaties.</li>
+   <li>Early specific treaties: the <b>Genocide Convention 1948</b> and the <b>Racial Discrimination Convention 1965</b>.</li>
+  </ul>`},
+ {title:"5. Group rights: non-discrimination, self-determination, minorities, indigenous peoples",html:`
+  <ul><li>Rights can be <b>individual</b> (life, expression), <b>individual but exercised collectively</b> (assembly, religion), <b>collective</b> (self-determination, protection from genocide), or <b>collective expressions of individual rights</b> (minority culture and language). The rights of the state, groups and individuals all need balancing.</li></ul>
+  <h3>Non-discrimination</h3>
+  <ul>
+   <li><b>CERD 1965:</b> defines racial discrimination broadly (race, colour, descent, national or ethnic origin; purpose or effect). It is also <b>customary law</b>. Religion and gender discrimination may also be customary.</li>
+   <li><b>ICCPR Arts 2(1) and 26</b>; Human Rights Committee <b>General Comment 18</b>.</li>
+   <li><b>Minority Schools in Albania (PCIJ 1935):</b> equality <b>in law</b> bars discrimination, but equality <b>in fact</b> may need <b>different treatment</b>. Differences must be reasonable and objectively justified. <b>Affirmative action</b> must be targeted and temporary.</li>
+  </ul>
+  <h3>Self-determination as a human right</h3>
+  <ul>
+   <li>Covenants Art 1; Helsinki Final Act 1975; <b>African Charter Art 20</b> (an "unquestionable and inalienable" right); ILC (1988): universal application.</li>
+   <li><b>Limited by territorial integrity and uti possidetis juris</b>: borders at independence are frozen unless the parties agree. <b>Burkina Faso/Mali (1986):</b> uti possidetis is a general principle protecting new states from fratricidal border wars, which is why African states accepted colonial borders. <b>Badinter Opinion 2:</b> the same.</li>
+   <li>So beyond colonialism it applies <b>within existing states</b>, not as a tool to dismantle them.</li>
+   <li><b>Internal self-determination:</b> the Human Rights Committee (General Comment 1984) and CERD (General Recommendation 21) link it to participation, voting, expression and assembly, a framework for <b>democratic governance</b>. It is collective, so it <b>can't</b> be raised by individual petition.</li>
+  </ul>
+  <h3>Minorities</h3>
+  <ul>
+   <li>League minority treaties failed (state sensitivities; Nazi exploitation of minorities).</li>
+   <li><b>ICCPR Art 27:</b> persons belonging to ethnic, religious or linguistic minorities shall not be denied their culture, religion and language "in community with" their group. It's modest, negatively worded, and doesn't define "minority".</li>
+   <li><b>Lovelace v Canada (1981):</b> a Maliseet woman lost her right to live on the Tobique reserve after marrying a non-Indian. That <b>violated Art 27</b>, because restrictions need reasonable and objective justification.</li>
+   <li><b>General Comment 23 (1994):</b> applies to non-nationals too (even migrants and visitors); whether a minority exists is an <b>objective</b> question; <b>positive measures</b> may be needed; it doesn't threaten territorial integrity.</li>
+   <li><b>UN Minorities Declaration 1992</b>; Special Rapporteur on minority issues.</li>
+  </ul>
+  <h3>Indigenous peoples</h3>
+  <ul>
+   <li>ILO Convention 107 (1957, assimilationist), then <b>ILO 169 (1989)</b> ("peoples"; <b>self-identification</b> is fundamental).</li>
+   <li><b>UN Declaration on the Rights of Indigenous Peoples (2007):</b> self-determination (Art 3), autonomy in internal affairs (Art 4), and the right to keep distinct institutions while participating in the state.</li>
+   <li><b>Awas Tingni v Nicaragua (IACtHR 2001):</b> communal ownership; possession suffices without formal title. <b>Sawhoyamaxa v Paraguay</b>: ties to traditional lands protected as property.</li>
+   <li><b>Endorois (African Commission, 2010)</b>: Kenya evicted the Endorois for a game reserve. Traditional possession equals full title, so they're entitled to recognition and registration. <i>Implementation was difficult.</i></li>
+  </ul>`},
+ {title:"6. UN implementation: political bodies",html:`
+  <ul>
+   <li><b>General Assembly</b> (Art 13; mostly the Third Committee) and <b>ECOSOC</b> (Art 62; 54 members).</li>
+   <li><b>Commission on Human Rights (1946):</b> drafted standards. <b>ECOSOC Res 1235 (1967)</b> allowed public debate of gross violations (first focused on Southern Africa). <b>Res 1503 (1970)</b> created a confidential procedure for a "consistent pattern of gross and reliably attested violations". It disappointed: too political and selective.</li>
+   <li><b>Human Rights Council (GA Res 60/251, 2006):</b> replaced the Commission. It has 47 members, is a GA subsidiary, keeps the special procedures, and added the <b>Universal Periodic Review</b> of <b>every</b> state's record (in response to selectivity). It also has an Advisory Committee (18 experts) and a confidential complaints procedure. Politicisation persists.</li>
+  </ul>`},
+ {title:"7. UN treaty bodies",html:`
+  <div class="tablewrap"><table>
+   <tr><th>Body</th><th>Treaty</th><th>Key powers and notes</th></tr>
+   <tr><td><b>CESCR</b> (18 experts, 1987)</td><td>ICESCR 1966</td><td>Rights realised <b>progressively</b> to the maximum of available resources. <b>General Comment 3 (1990):</b> some immediate duties (non-discrimination; deliberate, concrete, targeted steps). Optional Protocol 2008 added individual petitions. Answers to ECOSOC, not the states parties.</td></tr>
+   <tr><td><b>CERD</b> (18)</td><td>Racial Discrimination 1965</td><td>Reports; early warning and urgent procedures; inter-state complaints (Qatar v Saudi Arabia and UAE; Palestine v Israel, 2018); individual petitions (Art 14, with a declaration). Art 22 gives a path to the ICJ (Georgia v Russia; Ukraine v Russia).</td></tr>
+   <tr><td><b>Human Rights Committee</b> (18, 4-year terms)</td><td>ICCPR 1966</td><td>Reports (with concluding observations), General Comments, inter-state complaints (Art 41), and individual communications under Optional Protocol I (exhaust remedies; not before another body). Interim measures (death penalty). <b>Not a court</b>: its "views" aren't binding and there's no enforcement.</td></tr>
+   <tr><td><b>CEDAW</b> (23)</td><td>Women's Discrimination 1979</td><td>Reports; General Recommendations (e.g. temporary special measures and quotas); Optional Protocol 1999 adds petitions and an inquiry procedure for grave or systematic violations.</td></tr>
+   <tr><td><b>CAT</b> (10)</td><td>Torture Convention 1984</td><td>Torture defined in Art 1 (severe pain, intentional, for a purpose, by or with the acquiescence of an official). Duties: prevent; <b>no return to risk of torture (Art 3, absolute)</b>; criminalise; prosecute or extradite; remedy. Confidential inquiries (Art 20). The OPCAT Subcommittee visits detention places and requires national preventive mechanisms.</td></tr>
+   <tr><td><b>CRC</b> (18)</td><td>Rights of the Child 1989</td><td><b>Best interests</b> of the child. Reports, urgent action, Optional Protocol 2011 adds petitions.</td></tr>
+   <tr><td>Migrant Workers; Disabilities; Enforced Disappearances</td><td>1990; 2006; 2006</td><td>Reports and optional petitions. Enforced disappearance is defined as a <b>crime against humanity</b> when widespread or systematic, with urgent action requests.</td></tr>
+  </table></div>
+  <ul>
+   <li><b>Human Rights Committee case highlights:</b> <i>Lovelace</i> (minorities); <i>Mauritian Women</i> (sex discrimination in deportation rules); death penalty and due process; extradition exposing a person to the death penalty; gas asphyxiation as cruel treatment; <i>Vuolanne v Finland</i>; the <b>niqab ban</b> cases against France (2018, a violation, although the ECtHR had decided the opposite).</li>
+   <li><b>Extraterritoriality:</b> the Covenant applies to state agents abroad and to occupied territory.</li>
+   <li><b>Torture is jus cogens</b>.</li>
+   <li><b>Problems:</b> under-resourcing, overdue reports, inconsistency between bodies (hence annual meetings of the chairs).</li>
+  </ul>`},
+ {title:"8. Europe: the ECHR system",html:`
+  <ul>
+   <li><b>Council of Europe</b> (1949, 47 members). <b>ECHR</b> signed 1950, in force 1953. Mostly civil and political rights (Arts 2–14). Protocols add property, education and free elections (P1), free movement (P4), abolition of the death penalty (P6, P13), a general non-discrimination rule (P12), and advisory opinions (P16).</li>
+   <li><b>Objective obligations</b> with <b>collective enforcement</b>. A "<b>living instrument</b>" interpreted in present-day conditions, so that rights are <b>practical and effective</b>, and a "constitutional instrument of European public order".</li>
+  </ul>
+  <h3>Extraterritorial jurisdiction (Art 1)</h3>
+  <ul>
+   <li><b>Loizidou v Turkey:</b> <b>effective overall control</b> of an area abroad (Northern Cyprus).</li>
+   <li><b>Banković (2001):</b> jurisdiction is essentially territorial; extraterritoriality is exceptional (the NATO bombing of Belgrade fell outside it).</li>
+   <li><b>Ilaşcu v Moldova and Russia:</b> Russia responsible for Transnistria.</li>
+   <li><b>Al-Skeini v UK (2011):</b> jurisdiction also through <b>state agents' authority and control over individuals</b> (UK soldiers in Basra). <b>Hassan v UK</b>.</li>
+   <li><b>Behrami v France (2007):</b> KFOR and UNMIK acts were attributable to the <b>UN</b>, not the states. <b>Jaloud v Netherlands (2014):</b> Dutch troops in Iraq stayed the Netherlands' responsibility.</li>
+   <li><b>Al-Jedda v UK (2011):</b> a <b>presumption</b> that Security Council resolutions don't intend breaches of human rights. Clear language is needed to override them.</li>
+  </ul>
+  <h3>The Court</h3>
+  <ul>
+   <li>A single permanent Court since <b>Protocol 11 (1998)</b>, streamlined by Protocol 14. Judges serve 9 years, non-renewable. It sits as a single judge, committee (3), Chamber (7) or Grand Chamber (17).</li>
+   <li><b>Individual petition (Art 34)</b> is automatic, but the applicant must be a <b>victim</b> (no actio popularis). Admissibility requires exhausting domestic remedies, a time limit (six months under Art 35 as it stood when Shaw wrote), not anonymous or repetitive, not manifestly ill-founded, and a <b>significant disadvantage</b>. Inter-state cases are possible under Art 33.</li>
+   <li><b>Pilot judgments</b> address systemic problems. Friendly settlements and just satisfaction are available. Execution of judgments is supervised by the <b>Committee of Ministers</b>.</li>
+   <li><b>Margin of appreciation</b> (wide for emergencies, as in <i>Brannigan and McBride</i>, and for morals) and <b>subsidiarity</b> (<i>Z v UK</i>).</li>
+  </ul>
+  <h3>Landmark cases</h3>
+  <ul>
+   <li><b>Ireland v UK (1978):</b> five interrogation techniques were inhuman and degrading but <b>not torture</b>.</li>
+   <li><b>McCann v UK (1995):</b> the Gibraltar IRA killings violated the right to life.</li>
+   <li><b>Golder v UK (1975):</b> a right of access to court implied in Art 6.</li>
+   <li><b>Soering v UK (1989):</b> extradition to the US "death row phenomenon" would breach Art 3.</li>
+   <li><b>Marckx</b> (illegitimate children), <b>Young, James & Webster</b> (closed shop), <b>Brogan</b> (4+ days' detention without a judge).</li>
+  </ul>
+  <p class="muted">Europe also has the European Social Charter (with collective complaints), the Framework Convention on National Minorities, the OSCE human dimension and the EU Charter of Fundamental Rights.</p>`},
+ {title:"9. The Americas and Africa",html:`
+  <h3>Inter-American system</h3>
+  <ul>
+   <li><b>American Convention on Human Rights (1969)</b>; the <b>Inter-American Commission</b> (1959; country reports, thematic rapporteurs) and <b>Court</b>.</li>
+   <li><b>Velásquez Rodríguez v Honduras (1988):</b> in a "disappearance" case, the state has a duty to <b>prevent, investigate and punish</b> violations (due diligence), even by private actors.</li>
+   <li>The Court has also addressed indigenous land rights (<i>Awas Tingni</i>) and sexual orientation (child custody in Chile).</li>
+  </ul>
+  <h3>African system: the Banjul Charter</h3>
+  <ul>
+   <li><b>African Charter on Human and Peoples' Rights</b>: adopted by the OAU in 1981, in force 1986. All <b>54 AU members</b> are parties.</li>
+   <li><b>Distinctive features:</b> civil and political <b>plus</b> economic, social and cultural rights, <b>plus peoples' rights</b>: self-determination (Art 20), <b>development</b> and a <b>satisfactory environment</b>, which is unusual.</li>
+   <li><b>"Peoples"</b> is read in line with <b>existing state borders</b>. <b>Katangese Peoples' Congress v Zaire:</b> Katanga had to exercise self-determination compatibly with Zaire's sovereignty and territorial integrity.</li>
+   <li>It is the <b>first human rights treaty to list individual duties</b> to family, society and state (e.g. not compromising state security, strengthening national solidarity). Shaw wonders if this causes more problems than benefits.</li>
+   <li><b>African Commission</b> (11 members, 6-year terms): promotion (studies, conferences), special rapporteurs, country and thematic resolutions, inter-state complaints, flexible individual and NGO communications, provisional measures, and state reports every two years (many states fail to report). It is short of resources.</li>
+   <li><b>DRC v Burundi, Rwanda and Uganda</b> (the first inter-state case): occupation violated the Charter, including the <b>right to peace</b> (Art 23).</li>
+   <li><b>African Court on Human and Peoples' Rights:</b> Protocol 1998, with advisory, conciliatory and contentious jurisdiction. The Commission, states and African IGOs have automatic access; <b>individuals and NGOs only if the state has made a declaration</b>.</li>
+   <li><b>2008 Protocol</b> to merge it into the <b>African Court of Justice and Human Rights</b> (general affairs and human rights sections).</li>
+  </ul>
+  <div class="note"><b>Ghana angle (not from Shaw; check before citing):</b> Ghana is a party to the African Charter and is among the states that made the declaration allowing individuals and NGOs to go directly to the African Court in Arusha. Check the current status, because several states have withdrawn their declarations.</div>`}
+ ],
+ cases:[
+  ["Namibia","ICJ AO 1971","Apartheid's race-based distinctions flagrantly violate the Charter's purposes and principles."],
+  ["Minority Schools in Albania","PCIJ AO 1935","Equality in fact may require different treatment."],
+  ["Burkina Faso/Mali","ICJ Chamber 1986","Uti possidetis is a general principle that keeps colonial borders and limits self-determination."],
+  ["Lovelace v Canada","Human Rights Committee 1981","Loss of the right to live on the reserve violated ICCPR Art 27 (minorities)."],
+  ["Mauritian Women","Human Rights Committee 1981","Deportation rules discriminating by sex breached the Covenant."],
+  ["Yaker / Hebbadj v France","Human Rights Committee 2018","France's niqab ban violated Covenant rights (contrast with the ECtHR)."],
+  ["Awas Tingni v Nicaragua","IACtHR 2001","Indigenous communal land ownership; possession suffices without title."],
+  ["Sawhoyamaxa v Paraguay","IACtHR 2006","Ties to traditional lands protected as property (Art 21)."],
+  ["Endorois","African Commission 2010","Traditional possession equals full title; eviction from ancestral lands in Kenya unlawful."],
+  ["Katangese Peoples' Congress v Zaire","African Commission 1995","Self-determination must respect Zaire's territorial integrity."],
+  ["DRC v Burundi, Rwanda & Uganda","African Commission 2003","First inter-state case; occupation violated the Charter incl. the right to peace."],
+  ["Velásquez Rodríguez v Honduras","IACtHR 1988","Duty to prevent, investigate and punish disappearances."],
+  ["Loizidou v Turkey","ECtHR 1995–96","Effective overall control of territory abroad engages jurisdiction."],
+  ["Banković v Belgium","ECtHR 2001","Jurisdiction essentially territorial; NATO bombing outside it."],
+  ["Al-Skeini v UK","ECtHR 2011","Jurisdiction through state agents' authority and control over individuals."],
+  ["Behrami v France","ECtHR 2007","KFOR/UNMIK acts attributable to the UN, not the states."],
+  ["Al-Jedda v UK","ECtHR 2011","Presumption that SC resolutions don't require human rights breaches."],
+  ["Ireland v UK","ECtHR 1978","Five techniques: inhuman and degrading, not torture."],
+  ["Soering v UK","ECtHR 1989","Extradition facing the death row phenomenon breaches Art 3."],
+  ["Golder v UK","ECtHR 1975","A right of access to court implied in Art 6."],
+  ["McCann v UK","ECtHR 1995","Gibraltar killings violated the right to life."]
+ ],
+ terms:[
+  ["Universal Declaration of Human Rights","1948 GA resolution; 'common standard of achievement'; not binding as such but partly customary."],
+  ["ICCPR / ICESCR","The 1966 Covenants on civil and political, and economic, social and cultural rights (in force 1976)."],
+  ["Domestic jurisdiction (Art 2(7))","Charter protection of internal affairs, no longer a bar to human rights scrutiny."],
+  ["Exhaustion of local remedies","Use effective domestic remedies before going international, unless they're ineffective or unduly delayed."],
+  ["Non-derogable rights","Rights that can't be suspended in emergencies (life, no torture, no slavery, no retroactive crimes)."],
+  ["Derogation","Lawful temporary suspension of some rights in a public emergency, if proclaimed, notified, necessary and proportionate."],
+  ["Clawback clause","A limitation allowing restrictions on a right in defined circumstances."],
+  ["Cultural relativism","The view that rights depend on cultural context, in tension with universalism."],
+  ["Progressive realisation","ICESCR duty to achieve rights gradually, using maximum available resources."],
+  ["Universal Periodic Review","Human Rights Council review of every UN member's human rights record."],
+  ["Treaty bodies","Expert committees supervising UN human rights treaties (HRC, CERD, CEDAW, CAT, CRC, etc.)."],
+  ["Non-refoulement (CAT Art 3)","Absolute ban on returning a person to a state where they risk torture."],
+  ["Uti possidetis juris","Borders at independence stay unless the parties agree otherwise."],
+  ["Internal self-determination","A people's participation in governing within an existing state."],
+  ["ICCPR Article 27","Minority members' right to enjoy their culture, religion and language with their group."],
+  ["Margin of appreciation","Latitude the ECtHR gives states in applying Convention rights."],
+  ["Living instrument","ECtHR approach: the Convention is read in light of present-day conditions."],
+  ["Effective control (ECHR)","A test for extraterritorial jurisdiction over areas or individuals abroad."],
+  ["Peoples' rights","African Charter collective rights: self-determination, development, environment."],
+  ["Individual duties (African Charter)","Duties owed by individuals to family, society and state, unique to the African Charter."]
+ ],
+ examQs:[
+  {q:"Assess the effectiveness of the UN system for the protection of human rights.",
+   a:["Charter basis (Arts 1, 55, 56; 2(7) reinterpreted); Namibia AO.","UDHR: status and influence; custom.","Political bodies: Commission (1235, 1503) criticised; Human Rights Council and UPR.","Treaty bodies: reports, petitions, inquiries; HRC case law; but non-binding views, overdue reports, resources, inconsistency.","Compare with regional courts (ECtHR binding).","Conclusion: strong at standard-setting, weaker at enforcement."]},
+  {q:"Critically examine the distinctive features of the African Charter on Human and Peoples' Rights.",
+   a:["Background: OAU 1981, in force 1986, all 54 AU states.","Three generations of rights incl. development and environment.","Peoples' rights and their meaning: Katangese Peoples' Congress v Zaire; uti possidetis.","Individual duties: strengths and dangers.","Commission: promotion and protection; Endorois; DRC v Burundi et al.","Court: access limits (declarations); 2008 merger protocol.","Assessment: innovative, but resources, reporting and compliance are problems."]},
+  {q:"To what extent do human rights treaties apply outside a state's territory?",
+   a:["Treaty texts: ICCPR Art 2(1); ECHR Art 1.","HRC view: agents abroad and occupied territory.","ECtHR: Loizidou (area control), Banković (exceptional), Ilaşcu, Al-Skeini (state agent authority), Hassan, Jaloud.","Attribution to the UN: Behrami vs Al-Jedda.","Conclusion: an exceptional but expanding concept."]}
+ ],
+ quiz:[
+  {q:"The Universal Declaration of Human Rights (1948) is…",o:["A binding treaty","A GA resolution, not binding as such, though partly customary","Part of the UN Charter","A Security Council decision"],a:1,w:"It's a 'common standard of achievement'; parts may now be custom."},
+  {q:"Which right is non-derogable under the ICCPR (Art 4)?",o:["Freedom of assembly","Freedom from torture","Freedom of movement","Right to privacy"],a:1,w:"Others include life, freedom from slavery and non-retroactivity of crimes."},
+  {q:"The rule on exhaustion of local remedies does NOT apply when remedies are…",o:["Available and effective","Unduly prolonged or ineffective","Expensive","In a foreign language"],a:1,w:"A remedy must work in practice, not just in theory."},
+  {q:"The Human Rights Council replaced the Commission on Human Rights in…",o:["1993","2006","1966","2011"],a:1,w:"GA Res 60/251 created it, with Universal Periodic Review."},
+  {q:"Lovelace v Canada concerned…",o:["Torture","Minority rights under ICCPR Art 27","Extradition","Freedom of expression"],a:1,w:"She lost the right to live on her reserve after marrying a non-Indian."},
+  {q:"Which feature is unique to the African Charter?",o:["Right to life","Individual duties to family, society and state","Prohibition of torture","A Court"],a:1,w:"It's the first human rights treaty to set out individual duties."},
+  {q:"In Katangese Peoples' Congress v Zaire, the African Commission held that…",o:["Katanga could secede","Self-determination must be exercised consistently with Zaire's territorial integrity","Zaire had no sovereignty","The Charter has no peoples' rights"],a:1,w:"It reflects African sensitivity about colonial borders (uti possidetis)."},
+  {q:"Soering v UK held that extradition to face the 'death row phenomenon'…",o:["Was lawful","Would breach Art 3 (inhuman treatment)","Was a matter for the US only","Breached Art 6 only"],a:1,w:"A landmark on extradition and human rights."},
+  {q:"Al-Skeini v UK extended ECHR jurisdiction to…",o:["All NATO actions","Situations where state agents exercise authority and control over individuals abroad","UN peacekeepers only","Private companies"],a:1,w:"UK soldiers in Basra brought the deceased within UK jurisdiction."},
+  {q:"Velásquez Rodríguez v Honduras is known for…",o:["The duty to prevent, investigate and punish violations","The margin of appreciation","Uti possidetis","Diplomatic immunity"],a:0,w:"An Inter-American Court case on enforced disappearances."}
+ ]
+};
+
+const CHDATA={1:CH1,2:CH2,3:CH3,4:CH4,5:CH5,6:CH6};
 
 /* ---------- Flashcards (all chapters, add as built) ---------- */
 const CARDS=[
@@ -1149,7 +1644,11 @@ const CARDS=[
  ...CH3.terms.map(t=>({f:t[0],b:t[1],ch:3})),
  ...CH3.cases.map(c=>({f:c[0],b:c[1]+": "+c[2],ch:3})),
  ...CH4.terms.map(t=>({f:t[0],b:t[1],ch:4})),
- ...CH4.cases.map(c=>({f:c[0],b:c[1]+": "+c[2],ch:4}))
+ ...CH4.cases.map(c=>({f:c[0],b:c[1]+": "+c[2],ch:4})),
+ ...CH5.terms.map(t=>({f:t[0],b:t[1],ch:5})),
+ ...CH5.cases.map(c=>({f:c[0],b:c[1]+": "+c[2],ch:5})),
+ ...CH6.terms.map(t=>({f:t[0],b:t[1],ch:6})),
+ ...CH6.cases.map(c=>({f:c[0],b:c[1]+": "+c[2],ch:6}))
 ];
 
 /* ---------- rendering ---------- */
